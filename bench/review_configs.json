@@ -1,0 +1,12 @@
+[
+  {
+    "id": "reviewer-a",
+    "prompt_style": "strict fidelity first",
+    "mock_review": {"score": 82, "issues": [], "evidence": ["protected spans preserved"], "uncertainties": []}
+  },
+  {
+    "id": "reviewer-b",
+    "prompt_style": "expression and boundary first",
+    "mock_review": {"score": 80, "issues": [], "evidence": ["scope protected"], "uncertainties": []}
+  }
+]

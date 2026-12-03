@@ -1,0 +1,89 @@
+{
+  "skill": "research-file-organize",
+  "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-file-organize",
+  "published": false,
+  "files": [
+    {
+      "path": "engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
+      "path": "engine/organize.py",
+      "bytes": 6801,
+      "sha256": "5d46b4a8dd1d4e2e4b4ecf6ea0e1beae054904f523ab6ed1a428db5e96bc9234"
+    },
+    {
+      "path": "engine/organize_skill.py",
+      "bytes": 4869,
+      "sha256": "b6f8be9baa81ad39cd6142e4704b3b8d4e1513aa5e098cd8dca78fdfeb68c4ac"
+    },
+    {
+      "path": "engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "engine/runner.py",
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 92,
+      "sha256": "2c80c41822a1f32a454c19fb02ae1a0927c8fdcc6e0d6c0110e7661a7fc9f191"
+    },
+    {
+      "path": "options.json",
+      "bytes": 21,
+      "sha256": "283d4d02929dd1dfbedd8fb5875a7a7eb740855c4a65ef48b06a10c1a29794c0"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 2315,
+      "sha256": "62a5aa25606fdf9c0da86b5e25c66383b2b560957ab4395a4227971ba6ae3f97"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "root": ".",
+    "files": 14,
+    "total_bytes": 59150,
+    "max_files": 50,
+    "max_file_bytes": 512000,
+    "max_total_bytes": 2097152,
+    "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-file-organize",
+    "errors": [],
+    "warnings": []
+  }
+}

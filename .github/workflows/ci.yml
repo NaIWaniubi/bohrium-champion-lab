@@ -1,0 +1,22 @@
+name: champion-lab-ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: PYTHONPATH=. python -m pytest -q tests
+      - run: python tools/build_bundles.py
+      - run: python tools/smoke_bundles.py
+      - run: python tools/regression.py
+      - run: python tools/clean_room_check.py

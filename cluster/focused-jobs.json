@@ -1,0 +1,18 @@
+[
+  {
+    "id": "focused-award-mechanism",
+    "prompt": "只读研究，不修改文件，不提交。最多 12 次工具调用，1500 字以内。核实玻尔第四期获奖是赛道榜还是单题榜、公开 Attempts 分数为何不能直接等于获奖名次、12 月赛奖项规则。官方参考 https://play.bohrium.com/competition/bohr-product?edition=2026-12 和 https://play.bohrium.com/challenge/challenge-666fefb0/guide 。只报告能证实的 facts 与明确标注的推断。"
+  },
+  {
+    "id": "focused-top-patterns",
+    "prompt": "只读研究，不修改文件，不提交。最多 12 次工具调用，1500 字以内。用公开 API 统计第四期头部提交共性，重点看 #92621、#105261、#108110、#103806、#90125、#106703、#101913、#110852、#110857、#110994、#110701、#106099 的 harness/model、GitHub points、trace_factor、提交时间。输出可复制打法，不读取私有文件。"
+  },
+  {
+    "id": "focused-legacy-audit",
+    "prompt": "只读审计，不修改文件，不提交。最多 15 次工具调用，1500 字以内。审计本地 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab\\legacy-bohrium-weekly ，对照官方 40/25/15/10/10 评分表，给出最关键的 10 个失分点和优先级修复清单。重点解释模板题 0 分与手写题 62–68 的差异。"
+  },
+  {
+    "id": "focused-architecture",
+    "prompt": "只读设计，不修改文件，不提交。最多 10 次工具调用，1500 字以内。基于 12 月赛 11 赛道 57 题和标准 100 分契约，设计本地冠军 Skill 矩阵：哪些题用同一引擎覆盖、哪些必须单独做、优先级、验收断言。不要重复官方规则，重点给架构决策。"
+  }
+]

@@ -1,0 +1,293 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "skill": "research-file-search",
+      "adapter": "search",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "documents": 3,
+        "chunks": 3,
+        "queries": 1,
+        "benchmark": {
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0
+        }
+      },
+      "status": "success"
+    },
+    {
+      "skill": "literature-screening",
+      "adapter": "screening",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "candidates": 1,
+        "included": 1,
+        "maybe": 0,
+        "excluded": 0,
+        "duplicates": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "research-file-organize",
+      "adapter": "organize",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "input_files": 4,
+        "applied": 4,
+        "skipped": 0,
+        "duplicates": 0,
+        "version_families": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "literature-review",
+      "adapter": "litreview",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "documents": 4,
+        "chunks": 4,
+        "questions": 1,
+        "citations": 2
+      },
+      "status": "success"
+    },
+    {
+      "skill": "multi-document-compare",
+      "adapter": "compare",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "documents": 3,
+        "questions": 1,
+        "matrix_rows": 1
+      },
+      "status": "success"
+    },
+    {
+      "skill": "literature-knowledge-graph",
+      "adapter": "graph",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "documents": 3,
+        "nodes": 21,
+        "edges": 18,
+        "terms": 18
+      },
+      "status": "success"
+    },
+    {
+      "skill": "research-document-analysis",
+      "adapter": "doc-analysis",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "formulas": 1,
+        "unbalanced_formulas": 0,
+        "figures": 0,
+        "pages": 1
+      },
+      "status": "success"
+    },
+    {
+      "skill": "graphics-qa",
+      "adapter": "graphics",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "files": 1,
+        "errors": 0,
+        "warnings": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "ppt-template-adapter",
+      "adapter": "ppt-template",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "outline_slides": 1,
+        "slides": 1,
+        "layouts": 11,
+        "masters": 1,
+        "previews": 1,
+        "slide_count_ok": true,
+        "text_ok": true,
+        "template_preserved": true,
+        "missing_text": 0,
+        "missing_notes": 0,
+        "leftover_placeholders": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "academic-review",
+      "adapter": "review",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "issues": 4,
+        "high": 0,
+        "medium": 4,
+        "low": 0,
+        "checks": 6
+      },
+      "status": "success"
+    },
+    {
+      "skill": "academic-writing-cleanup",
+      "adapter": "writing",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "changes": 0,
+        "defensive_phrases": 0,
+        "protected_spans": 0,
+        "fidelity_ok": true,
+        "before_chars": 121,
+        "after_chars": 122
+      },
+      "status": "success"
+    },
+    {
+      "skill": "fidelity-rewrite",
+      "adapter": "fidelity",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "targets": 2,
+        "rewrites": 2,
+        "missing": 0,
+        "extra": 0,
+        "fidelity_failures": 0,
+        "quality_failures": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "defensive-expression-rewrite",
+      "adapter": "defensive",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "candidates": 0,
+        "remove": 0,
+        "keep": 0,
+        "review": 0,
+        "fidelity_ok": true,
+        "quality_ok": true
+      },
+      "status": "success"
+    },
+    {
+      "skill": "editing-scope-classifier",
+      "adapter": "scope",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "candidates": 2,
+        "edit": 1,
+        "keep": 1
+      },
+      "status": "success"
+    },
+    {
+      "skill": "research-data-analysis",
+      "adapter": "analyze",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "tables": 1,
+        "rows": 3,
+        "warnings": 0
+      },
+      "status": "success"
+    },
+    {
+      "skill": "research-data-visualization",
+      "adapter": "chart",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "points": 3,
+        "skipped": 0,
+        "png_rendered": true
+      },
+      "status": "success"
+    },
+    {
+      "skill": "academic-ppt",
+      "adapter": "ppt",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "slides": 1,
+        "previews": 1,
+        "slide_count_ok": true
+      },
+      "status": "success"
+    },
+    {
+      "skill": "experiment-design",
+      "adapter": "experiment",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "steps": 6,
+        "variables": 2,
+        "controls": 2,
+        "assumptions": 3
+      },
+      "status": "success"
+    },
+    {
+      "skill": "bilingual-terminology-builder",
+      "adapter": "terminology",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "confirmed": 1,
+        "pending": 4,
+        "warnings": 0
+      },
+      "status": "partial"
+    },
+    {
+      "skill": "academic-translation-validator",
+      "adapter": "translation",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "fidelity_ok": true,
+        "protected_spans": 3,
+        "missing_spans": 0,
+        "glossary_terms": 1
+      },
+      "status": "success"
+    },
+    {
+      "skill": "research-data-cleaning",
+      "adapter": "clean",
+      "repeat_ok": true,
+      "qa_ok": true,
+      "metrics": {
+        "rows_before": 3,
+        "rows_after": 3,
+        "duplicates_removed": 0,
+        "missing_cells": 0,
+        "outliers_flagged": 0
+      },
+      "status": "success"
+    }
+  ]
+}

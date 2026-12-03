@@ -1,0 +1,10 @@
+[
+  {
+    "id": "smoke-parallel-a",
+    "prompt": "Return exactly READY-A. Do not call tools."
+  },
+  {
+    "id": "smoke-parallel-b",
+    "prompt": "Return exactly READY-B. Do not call tools."
+  }
+]

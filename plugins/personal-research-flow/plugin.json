@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "personal-research-flow",
+  "name": "Personal Research Flow",
+  "version": "0.1.0",
+  "description": "Turn a research goal into a reproducible plan and capture a deduplicated literature inbox.",
+  "entrypoint": "plugin.py:create_plugin",
+  "permissions": ["filesystem.read", "filesystem.write", "telemetry.write"],
+  "commands": [
+    {
+      "name": "plan",
+      "description": "Generate a structured research plan with subquestions, queries, and evidence checklist.",
+      "handler": "plan",
+      "permissions": ["filesystem.write"],
+      "arguments": [
+        {"name": "goal", "type": "string", "required": true, "help": "Research goal."},
+        {"name": "output_name", "type": "string", "required": false, "help": "Output file stem."}
+      ]
+    },
+    {
+      "name": "capture",
+      "description": "Capture JSONL literature records into a deduplicated local library.",
+      "handler": "capture",
+      "permissions": ["filesystem.read", "filesystem.write"],
+      "arguments": [
+        {"name": "input", "type": "path", "required": true, "help": "Input JSONL file."},
+        {"name": "tag", "type": "string", "required": false, "help": "Capture tag."}
+      ]
+    }
+  ],
+  "telemetry": {"enabled": true, "sink": "jsonl", "redact": true},
+  "samples": ["samples/captures.jsonl", "samples/plan.json"]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "team-reading-queue",
+  "name": "Team Reading Queue",
+  "version": "0.1.0",
+  "description": "Shared literature reading queue with priority, claiming, progress, and weekly digests.",
+  "entrypoint": "plugin.py:create_plugin",
+  "permissions": ["filesystem.read", "filesystem.write", "telemetry.write"],
+  "commands": [
+    {
+      "name": "add",
+      "description": "Add a paper to the shared reading queue.",
+      "handler": "add",
+      "permissions": ["filesystem.read", "filesystem.write"],
+      "arguments": [
+        {"name": "title", "type": "string", "required": true},
+        {"name": "doi", "type": "string", "required": false},
+        {"name": "priority", "type": "integer", "required": false},
+        {"name": "tag", "type": "string", "required": false},
+        {"name": "queue", "type": "path", "required": true}
+      ]
+    },
+    {
+      "name": "claim",
+      "description": "Claim the highest-priority queued paper.",
+      "handler": "claim",
+      "permissions": ["filesystem.read", "filesystem.write"],
+      "arguments": [
+        {"name": "assignee", "type": "string", "required": true},
+        {"name": "queue", "type": "path", "required": true}
+      ]
+    },
+    {
+      "name": "update",
+      "description": "Update reading status and progress.",
+      "handler": "update",
+      "permissions": ["filesystem.read", "filesystem.write"],
+      "arguments": [
+        {"name": "id", "type": "string", "required": true},
+        {"name": "status", "type": "string", "required": true},
+        {"name": "progress", "type": "integer", "required": false},
+        {"name": "note", "type": "string", "required": false},
+        {"name": "queue", "type": "path", "required": true}
+      ]
+    },
+    {
+      "name": "digest",
+      "description": "Write a JSON and Markdown reading digest.",
+      "handler": "digest",
+      "permissions": ["filesystem.read", "filesystem.write"],
+      "arguments": [
+        {"name": "queue", "type": "path", "required": true}
+      ]
+    }
+  ],
+  "telemetry": {"enabled": true, "sink": "jsonl", "redact": true},
+  "samples": ["samples/queue.jsonl"]
+}

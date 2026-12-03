@@ -1,0 +1,26 @@
+[
+  {
+    "id": "01-december-rules",
+    "prompt": "只读研究，不修改文件，不提交比赛内容。梳理玻尔 AI 产品挑战赛 12 月赛（edition=2026-12）：开赛/截止、10 个赛道、题目 ID/名称、评分维度、运行契约、资源限制、奖项规则。官方入口 https://play.bohrium.com/competition/bohr-product?edition=2026-12 ，排行榜 https://play.bohrium.com/leaderboard?c=bohr-product&edition=2026-12&track=total 。优先用官方页面/公开 API/前端 JS，所有结论附 URL，区分事实与推断。输出紧凑中文报告。"
+  },
+  {
+    "id": "02-award-scoring",
+    "prompt": "只读研究，不修改文件，不提交比赛内容。分析玻尔第四期官方获奖海报（10 赛道各前 10）与公开 Attempts 分数榜的差异。核实奖项是赛道榜还是单题榜、赛道总榜可能如何聚合、网站为何显示“尚未接入第四期实时成绩”、公开分数为何不能直接推导获奖。结合官方指南提取 100 分评分维度和运行契约。每个结论附 URL/attempt ID，区分事实与推断。输出紧凑中文报告。"
+  },
+  {
+    "id": "03-top-patterns",
+    "prompt": "只读研究，不修改文件，不提交比赛内容。用公开 API 统计玻尔第四期头部选手共同打法：各赛道前 10 最佳提交的 harness、modelTag、GitHub points/reason、trace_factor、gradable、提交时间相对 2026-11-25 21:00 截止、是否赛后练习。给出聚合统计、可复现 API 查询方法、结论与边界。不要读取需要登录的私有文件。输出紧凑中文报告。"
+  },
+  {
+    "id": "04-high-score-deepdive",
+    "prompt": "只读研究，不修改文件，不提交比赛内容。深挖高分提交 #92621、#105261、#108110、#103806、#90125、#106703、#101913、#110852、#110857、#110994、#110701、#106099。提取分数、harness/model、resultsJson、GitHub points/reason、scoringDetails、提交时间、重复提交模式。归纳可复制打法与无法证实部分。输出紧凑中文报告，附 attempt ID/API URL。"
+  },
+  {
+    "id": "05-legacy-audit",
+    "prompt": "只读研究，不修改文件，不提交比赛内容。审计本地 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab\\legacy-bohrium-weekly ：对照官方 100 分评分表，逐项指出实际效果、使用增益、创新、可靠性、生态贡献、GitHub 精确匹配的缺口；重点解释 8 道模板题 0 分、3 道手写题 62–68 的原因。给出按优先级排序、可执行的改造清单。输出紧凑中文报告。"
+  },
+  {
+    "id": "06-champion-architecture",
+    "prompt": "只读设计，不修改文件，不提交比赛内容。基于玻尔官方评分契约和 12 月赛入口，设计一套可争赛道第一的本地 Skill 系统架构：固定案例适配层、真实执行引擎、证据/回滚/幂等、baseline 对照、评测指标、GitHub 精确匹配、64 请求/900 秒预算控制、50 文件/2MB 资源限制。输出模块图、接口契约、验收断言、实施顺序。区分已核实规则与设计假设。"
+  }
+]

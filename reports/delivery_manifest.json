@@ -1,0 +1,3711 @@
+{
+  "generatedAt": "2026-12-03T10:34:01.982806+00:00",
+  "submitted": true,
+  "submittedAttempts": [
+    {
+      "challengeId": "ai-e194e609",
+      "attemptId": 139145,
+      "status": "pending_review"
+    }
+  ],
+  "published": false,
+  "bundleCount": 19,
+  "fileCount": 738,
+  "totalBytes": 4511970,
+  "unitTests": "48 passed",
+  "bundleSmoke": "19/19 QA 6/6",
+  "regression": "19/19 repeat=True QA=True",
+  "writingCalibration": "defensive protected keep 0%->100%; scope accuracy 25%->75%; terminology precision/recall 0%->100%",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4170,
+      "sha256": "cb925f1953163d5514d2b239be1b21b15eb53fa0ca87e50b0bd908be279ddf87"
+    },
+    {
+      "path": "bench/writing_cases.json",
+      "bytes": 1843,
+      "sha256": "1aafc59d67212131b3a321f6acb51866fc7003049b67cb3b1be73c8eabc9804e"
+    },
+    {
+      "path": "cluster/focused-jobs.json",
+      "bytes": 1753,
+      "sha256": "63efe5378977047ff2cdd2a0a577e268aa577f5540e92be0c5e49b15487cc11f"
+    },
+    {
+      "path": "cluster/research-jobs-remaining.json",
+      "bytes": 2568,
+      "sha256": "db291354f7821d4e999a7d69ad603f5ae132a625fa9b85548237f62155c4e0ee"
+    },
+    {
+      "path": "cluster/research-jobs.json",
+      "bytes": 3130,
+      "sha256": "322544b82825964b1c105dcc3d4bc55b41cf9e5586c855e0792cb8219736b8ae"
+    },
+    {
+      "path": "cluster/results/01-december-rules.json",
+      "bytes": 17575,
+      "sha256": "d0d224b3d3a9024dd250676ba467023ea71c0bad87aa4b964b2f7014e6544af8"
+    },
+    {
+      "path": "cluster/run_agents.py",
+      "bytes": 8828,
+      "sha256": "d8e181aa8d05ff637e1d659614736b6966bee47e16412c771823046772ba86cc"
+    },
+    {
+      "path": "cluster/smoke-job.json",
+      "bytes": 96,
+      "sha256": "dc06c341e7615cc9e7ca1c0fd39bec25f59b4fa8ad9d4371483fee42b592660f"
+    },
+    {
+      "path": "cluster/smoke-parallel.json",
+      "bytes": 199,
+      "sha256": "75e8a3571e4f87bdcbaa95e3f8a853b8dece962d1e6f84c73e7754f365b2c007"
+    },
+    {
+      "path": "cluster/top-tier-writing-jobs.json",
+      "bytes": 1474,
+      "sha256": "7160d258800b5f6de71861a81d4f761111d0c759f65ce94c58f77e7e82ee4b81"
+    },
+    {
+      "path": "dist/academic-ppt/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/academic-ppt/SKILL.md",
+      "bytes": 1856,
+      "sha256": "e8d0cccb4f85fa51cccecb6401539921ed384fb8cbbe187a5d3b89be8bdd113e"
+    },
+    {
+      "path": "dist/academic-ppt/bundle-manifest.json",
+      "bytes": 2411,
+      "sha256": "42f1b911bdf6e73f636a0c7127a86b214dc2e1731520feab1c8a100d3c44623d"
+    },
+    {
+      "path": "dist/academic-ppt/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/academic-ppt/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/academic-ppt/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/academic-ppt/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/academic-ppt/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/academic-ppt/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/academic-ppt/engine/ppt.py",
+      "bytes": 6015,
+      "sha256": "2abb5c2a3c50c76d1298756ea73c88d512b2ee7b8eaa9813593d87bc52defb2e"
+    },
+    {
+      "path": "dist/academic-ppt/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/academic-ppt/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/academic-ppt/options.json",
+      "bytes": 39,
+      "sha256": "e16363c5ca70642f058eb77e84059bd361d663a8538690f70ce7c820bce45e05"
+    },
+    {
+      "path": "dist/academic-review/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/academic-review/SKILL.md",
+      "bytes": 2052,
+      "sha256": "2a7c1dd564b06d3d2cc7b448fc928d040b35c165af7bd33d2679143c78cc9053"
+    },
+    {
+      "path": "dist/academic-review/bundle-manifest.json",
+      "bytes": 2420,
+      "sha256": "d47e30c73fefe1d8d852098cb5e6550b85ed1f0e3a1a8f1543fb993a1e06e86e"
+    },
+    {
+      "path": "dist/academic-review/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/academic-review/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/academic-review/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/academic-review/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/academic-review/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/academic-review/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/academic-review/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/academic-review/engine/review.py",
+      "bytes": 7425,
+      "sha256": "74281a1ddea77091863457c7a8bb79cf10643665de26b4ea3cdc24f16cc2842b"
+    },
+    {
+      "path": "dist/academic-review/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/academic-review/options.json",
+      "bytes": 39,
+      "sha256": "410e32211954292bb29f73c4f9d3e39e962983e7cb7575813bc79b78f9692daa"
+    },
+    {
+      "path": "dist/academic-translation-validator/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/academic-translation-validator/SKILL.md",
+      "bytes": 1969,
+      "sha256": "75e6d7e9155f3aa1f4ff059aa4ada62b7f5403b7de12645cd710b0232ba5b7ad"
+    },
+    {
+      "path": "dist/academic-translation-validator/bundle-manifest.json",
+      "bytes": 2612,
+      "sha256": "666ac1391883aae07f0971bfbb10dc742edefe6a7aa108fadbc7aed5aee6e3ae"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/translation.py",
+      "bytes": 3945,
+      "sha256": "ae5b0856884b6f7bd067ef692c82f3f2fe03fce991e1af8c21d55bbafd6f84e2"
+    },
+    {
+      "path": "dist/academic-translation-validator/engine/writing.py",
+      "bytes": 5702,
+      "sha256": "68ce5cbce14501f3e60582efeeda29b07eeb131266319d0c8f9fb62240046812"
+    },
+    {
+      "path": "dist/academic-translation-validator/options.json",
+      "bytes": 96,
+      "sha256": "4cc798adadef0d4e4bffff8fce3075a7e508508978c6aafcb5ae5f0299e0f6ff"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/SKILL.md",
+      "bytes": 2056,
+      "sha256": "48975a5c031b5d64060aa3670cf35e70914f72c24413995212db2860e067e4ad"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/bundle-manifest.json",
+      "bytes": 2439,
+      "sha256": "b76a9370484a866e6c23bfe6bfcd7525a7b0f15f9594f3488c0763d30e2ce38d"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/engine/writing.py",
+      "bytes": 5702,
+      "sha256": "68ce5cbce14501f3e60582efeeda29b07eeb131266319d0c8f9fb62240046812"
+    },
+    {
+      "path": "dist/academic-writing-cleanup/options.json",
+      "bytes": 62,
+      "sha256": "d5e1f55aa030973cab12ee7a31509ab95663b115763304bdf7176443e5fa9dbc"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/SKILL.md",
+      "bytes": 1984,
+      "sha256": "da79909896828719f2a8f2cfb60a1648f419bc7375ed84e42e3fc8245d1c4a88"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/bundle-manifest.json",
+      "bytes": 2452,
+      "sha256": "6711a0286098dd9f1a31d832b684abac28cdd326b67b33ae3445935d09e34908"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/engine/terminology.py",
+      "bytes": 4692,
+      "sha256": "b44ae5c369493417ffe9638f91dc90db3e1cde87dc7d96e22661cf474d79ac80"
+    },
+    {
+      "path": "dist/bilingual-terminology-builder/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/SKILL.md",
+      "bytes": 2069,
+      "sha256": "ee7003ec8dbde9ddaa0e0a981a2141400942cbff978372b1b8cd145a6656173f"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/bundle-manifest.json",
+      "bytes": 2771,
+      "sha256": "4b1d2c3711645499093b65e439d840cc427ad107f2ecbed94b570075ae158beb"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/defensive.py",
+      "bytes": 7038,
+      "sha256": "4d84706f6f10a09da7370279b886e450ef59c6dfbf6630507103eaa7f5d9c255"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/writing.py",
+      "bytes": 5702,
+      "sha256": "68ce5cbce14501f3e60582efeeda29b07eeb131266319d0c8f9fb62240046812"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/engine/writing_quality.py",
+      "bytes": 4305,
+      "sha256": "7a05effffab15029574040d21d18e38dd019122530e5eed2f2ae37eac5407a56"
+    },
+    {
+      "path": "dist/defensive-expression-rewrite/options.json",
+      "bytes": 60,
+      "sha256": "86db40dc71f1b8c28b7161066d537a626d511e7305c2d8d9f1fd5e5dcbf2e764"
+    },
+    {
+      "path": "dist/editing-scope-classifier/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/editing-scope-classifier/SKILL.md",
+      "bytes": 1872,
+      "sha256": "2516c4f8e6f2b1e20ffb8bce67d8f097fdab839b2bcd00d218e4b33c87596f7c"
+    },
+    {
+      "path": "dist/editing-scope-classifier/bundle-manifest.json",
+      "bytes": 2447,
+      "sha256": "448a39726efd847ae61c0014f644466dc0a4915be40088fa874061eab857c346"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/editing-scope-classifier/engine/scope_classifier.py",
+      "bytes": 4177,
+      "sha256": "93f8c888a5afa802e839dfb5dfb79442868585afb58702344e2b703f224ae4f4"
+    },
+    {
+      "path": "dist/editing-scope-classifier/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "dist/experiment-design/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/experiment-design/SKILL.md",
+      "bytes": 2043,
+      "sha256": "c3f6ef25efd00c2402a4e02056e27d56634daf9e247b5be85bb3c3feeea7b782"
+    },
+    {
+      "path": "dist/experiment-design/bundle-manifest.json",
+      "bytes": 2427,
+      "sha256": "8547100d1341f83e9c3fafcbad1f9e16bf5c4c6ac7c3790a83d161eb9c48b7f2"
+    },
+    {
+      "path": "dist/experiment-design/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/experiment-design/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/experiment-design/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/experiment-design/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/experiment-design/engine/experiment.py",
+      "bytes": 5410,
+      "sha256": "ac7d7edac14c305ec038c32cd1671b1d68cf52d4edd4ed9db4f1104c3eb7aabb"
+    },
+    {
+      "path": "dist/experiment-design/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/experiment-design/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/experiment-design/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/experiment-design/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/experiment-design/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "dist/fidelity-rewrite/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/fidelity-rewrite/SKILL.md",
+      "bytes": 3225,
+      "sha256": "54d42531a8d048c4f7345fcc0f4b0355a3214cf4ed30f4d7ef5cbdfa84540c24"
+    },
+    {
+      "path": "dist/fidelity-rewrite/bundle-manifest.json",
+      "bytes": 2754,
+      "sha256": "9a99d185acad6e578005374515cb593f039bd9e9482e49570493cfe9fecdafec"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/fidelity_rewrite.py",
+      "bytes": 5688,
+      "sha256": "11278117fd53fef12d41136ef637b93222aaaaec45a5e479eba064a412f89c3b"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/writing.py",
+      "bytes": 5702,
+      "sha256": "68ce5cbce14501f3e60582efeeda29b07eeb131266319d0c8f9fb62240046812"
+    },
+    {
+      "path": "dist/fidelity-rewrite/engine/writing_quality.py",
+      "bytes": 4305,
+      "sha256": "7a05effffab15029574040d21d18e38dd019122530e5eed2f2ae37eac5407a56"
+    },
+    {
+      "path": "dist/fidelity-rewrite/options.json",
+      "bytes": 91,
+      "sha256": "0faca388210794a0eeeb4f9a2c0317377da2a38a116423f2dba2445ce01a3355"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/SKILL.md",
+      "bytes": 1868,
+      "sha256": "4c36efac6436a5e6a6c8ba099e6c6e671eaf4726f5a13acb87480a1dea21dcda"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/bundle-manifest.json",
+      "bytes": 2451,
+      "sha256": "cbf9b383038b08adb827c79b3f23164874d6c65bdff6e7094309644fa8d4dcf4"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/knowledge_graph.py",
+      "bytes": 4596,
+      "sha256": "ce70dc16aed03d431636f2122dce0784e6307c8c5eccdcef7ff1615cc8964bd0"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/literature-knowledge-graph/options.json",
+      "bytes": 35,
+      "sha256": "3dd65e97e53f652202a5d9dd28212aedb169301cbaadf6f36810faddce3f0db5"
+    },
+    {
+      "path": "dist/literature-review/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/literature-review/SKILL.md",
+      "bytes": 2107,
+      "sha256": "52c5c9a8bc527430aa6b277d220ab24be8325928e89cb9ba564399f82ce9c863"
+    },
+    {
+      "path": "dist/literature-review/bundle-manifest.json",
+      "bytes": 2427,
+      "sha256": "6ee9f26245d2366df3e2f92b8e495abbad183fc5975edc3066c23a712d16d327"
+    },
+    {
+      "path": "dist/literature-review/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/literature-review/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/literature-review/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/literature-review/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/literature-review/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/literature-review/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/literature-review/engine/litreview.py",
+      "bytes": 4734,
+      "sha256": "a4a170467bfb6dcb2256a970206bedf6c6c8e1074c44f36c8d6be8c6c7861fd3"
+    },
+    {
+      "path": "dist/literature-review/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/literature-review/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/literature-review/options.json",
+      "bytes": 22,
+      "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
+    },
+    {
+      "path": "dist/literature-screening/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/literature-screening/SKILL.md",
+      "bytes": 2349,
+      "sha256": "03acb4219724d7668343583eb1d69c11164d5635955b0696137935bbab03a88e"
+    },
+    {
+      "path": "dist/literature-screening/bundle-manifest.json",
+      "bytes": 2433,
+      "sha256": "3b9b4c88b0bdebab4b407a0f6be50823c9ac291a37a72f0210b9d3f443aae398"
+    },
+    {
+      "path": "dist/literature-screening/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/literature-screening/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/literature-screening/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/literature-screening/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/literature-screening/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/literature-screening/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/literature-screening/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/literature-screening/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/literature-screening/engine/screening.py",
+      "bytes": 6931,
+      "sha256": "772d5b5f08a33503160a33cfca4db0d8a245e018411bed597e74530c87f75056"
+    },
+    {
+      "path": "dist/literature-screening/options.json",
+      "bytes": 18,
+      "sha256": "840e671a2dc78094e82f11253657ab4a157004f88802ab45dd793a300983b138"
+    },
+    {
+      "path": "dist/multi-document-compare/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/multi-document-compare/SKILL.md",
+      "bytes": 1939,
+      "sha256": "bc50395d54f740fdbb40860e4c05c9cdcd8221b884f59bd3c2374c371775c50b"
+    },
+    {
+      "path": "dist/multi-document-compare/bundle-manifest.json",
+      "bytes": 2435,
+      "sha256": "65872ab97dd4b7f80e54bdb30e047bfcd12d69be27a75a63907872aaca02719d"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/compare.py",
+      "bytes": 4567,
+      "sha256": "6ab1c6d604d490fc0ac58a19fdefb2ae243a19bef483c9afe32f2e9c5d212aea"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/multi-document-compare/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/multi-document-compare/options.json",
+      "bytes": 22,
+      "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
+    },
+    {
+      "path": "dist/research-data-analysis/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-data-analysis/SKILL.md",
+      "bytes": 1959,
+      "sha256": "2eb2dd15c70bad23206b6b970df065b4dce5608af14b950c5d206ed165208303"
+    },
+    {
+      "path": "dist/research-data-analysis/bundle-manifest.json",
+      "bytes": 2434,
+      "sha256": "1cca49ca65088619c3bd6e9a88045ffb23210f2c0a1ff0bae59d2712ce2a82b6"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/analyze.py",
+      "bytes": 7897,
+      "sha256": "538b8109bcbc97a758222b40fa5afa0ac90525797b9f2c58a71a8f54f967d8a2"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-data-analysis/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-data-analysis/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "dist/research-data-cleaning/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-data-cleaning/SKILL.md",
+      "bytes": 1885,
+      "sha256": "a145d66be2acae2e2276c345740050e9ec77484ca069330998779c9d8259c51d"
+    },
+    {
+      "path": "dist/research-data-cleaning/bundle-manifest.json",
+      "bytes": 2433,
+      "sha256": "56da98aa41bb06a9cdee54cc74654f0ed413144e954ec8a5e646d4b679396404"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/clean.py",
+      "bytes": 5302,
+      "sha256": "3cb0cac41772de67477b74d10ca6afb5a867e9501a28e3cab77921dac581fd52"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-data-cleaning/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-data-cleaning/options.json",
+      "bytes": 60,
+      "sha256": "9505192540d0dc4590d4ccae0f6ff8e8f47ad0187b76706957ba84d993ea38ed"
+    },
+    {
+      "path": "dist/research-data-visualization/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-data-visualization/SKILL.md",
+      "bytes": 1904,
+      "sha256": "1593d5ada3ffce232f1b8375bd1fddfe8b63c8b73cbc0840f0a504c106e092bb"
+    },
+    {
+      "path": "dist/research-data-visualization/bundle-manifest.json",
+      "bytes": 2444,
+      "sha256": "26ae337eeb9ac2b347082b992d91b3c5d8569b711c9d315a358b400d7769ae82"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/charts.py",
+      "bytes": 6831,
+      "sha256": "9a068fbf83c570920a436715f50ae957d6a54a5a9a33d76bac7925ed8d455581"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-data-visualization/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-data-visualization/options.json",
+      "bytes": 54,
+      "sha256": "74185bbfa0970b28125730fc1605e135f027e352404d725edf6d83b59e224df3"
+    },
+    {
+      "path": "dist/research-document-analysis/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-document-analysis/SKILL.md",
+      "bytes": 1813,
+      "sha256": "c504cad533add3db7bc5488344143da64ef5addecb3fa7350d1dfc17a4b6c4b4"
+    },
+    {
+      "path": "dist/research-document-analysis/bundle-manifest.json",
+      "bytes": 2453,
+      "sha256": "59d1e630f53839801391cf913593bc8b0dbfd2b18b159106af32b69e69a30430"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/document_analysis.py",
+      "bytes": 4020,
+      "sha256": "6db56c40f54a546699c8bccecadbed42469110e18b709650fa20f149b6cf6fb7"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-document-analysis/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-document-analysis/options.json",
+      "bytes": 34,
+      "sha256": "8dc0ef18b8b71c7277e3bfbb409b78b8979d7bfb7a9cff9c14f7a34dba8809e2"
+    },
+    {
+      "path": "dist/research-file-organize/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-file-organize/SKILL.md",
+      "bytes": 2315,
+      "sha256": "62a5aa25606fdf9c0da86b5e25c66383b2b560957ab4395a4227971ba6ae3f97"
+    },
+    {
+      "path": "dist/research-file-organize/bundle-manifest.json",
+      "bytes": 2600,
+      "sha256": "c29c3bb5fc5b66190c05a7312459f22f68c527c15ce68e17894c53410965c386"
+    },
+    {
+      "path": "dist/research-file-organize/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-file-organize/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-file-organize/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-file-organize/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-file-organize/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-file-organize/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-file-organize/engine/organize.py",
+      "bytes": 6801,
+      "sha256": "5d46b4a8dd1d4e2e4b4ecf6ea0e1beae054904f523ab6ed1a428db5e96bc9234"
+    },
+    {
+      "path": "dist/research-file-organize/engine/organize_skill.py",
+      "bytes": 4869,
+      "sha256": "b6f8be9baa81ad39cd6142e4704b3b8d4e1513aa5e098cd8dca78fdfeb68c4ac"
+    },
+    {
+      "path": "dist/research-file-organize/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-file-organize/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-file-organize/options.json",
+      "bytes": 21,
+      "sha256": "283d4d02929dd1dfbedd8fb5875a7a7eb740855c4a65ef48b06a10c1a29794c0"
+    },
+    {
+      "path": "dist/research-file-search/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "dist/research-file-search/SKILL.md",
+      "bytes": 2575,
+      "sha256": "924d60df3126e6d066221ba5087ea353ce84eabc705e5ceac49b06325b17eb91"
+    },
+    {
+      "path": "dist/research-file-search/bundle-manifest.json",
+      "bytes": 2595,
+      "sha256": "0194740367b5f98ccc365f0abe642885960700b2b8d5e6ba1b934b7d0f3279f2"
+    },
+    {
+      "path": "dist/research-file-search/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/research-file-search/engine/benchmark.py",
+      "bytes": 4576,
+      "sha256": "d6d7746731df8074dd1826eeb11fe3b66f1097959059ad809074e3fa86ff1f97"
+    },
+    {
+      "path": "dist/research-file-search/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/research-file-search/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/research-file-search/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/research-file-search/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/research-file-search/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/research-file-search/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/research-file-search/engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "dist/research-file-search/engine/search_skill.py",
+      "bytes": 4118,
+      "sha256": "03d7451b692ee9b4a8a7b85d7107dfa8d41c6e4e1100bed4c7e27668e9d1ea0e"
+    },
+    {
+      "path": "dist/research-file-search/options.json",
+      "bytes": 48,
+      "sha256": "8cf1db43fce82bd8142b3a96331e5957f979a7c2ba7aa654ca12dc842cae2d65"
+    },
+    {
+      "path": "engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "engine/analyze.py",
+      "bytes": 7897,
+      "sha256": "538b8109bcbc97a758222b40fa5afa0ac90525797b9f2c58a71a8f54f967d8a2"
+    },
+    {
+      "path": "engine/benchmark.py",
+      "bytes": 4576,
+      "sha256": "d6d7746731df8074dd1826eeb11fe3b66f1097959059ad809074e3fa86ff1f97"
+    },
+    {
+      "path": "engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "engine/charts.py",
+      "bytes": 6831,
+      "sha256": "9a068fbf83c570920a436715f50ae957d6a54a5a9a33d76bac7925ed8d455581"
+    },
+    {
+      "path": "engine/clean.py",
+      "bytes": 5302,
+      "sha256": "3cb0cac41772de67477b74d10ca6afb5a867e9501a28e3cab77921dac581fd52"
+    },
+    {
+      "path": "engine/compare.py",
+      "bytes": 4567,
+      "sha256": "6ab1c6d604d490fc0ac58a19fdefb2ae243a19bef483c9afe32f2e9c5d212aea"
+    },
+    {
+      "path": "engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "engine/defensive.py",
+      "bytes": 7038,
+      "sha256": "4d84706f6f10a09da7370279b886e450ef59c6dfbf6630507103eaa7f5d9c255"
+    },
+    {
+      "path": "engine/document_analysis.py",
+      "bytes": 4020,
+      "sha256": "6db56c40f54a546699c8bccecadbed42469110e18b709650fa20f149b6cf6fb7"
+    },
+    {
+      "path": "engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "engine/experiment.py",
+      "bytes": 5410,
+      "sha256": "ac7d7edac14c305ec038c32cd1671b1d68cf52d4edd4ed9db4f1104c3eb7aabb"
+    },
+    {
+      "path": "engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "engine/fidelity_rewrite.py",
+      "bytes": 5688,
+      "sha256": "11278117fd53fef12d41136ef637b93222aaaaec45a5e479eba064a412f89c3b"
+    },
+    {
+      "path": "engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "engine/knowledge_graph.py",
+      "bytes": 4596,
+      "sha256": "ce70dc16aed03d431636f2122dce0784e6307c8c5eccdcef7ff1615cc8964bd0"
+    },
+    {
+      "path": "engine/litreview.py",
+      "bytes": 4734,
+      "sha256": "a4a170467bfb6dcb2256a970206bedf6c6c8e1074c44f36c8d6be8c6c7861fd3"
+    },
+    {
+      "path": "engine/organize.py",
+      "bytes": 6801,
+      "sha256": "5d46b4a8dd1d4e2e4b4ecf6ea0e1beae054904f523ab6ed1a428db5e96bc9234"
+    },
+    {
+      "path": "engine/organize_skill.py",
+      "bytes": 4869,
+      "sha256": "b6f8be9baa81ad39cd6142e4704b3b8d4e1513aa5e098cd8dca78fdfeb68c4ac"
+    },
+    {
+      "path": "engine/ppt.py",
+      "bytes": 6015,
+      "sha256": "2abb5c2a3c50c76d1298756ea73c88d512b2ee7b8eaa9813593d87bc52defb2e"
+    },
+    {
+      "path": "engine/qa_gate.py",
+      "bytes": 3598,
+      "sha256": "b3925fa197011898359ad6a99a17f097342075975141829304f904ea1a2ebcd0"
+    },
+    {
+      "path": "engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "engine/review.py",
+      "bytes": 7425,
+      "sha256": "74281a1ddea77091863457c7a8bb79cf10643665de26b4ea3cdc24f16cc2842b"
+    },
+    {
+      "path": "engine/runner.py",
+      "bytes": 11793,
+      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+    },
+    {
+      "path": "engine/scope_classifier.py",
+      "bytes": 4177,
+      "sha256": "93f8c888a5afa802e839dfb5dfb79442868585afb58702344e2b703f224ae4f4"
+    },
+    {
+      "path": "engine/screening.py",
+      "bytes": 6931,
+      "sha256": "772d5b5f08a33503160a33cfca4db0d8a245e018411bed597e74530c87f75056"
+    },
+    {
+      "path": "engine/search_skill.py",
+      "bytes": 4118,
+      "sha256": "03d7451b692ee9b4a8a7b85d7107dfa8d41c6e4e1100bed4c7e27668e9d1ea0e"
+    },
+    {
+      "path": "engine/terminology.py",
+      "bytes": 4692,
+      "sha256": "b44ae5c369493417ffe9638f91dc90db3e1cde87dc7d96e22661cf474d79ac80"
+    },
+    {
+      "path": "engine/translation.py",
+      "bytes": 3945,
+      "sha256": "ae5b0856884b6f7bd067ef692c82f3f2fe03fce991e1af8c21d55bbafd6f84e2"
+    },
+    {
+      "path": "engine/validate_bundle.py",
+      "bytes": 3716,
+      "sha256": "00db6ed6d8438f03e8004655d06eab90ffadc1f2d403adfe96f325d6086434b2"
+    },
+    {
+      "path": "engine/writing.py",
+      "bytes": 5702,
+      "sha256": "68ce5cbce14501f3e60582efeeda29b07eeb131266319d0c8f9fb62240046812"
+    },
+    {
+      "path": "engine/writing_bench.py",
+      "bytes": 5752,
+      "sha256": "55f897c75e5f68b4f9b51b769048da7d03a636a10406e7890f16490629ddf72e"
+    },
+    {
+      "path": "engine/writing_quality.py",
+      "bytes": 4305,
+      "sha256": "7a05effffab15029574040d21d18e38dd019122530e5eed2f2ae37eac5407a56"
+    },
+    {
+      "path": "legacy-bohrium-weekly/.gitignore",
+      "bytes": 88,
+      "sha256": "192f1a716656f115979d7e808c55d82363b00d081adb4ee564c8ad2048ec224c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/README.md",
+      "bytes": 11705,
+      "sha256": "82d030f8bc6fb809a6872512b32b7574560f62b2a6624da4bbc030cc6d62690f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance/evidence/extracted_text/5f08c5529931_papers__gcn_2025_final.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
+      "bytes": 736,
+      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance/evidence/hits/02_aliases_gcn_2025_copy.pdf.txt",
+      "bytes": 736,
+      "sha256": "dcd0fb0760f22b85b42a2ef8d74f020c4d833e6127239dfb68d74ba7414c8fda"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance/result.json",
+      "bytes": 62513,
+      "sha256": "f85194644d263a2a3ea4266480669ac9c9b80f64150524c3256778a33abf27d7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/ROLLBACK.md",
+      "bytes": 461,
+      "sha256": "63cfc4b8bbd9d4bc11ff8cbfaad7791e17997f5a20a48d4c25d217da0b9d96f1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/after_tree.json",
+      "bytes": 7642,
+      "sha256": "599f2cb361d52532192e5f85b9b4f93ee49b1db81ef20c74a680057c257d0a81"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/before_tree.json",
+      "bytes": 3682,
+      "sha256": "31b7175486e08aab6ce30322ad192395a2788d1f5452efea463314b98fc4ee2b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/.bohrium-organized",
+      "bytes": 65,
+      "sha256": "9dbf1d6c884c137428ad9b11c11bd6b03121264f1d9c5f77a0e936a03cc6cbd6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/admin/2025-Administrative-version-notes.md",
+      "bytes": 370,
+      "sha256": "43c7bc2eb1dfa362dcb5a3bb2d345057fbc6bd6ecc439c6b496fd72afb323884"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/admin/2025-Administrative-version-notes.md.meta.json",
+      "bytes": 764,
+      "sha256": "bde184036a13c6fdc3433637a972bc7af9f6f43d5eedfce64054e468dd73aab4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/aliases.json",
+      "bytes": 360,
+      "sha256": "99dca9c1233d3ab475847efc4fde42f8845ee2a9cff5204f8062f4397280041b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/broken/undated-corrupt.bin",
+      "bytes": 2048,
+      "sha256": "3f2fdf16f593849b960638102d8e42a2210b2d83b05893a6ffd73d6bdb70c686"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/broken/undated-corrupt.bin.meta.json",
+      "bytes": 723,
+      "sha256": "dd89e060cde720d5551ed3189306397713fe71d558fc3f7ddc229134cfa9cd73"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/data/undated-target-mae_mlp-mae_gcn-units.xlsx",
+      "bytes": 4962,
+      "sha256": "79586165d64b887b513bb99e45d0bb2c0598c05c32dcccc1bab78488be66913b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/data/undated-target-mae_mlp-mae_gcn-units.xlsx.meta.json",
+      "bytes": 773,
+      "sha256": "ffa4d409a8ce861405d9b7cb1290a33d933df02bc18e8dcd067d794e162768c1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/manifest.json",
+      "bytes": 11247,
+      "sha256": "e7fae502ecb38d6b0a7f371b41b843783074f31a0b4ee4c47e441f6344558096"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/notes/2024-Project-Alpha-meeting-2024-03.md",
+      "bytes": 277,
+      "sha256": "42876943129d30697bf31cbe4ceea2007418dececda66f1f53f8ae0d10add8e4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/notes/2024-Project-Alpha-meeting-2024-03.md.meta.json",
+      "bytes": 754,
+      "sha256": "fd8277c2df0daf91dca4591b634a5375ff49d01c91b9309219f26a35c64e8725"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/2025-Graph-Neural-Networks-for-Molecular-Property-Prediction--5f08c552.pdf",
+      "bytes": 34356,
+      "sha256": "5f08c5529931e9566c08a775de3b939e36ff100168d511a487b2156b4f7f8a46"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/2025-Graph-Neural-Networks-for-Molecular-Property-Prediction--5f08c552.pdf.meta.json",
+      "bytes": 839,
+      "sha256": "827b84c40e59ccee00af168a63e7db7a74a9a98465ffd7c0c6b8d15c30841d1c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pdf",
+      "bytes": 34254,
+      "sha256": "6f788fefe601b78254f47bb10f79b2728ecde3ab9200244f61805ad4bc3755bf"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pdf.meta.json",
+      "bytes": 839,
+      "sha256": "990c3d359dcd4198556ff5c263d60997857f68b48cc78c0219f0789a6880b3bb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/scans/undated-old_paper.png",
+      "bytes": 5038,
+      "sha256": "96c9f7270db3fb9eb2d76be668b5fb278ad4efaab106ebd57eb411f28126d6f1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/scans/undated-old_paper.png.meta.json",
+      "bytes": 731,
+      "sha256": "eb62f7e67b7540011520ee23ac04b014ab96beaf849e05bb898af67914411926"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/slides/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pptx",
+      "bytes": 28316,
+      "sha256": "8f41206bbdf13d4ffee16aef6487f02ffaa6a3bf61876ee7f60f8569c49a8876"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/slides/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pptx.meta.json",
+      "bytes": 830,
+      "sha256": "443fe043077e6786a63a1f130fbc9be51335761be6039a6fc2bc67ad7f069179"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/result.json",
+      "bytes": 94269,
+      "sha256": "6799fe16eab54bdf21ae50917be849ed390a699ef46584e788e65e1892d81146"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_classify/tree_diff.json",
+      "bytes": 9643,
+      "sha256": "5f716dc38fcc2b861988e963cf133688df89da938824f195361c7066d8b1d447"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/42876943129d_notes__meeting_2024.md.txt",
+      "bytes": 277,
+      "sha256": "42876943129d30697bf31cbe4ceea2007418dececda66f1f53f8ae0d10add8e4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/5f08c5529931_papers__gcn_2025_final.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/6f788fefe601_papers__gcn_2024_v1_draft.pdf.txt",
+      "bytes": 517,
+      "sha256": "f5f20422187f1dec97352add736b0fec62d15bcc8bb33ba83c01214ab7d386fa"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/8f41206bbdf1_slides__overview.pptx.txt",
+      "bytes": 137,
+      "sha256": "e3c1937a53de24002dad0d7ee88db68072aed1486464577ccb6f5506ebcbfb1f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/01_slides_overview.pptx.txt",
+      "bytes": 294,
+      "sha256": "c7127bc4f92fa2877a9b5fed2f9e1ee00be189db9072a0c78d12ffda85e0eae8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/02_papers_gcn_2024_v1_draft.pdf.txt",
+      "bytes": 691,
+      "sha256": "210bdf60578a8044b006fbc8d3f805c195a496c5c3d1d0808e75312187634cd9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/03_aliases_gcn_2025_copy.pdf.txt",
+      "bytes": 736,
+      "sha256": "5c19921c03d8d8f58dee221dc7e2b485514a076dc2021ccb4f45039f2a9745a7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/04_papers_gcn_2025_final.pdf.txt",
+      "bytes": 736,
+      "sha256": "9b2e9bddcd28e15a940dd33987a555b3ad0dc290aa10c498ca20c3d56a1b6dbd"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/05_notes_meeting_2024.md.txt",
+      "bytes": 438,
+      "sha256": "b485dee9707bb3c209aa53d8dddf5f655e86e69ee13ea215615eb51d449c3ff7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_review/result.json",
+      "bytes": 81215,
+      "sha256": "386c03a9fe91f7d5a3cc0476fd4a823bb6cb347a33889b83592b9f245a3c8399"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_enhance_work/ledger.json",
+      "bytes": 2321,
+      "sha256": "d713aca744e576934aa96a5484f02a87acd7a69331ef1f419c49303e25320720"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search2/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search2/evidence/extracted_text/5f08c5529931_papers__gcn_2025_final.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search2/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
+      "bytes": 736,
+      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search2/evidence/hits/02_aliases_gcn_2025_copy.pdf.txt",
+      "bytes": 736,
+      "sha256": "dcd0fb0760f22b85b42a2ef8d74f020c4d833e6127239dfb68d74ba7414c8fda"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search2/result.json",
+      "bytes": 69213,
+      "sha256": "ac3da6b2dc8071c9d9a3b4f92b7d053f4f54b8bf49d4376598ac64e784473852"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search3/evidence/extracted_text/5f08c5529931_papers__gcn_2025_final.pdf.txt",
+      "bytes": 563,
+      "sha256": "42891f4fd478fb4a661d09d422cc2e7070f694cf690e9dcb8d74c67b6649bc72"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search3/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
+      "bytes": 736,
+      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+    },
+    {
+      "path": "legacy-bohrium-weekly/_test_search3/result.json",
+      "bytes": 66301,
+      "sha256": "de520f00f6bf4bb9973019a686f07268bdf7b0fd15a96141d4f1c32744a79293"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/GITHUB_URL.txt",
+      "bytes": 100,
+      "sha256": "ca408ff405e6f5e65d998996ec54caa15cda9b573925e6a9cf4620af043e23f2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/SKILL.md",
+      "bytes": 10310,
+      "sha256": "cd31ca55c1713757a2b4bbd0f60188d97941211d13870de8f370d789f434e1b8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/SKILL.mdSKILL.md",
+      "bytes": 10310,
+      "sha256": "0b07b884d8050dd48b02e59bba1622e889f465a30e48dc926723da226a0f3249"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/GITHUB_URL.txt",
+      "bytes": 100,
+      "sha256": "f4227db37c26361c57e1e6b6b56b3342527921b8874a569bc09fdc670f194a30"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/SKILL.md",
+      "bytes": 10180,
+      "sha256": "c3e82e01116c67b53a175e1e6424b2b88de04389776377c991d71437681d4751"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/SKILL.mdSKILL.md",
+      "bytes": 10180,
+      "sha256": "593dda478c391aa92f0284aa2860b7540c059ee9ffab66fc713b49bc631d1b34"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "254dec8b121cd07038cd1085de5db5721f224a3d501d66e15dd55b2769daa8eb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/SKILL.md",
+      "bytes": 11618,
+      "sha256": "b84ae134fc97af14da90b6c9aeb081b0b1055d72148f8ea684cc4aa21875bb02"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/SKILL.mdSKILL.md",
+      "bytes": 11618,
+      "sha256": "102edfa14ffbcc24612ae43f95a1842da478ca23a6464228434e955dfadc7c3f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "196ce414f71a281e4a902dec05829cde3e02abc749013bd41b63336ff727ee00"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/SKILL.md",
+      "bytes": 11227,
+      "sha256": "0f9b6c58266f7cc87bf8b314ab5808a69351ab606871d4412fc23f94f2a0cd80"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/SKILL.mdSKILL.md",
+      "bytes": 11227,
+      "sha256": "6dccfa4c288490ccd4c3f3b96af70719cde5b5d5ed8afeb31ee60fb8d7d381e3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "95f29e95bf46cca3369a44ad7d24db923452444c840673be632f9e226e5f799d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/SKILL.md",
+      "bytes": 10212,
+      "sha256": "6ef09eb5f3bb1c25a722e9aa12cf5ef2035091a464b8e84208390f2bb4e28d5e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/SKILL.mdSKILL.md",
+      "bytes": 10212,
+      "sha256": "0a41ac7ecf1bf395b6cbf52d81065004ed3c03c97afa7f63aa3bf562095f67b2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "133cf0f1336a6f48cb531676d8e09f05df9bd80d9dcc9a0816943ec1404c3b4c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/SKILL.md",
+      "bytes": 11245,
+      "sha256": "a13cd09a924f84996930a16b261cbebcdb1c810a6e77e6ced89a6574fe38e8cd"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/SKILL.mdSKILL.md",
+      "bytes": 11245,
+      "sha256": "ad64af98fd8565d4cd4a496786e4afcf22e6ff75cdde9f3f993c356abb687537"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "431c56986e0dc9539c51c5e74f7ecee4c86bf2ecd2fba9d35c4f1ad4db3ea555"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/SKILL.md",
+      "bytes": 11300,
+      "sha256": "69fa2db30640ec4cc994840ffd29f112ba04ec84b28e0cd7e178e523e576d60a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/SKILL.mdSKILL.md",
+      "bytes": 11300,
+      "sha256": "24cb948260ec1e383ece63f9809511c737b4542a89e082badd191d9cc132a204"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "5209814296d90c1ec10569caa169bd0c58aa097e33eacdb6a6e2698343f8f7f0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/SKILL.md",
+      "bytes": 11168,
+      "sha256": "4609e3ba4d4099b866d602644149671d8e7aa150b901dfa15b13e551e2aad0d3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/SKILL.mdSKILL.md",
+      "bytes": 11168,
+      "sha256": "432f9423040c785abec1958822a9e0fe4d3877d712eb9f711a61cc7b0051e980"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "b17f9bdb722f35ee0024553602749437a2d8430294f2b840aee31799e3b9760e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/SKILL.md",
+      "bytes": 1662,
+      "sha256": "e908ee172ea73ba22a4a4fb447accf89fe114ba1166c5f4ab96c0c8782e5ea71"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/SKILL.mdSKILL.md",
+      "bytes": 1662,
+      "sha256": "748051a3287d125728ca808c84b7f16c7eaeebb38ca1a3341d91152efb6b6d27"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "d300df2d40caf0feba939917b04dd6e8a1729c068d296847c9eead69d07ec376"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/SKILL.md",
+      "bytes": 11000,
+      "sha256": "b4c33104933d2ac2e5d4140bd8f0398c09a02255ecf7334e9e1fed87335417d6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/SKILL.mdSKILL.md",
+      "bytes": 11000,
+      "sha256": "cf2635653b349a7e71dfbbf1a28ce7097886b8f8351903f97bcda08677d41d40"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "8e1c442ae9d8c6fde8833f42ef480808ac78ef9319e103699e03ddfe3a299f2a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/SKILL.md",
+      "bytes": 11288,
+      "sha256": "3f95fe2485aca99747440494905eb8761e9e46077b39111d7ce0c602a513beb1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/SKILL.mdSKILL.md",
+      "bytes": 11288,
+      "sha256": "7f872620f740a230132c471e0b31d90bcc7cf152ca7ed1cf6855f690022ec496"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "2ad2c47600e22de53b03dbe67d243ce5d8e62f89e3e7c0d9041dcba6e8b01d05"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/SKILL.md",
+      "bytes": 11312,
+      "sha256": "7a8fe04b359ed906c3b82b777fca8178a17d9ec716618599db6c4af8239e2dab"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/SKILL.mdSKILL.md",
+      "bytes": 11312,
+      "sha256": "f0a34c48d23e9a1883410f6e5e8401571f81f44e8c4e110a850a55d57a29ea47"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "4057962e54f3894dcd6c70cba71acd8d1625bf63283cbfb4fcfde1560e593e61"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/SKILL.md",
+      "bytes": 11126,
+      "sha256": "9d67846cea07274de8471485cf097060d9f72b07c139cd6a4e7924de53f0b090"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/SKILL.mdSKILL.md",
+      "bytes": 11126,
+      "sha256": "1b40dd1c04c00dff75827f82461909fccfc38e01369dbaef01b86b1ef38406e7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "598869b349052a3f1686472c093e4e8f393145730634dddd6a4b5973f2da9148"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/SKILL.md",
+      "bytes": 10773,
+      "sha256": "f20f76ba4daa6e920fb41cf6eae29db742d31d3687f459897c454835738e6a5f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/SKILL.mdSKILL.md",
+      "bytes": 10773,
+      "sha256": "e68ec85da22b871ae72be52e8d80fa0a270a77f7480250fd42f7284b60cc7b47"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "85b37c118b2303655a0dbf1f44b21f7930fb377aca11383379ad285cb4ffa617"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/SKILL.md",
+      "bytes": 1648,
+      "sha256": "a1aa0920765b7c1de141fae6a94d05c880bb813ad0b916bc612116f55fda0035"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/SKILL.mdSKILL.md",
+      "bytes": 1648,
+      "sha256": "eab166a73e725b6dfa25dbf368b7dc84a0befe039c6a8ede6f4fedbaa3aa372a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "31194691c7ee3a2721672d91bd3b101f71b78fc2d38e3990029f3ba24fe0e31a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/SKILL.md",
+      "bytes": 11076,
+      "sha256": "32792e7ec29412e45f6f6e814606a3e94d44267c8cb041292a4b2803ca90686f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/SKILL.mdSKILL.md",
+      "bytes": 11076,
+      "sha256": "67ab0296937d043a2ec2369fc4217f17031fd0b7171ea9e0f4ec5089facbab21"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "b2d9bc8081dddf03715f3e0d1ba08c383878bbbc09ff03f961ada24d433aad54"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/SKILL.md",
+      "bytes": 11224,
+      "sha256": "a81d07515b8c3d4e6b590ffaa30551c3c3a30257fae4402457a86f0c6499b003"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/SKILL.mdSKILL.md",
+      "bytes": 11224,
+      "sha256": "7d1118542c34b71a50722dc8e252b5d3a7ece123d5599aec4df1f4c5c8408877"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "e5dcb61d9601536bdb28e3d713778e0f6e081014a1cfdbfb7fd6dfabcdc25a22"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/SKILL.md",
+      "bytes": 11283,
+      "sha256": "03cd12536c67b4f670f94a8f410d164589ee6b7703cde9647bb3c1a47a6e28df"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/SKILL.mdSKILL.md",
+      "bytes": 11283,
+      "sha256": "43d313a44239b6161d2a44a105de67656c2633e7015855969218fae3ff45f42b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "de4f48f81f39fe26f106ccdf0fcd399fbbc3d55a90e9b35be8badb1e3d7c380b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/SKILL.md",
+      "bytes": 1650,
+      "sha256": "636b3d5d35dab5062504d47e0d37f6bda53ff5a23b9a9adc877f91cd07a42847"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/SKILL.mdSKILL.md",
+      "bytes": 1650,
+      "sha256": "9ecc1f31ecaf192d07f649745b91add933fa0bc51c8c8f69c748e0d20f0aa33e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "b9072a08509e383ee8872fa075b71b30c7134f020e00e8f7a8e3f68418e4052e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/SKILL.md",
+      "bytes": 1651,
+      "sha256": "ab17fcae09429036b2856783abfcbc65fcb82658130dd4fb9b5304d753f534bf"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/SKILL.mdSKILL.md",
+      "bytes": 1651,
+      "sha256": "d61066a3303459e71e3bd3b8f13be55308c0adbd17898db7ec10eba1e80e8f38"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "0d0a92bc0eacba3b603b2f14e046bc15c96e98f84a92024459e360bfa90e1d86"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/SKILL.md",
+      "bytes": 11206,
+      "sha256": "4e8b44321e898bffadf0000f28745b8295c3f796a316410d82350696db1a3f57"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/SKILL.mdSKILL.md",
+      "bytes": 11206,
+      "sha256": "b6de7701e38ff99097c8902c49de9996f58be04c691b84de0c4f9147ca129008"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "530dd40eaa0be40b9ad1ef8c8d6e41d168f08ca531f4cc20a24597878c8c4ab2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/SKILL.md",
+      "bytes": 10537,
+      "sha256": "f30a866f650fe08677fe4c24ef3770ec3c112fc26c2c4e839882067a6c6187a3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/SKILL.mdSKILL.md",
+      "bytes": 10537,
+      "sha256": "2c1f18ecde770c4af21843def44fee04a28926bf23c5d43cab93e6bfa0be3663"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "4549fa0fd1dea42e42ecbb5dc14d50c9d3dcdacf7a205323e3ee00c365eaf4f0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/SKILL.md",
+      "bytes": 11170,
+      "sha256": "d9723d460479dbc907e922567b87ab7447b202a6c62631de8533edbabf83cbef"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/SKILL.mdSKILL.md",
+      "bytes": 11170,
+      "sha256": "79b5349c3fd4a918e7ab842acc495571fb656d18b8315872a8d438632b0c3714"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "748f3f14e1837e7d2c959e0434baeb9838e0fc5af7c2407820e5650f27fe1a0d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/SKILL.md",
+      "bytes": 10249,
+      "sha256": "53c4614ba1ca26d4ddb1b03150c20a7d8c4e320f647bd16634d77d9ed5d0968b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/SKILL.mdSKILL.md",
+      "bytes": 10249,
+      "sha256": "7c1ff198e28e6e5244cbb2adb469c4d36764e46c2bb1b91e98be2c279d37c3f5"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "3d16e084fa03730a239232e21c6d07ab0e7610539396f039069ccd876519b829"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/SKILL.md",
+      "bytes": 10312,
+      "sha256": "578461a2c37db26e6ab519a4cd9d61e65287b2d75a3f26a94d2d15fd02148d6a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/SKILL.mdSKILL.md",
+      "bytes": 10312,
+      "sha256": "3b8db5f110e45e0790b0072f77a08a2a0ea864acf058be46064e50eb21aa8972"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "f28956f21e3ea74da5dcc3a8cd8b684b9d65b5ff98d712e776c2ab1756fe6558"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/SKILL.md",
+      "bytes": 11269,
+      "sha256": "b65c44f524f948aaa9942fced5920337f3e99fec291ed76b0a41aa78beac28f4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/SKILL.mdSKILL.md",
+      "bytes": 11269,
+      "sha256": "b96a31f9a9c6a94f4354be5c66db0967323ec27da096c13fc10ca10bbc0e345f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "24e71330dd121eb549b29089bb840f8dbd5fb940cbbc16dbd1ba3e50fcfc5d04"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/SKILL.md",
+      "bytes": 10520,
+      "sha256": "cd82948e1d0787dd1c93cfd332a98b38857195a5e5cd0064c36dcb6508a1c8ab"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/SKILL.mdSKILL.md",
+      "bytes": 10520,
+      "sha256": "ad5ffe7aeecedbedf724156528c4e4d026cb9086611ccf063c63bef37630a587"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "9353116647f48e3a5abc10fb9521e92dfe9c2479c049d61b41778c9256ee82b3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/SKILL.md",
+      "bytes": 1648,
+      "sha256": "efe29859eff8321e512df14fc85fb38c006b051afb128baf151ebe9be5e984a2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/SKILL.mdSKILL.md",
+      "bytes": 1648,
+      "sha256": "eb394612b9e1b7f121c4facc2fe117035f8b3d1eafca3c79438a5daccb2e314c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "5e824896c920394dcc2456a3ddba49f043e49993952b9891bf47d302ae0853c4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/SKILL.md",
+      "bytes": 11139,
+      "sha256": "9dccdc14a381349b763105a83880e7cf8a3011e113965700e6cea6295afbd93b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/SKILL.mdSKILL.md",
+      "bytes": 11139,
+      "sha256": "bbe469fdf6df41855ae2bb5e01bd3d47fa2b98f01569d3fdc1181c8d21a7c9dc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "846e130c5ffb063120c1cc68ffe08de5589c39eff97ea76ee3ebccdbc978ad4e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/SKILL.md",
+      "bytes": 10613,
+      "sha256": "9ee362acff5f9745e6e3d07dd09fb4da0f63684d65ccac7fdca3ace05c5f97c4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/SKILL.mdSKILL.md",
+      "bytes": 10613,
+      "sha256": "58863d93a944216d828e87018a657e70a96155822090790175d91f9416305f9c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "f4459d4022b5d96baa204f2b79fd45ff3f490e14bc4603f409aac056918a92de"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/SKILL.md",
+      "bytes": 11242,
+      "sha256": "26afa3ef7f9731033400a7df870c4233833240ca9c05d204cd6d77e60e0d9180"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/SKILL.mdSKILL.md",
+      "bytes": 11242,
+      "sha256": "bb0d43bbe436c024559ee10fbd62384172ef952bb45637bce02f68a299ccac3d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "7659c358b42dcf8bc495d61157f64e92c46cea820b5dae335ec187f02f43a8f1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/SKILL.md",
+      "bytes": 11434,
+      "sha256": "b22087c6469a3bc51d2a512c40447fb4368dac99dce4621ff579b247d3621478"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/SKILL.mdSKILL.md",
+      "bytes": 11434,
+      "sha256": "25eac7f956b2d89e8c70262d76f53ceaa030d78c83e1ff33c392684cd1bcb076"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "4619646a8af297f4cb1c466976a907fe9234e7aba708789c2e783265ba3d209f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/SKILL.md",
+      "bytes": 11025,
+      "sha256": "9393ed0612b83da95654b34baa0a8e4d0eb97e9a59591382b761625785118d03"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/SKILL.mdSKILL.md",
+      "bytes": 11025,
+      "sha256": "70f60fc886ee5225a8a01c81f18f15e1911d16e1513cfd4130874020a149d903"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "806e5661a4125c2b8c9685878ac0a54de417cde3be3cadc0adc2979766224cf0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/SKILL.md",
+      "bytes": 1644,
+      "sha256": "23278f57326a76ad336dbd7b701c05dd42a2e9bc09aad0680151efd37a8c5785"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/SKILL.mdSKILL.md",
+      "bytes": 1644,
+      "sha256": "fa96c28c9cbf0a4aaa637fa3089f1652692c5bed4e3699974c2eb4edb89571c8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "3849d6b88e23e397f04cd57b2540484637e6d6dfb0caa973f5eec3457dc616da"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/SKILL.md",
+      "bytes": 10594,
+      "sha256": "a3bb17ff2df6f56936d36eee054a7ad51612d0a843e2cc8c071c2ebd68608d70"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/SKILL.mdSKILL.md",
+      "bytes": 10594,
+      "sha256": "5cdad6c11337c82e5592b02dabcbc64fd2d3aee18c019f61b2e081668fcaf738"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "3e66d9a23a2c5f9dc3f97869539eb27d096d8ebb8103dbbb8c5c645e5945878d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/SKILL.md",
+      "bytes": 11467,
+      "sha256": "a2b9075873a922be1ce0b63bd8576c30552e4f6f08a088d07c008904b89d36ef"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/SKILL.mdSKILL.md",
+      "bytes": 11467,
+      "sha256": "a1ae8917e944442142d5e65d0e7923b2ffcec37a737ea64b5fbe9b64066dffc8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "15aa15a97dd72be4bd4ada66c36108ff672ac3d65e587275b1d2663349a11df3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/SKILL.md",
+      "bytes": 1648,
+      "sha256": "f2a521f1b02af2547e9f48c09ef4618bb27de361110567ddc2750c816383957d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/SKILL.mdSKILL.md",
+      "bytes": 1648,
+      "sha256": "1acbc9b722178d83af3f5d61c1955f974f106b9025178d4f588d39cde5c03b94"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "ccef4599b8190e46dc113e321fb65abf5f408b68e9a4e02f2d4c5d84a67a41ed"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/SKILL.md",
+      "bytes": 11008,
+      "sha256": "110356f537961abf37e09f17c789914cac9e59baf9f75eb4b32852941f0d939e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/SKILL.mdSKILL.md",
+      "bytes": 11008,
+      "sha256": "0487fc0667582250feeb125eb512f98d9c0abf18c7b36c7a126d91aabec3ecb0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "e5d5c4f153fcf1bef2739cbec44d36497ffdaadfca4e63e938be31e595b05256"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/SKILL.md",
+      "bytes": 11263,
+      "sha256": "013038c41dbd43444d0a9f8a505bb51d967db8313bbd0cbff0e590eae57b9b7c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/SKILL.mdSKILL.md",
+      "bytes": 11263,
+      "sha256": "9cf3e2ddcc25637929ed73dfada9b825acb148ac9ce18191a88a00e81d035c92"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "b62c4ae0f6e18fee8b8b8215355aa5513aee89316472be0cabcc4da11e70d2fb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/SKILL.md",
+      "bytes": 10210,
+      "sha256": "e555076202a4288f374ce199afdc2e3aa8e02ac4d4520732ae90b342656dd363"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/SKILL.mdSKILL.md",
+      "bytes": 10210,
+      "sha256": "7ba9411a4c3343e7aa0797f5cb145b33bb309e618ae5fe93aaa147a153cddc88"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "71876347faedce547db352166278201feac510968d9edf4996bc84c3a70d0a91"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/SKILL.md",
+      "bytes": 13228,
+      "sha256": "d37cd5d8aa857885ab2888681b25fe496d2afa00e24d64de9288b0ee9e7dbdf0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/SKILL.mdSKILL.md",
+      "bytes": 13228,
+      "sha256": "21b71c4f4f9b530c71e3bbaecbfc6eba31ba4f1aee240d4982ec51bf798576f8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "126e869392f8642db01341435d4f5c60f6a07d3113ba609fc7e971136751edbe"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/SKILL.md",
+      "bytes": 10786,
+      "sha256": "0cb516421099ae62f6f471c67190eb08a4767b77c8a2cd9e900455a7d9ef21a1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/SKILL.mdSKILL.md",
+      "bytes": 10786,
+      "sha256": "0f9185681b4c7f2593dcfef6e8579b7f2607a0ebd9f6ad36b71051e852044bc3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "fb119457bbc99435f3380e5c7360e0011b89f4fe4a0a107bb737350d4e53cc2b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/SKILL.md",
+      "bytes": 1656,
+      "sha256": "5d7012bb85c9e5a7b5a2a21848c87e916796d6be689100d203a465192521bfa7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/SKILL.mdSKILL.md",
+      "bytes": 1656,
+      "sha256": "6a63bd85c07881732ed4ca606427ee31b5f4b27c2a21c983a6389128eb357dc1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "ed54633c2b48ffec42b21fcc7ac71e91cf1a34a4e5f99f44a06eb3ed4d51cc88"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/SKILL.md",
+      "bytes": 11210,
+      "sha256": "de6e1aadc7bcdde2d44030e2eb433739add9b38d5aeff5bd4fb6b596635aac85"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/SKILL.mdSKILL.md",
+      "bytes": 11210,
+      "sha256": "3228ca1a780fe48162cf3b811d8b5057b2d7fafb17cf01efad9421e7c10cdb51"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "be131b8c91d9f16c9323a9a3b7b03d9d1b825bc4b69b5de807019d0608b561c2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/SKILL.md",
+      "bytes": 1656,
+      "sha256": "50531e06057ba637d1f70398b440d124784e7f553132d5ad73af7f29953a9754"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/SKILL.mdSKILL.md",
+      "bytes": 1656,
+      "sha256": "26cc62d1270831286af57d785096d3fcfefd5c7395bdc5155b9a3a2683ac143a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "bccf33ab8e030657f7cddcb20b8a32884400934d7d711951dece738a023c15f1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/SKILL.md",
+      "bytes": 11218,
+      "sha256": "1e27c2ef74a56deaf41b49dc8ae30744e0a51aac0b7738535d4a5caa7692f616"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/SKILL.mdSKILL.md",
+      "bytes": 11218,
+      "sha256": "e03048485591c13fd59ae1b416006d77cf8d74b2f6a4956efd840b6a918daa99"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "d3d5db15899282a275a900cdcdc799b28f374ff6b781832dd6761e84fbc58c28"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/SKILL.md",
+      "bytes": 1659,
+      "sha256": "ce2ae27bf367fadac8c7c33e6ed4008b070c866950b39aef623bfdc0e10fc836"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/SKILL.mdSKILL.md",
+      "bytes": 1659,
+      "sha256": "dd2d4ae2a697940048aede3d687556fcfa3425f474e6ffc84da72e2376d5dbd6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "80767a6e26ad0b5bc602b5615604436740aca15116c3be70aa0cb839418038ee"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/SKILL.md",
+      "bytes": 11069,
+      "sha256": "b169a01c0636bc79db463e1be5031670ad5b242a5b0bfe939acc620c868d6d55"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/SKILL.mdSKILL.md",
+      "bytes": 11069,
+      "sha256": "f3a30b8aa7c4e2d62592f8c4fe0cc9ba8da4527b1cb6bdc83a51c5eee94ba6b2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "7490adb272d6f36eb156817b118c647b4fd20641205cd756d9202b660226a3a9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/SKILL.md",
+      "bytes": 11224,
+      "sha256": "72a53adf79eb3e9719cccd2ba34d7daf2dd44333ac0bd5714a289f65caa797dc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/SKILL.mdSKILL.md",
+      "bytes": 11224,
+      "sha256": "dd9be3eaa5461523bb4d28f95dc5f38020539c16ce191539bbe2e0da4fd1ed56"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "8486a9251d94e4cf845b47f97fc82ba8eb36f5db4ce9e8fcfde2f177ae90361a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/SKILL.md",
+      "bytes": 1659,
+      "sha256": "b86e6597e4de13f535c3f2e3007afb95637e040aab2c4a68d4d7b80ef9cee573"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/SKILL.mdSKILL.md",
+      "bytes": 1659,
+      "sha256": "ee85fc6fb2e897dfc22fbe33f81407ab6a1f0ebd237c1ee6018f1993617843c7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "01f530ea5fee6cd150e29408bd307dd0f27db9557380c2687ae4995d70d06c18"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/SKILL.md",
+      "bytes": 11101,
+      "sha256": "8be4e32a0fab0b34f23bfac2bc214d248ec030e5750f8f48febe0155ad34aac9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/SKILL.mdSKILL.md",
+      "bytes": 11101,
+      "sha256": "9159aefce37f86337e178d1c8db875b65b2377828990ae4598fd24272656228a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "3d002df4e1cbb5edc8e62f5cd34285ada14a3ac06a2b326d7221810dd21afb63"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/SKILL.md",
+      "bytes": 11185,
+      "sha256": "b808ddde3d142fb7ef82200a87a7f218227faed622b485e93485a83e72e345ae"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/SKILL.mdSKILL.md",
+      "bytes": 11185,
+      "sha256": "679c625d7a2235ea5760bdafb850c01632bdd07c204341058710edcf6282b4d1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "7d35474ccefda366e82481c9a643d45bba013fe04468ac852bedd286042e9eb4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/SKILL.md",
+      "bytes": 1653,
+      "sha256": "56b5b79d8b2f18e9573e24f7c88b2136155610bb0f9e3559364e01240b9c60e4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/SKILL.mdSKILL.md",
+      "bytes": 1653,
+      "sha256": "2d5ef60d8a2b1cc083b285eb9a37674610ba3754d002692c7e91e336e7b893dc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "bf3b8114dfe8ba6293f706f401c208b15fe7401d727eb5aa0ffec036f94cfd79"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/SKILL.md",
+      "bytes": 11692,
+      "sha256": "870d244b5c06ef2473df8fc0ef649cc93b872fe7f2fdcbb2499e597f67e1b7c6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/SKILL.mdSKILL.md",
+      "bytes": 11692,
+      "sha256": "d33565802e4fc72e60ec7574daf294ffb017ae9ed4b4fb47820631c6d91a4175"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "4dadbce0b5db2960f64f4cd373e880cc22ebe396b6ee8b47c34f1ef2a8bf2e9a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/SKILL.md",
+      "bytes": 11255,
+      "sha256": "35661907cae1a33bc966f515c4cfa1abbc1221780a06623ba6fe2c55e5ead146"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/SKILL.mdSKILL.md",
+      "bytes": 11255,
+      "sha256": "1be8c59c2a666942680c6e78c5b0c47d812c919d188cfdc1fd329b1702ff817e"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "a5fc0df96a0ff6ebb643c179e72e3f42094cd69c720cdb0c5ceab4a8aff00aaa"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/SKILL.md",
+      "bytes": 10838,
+      "sha256": "8626c100efa4571573f1177780899defb5ebff1e7e83ad4ff28138d15909b5b6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/SKILL.mdSKILL.md",
+      "bytes": 10838,
+      "sha256": "cd9ba8ba6983f35ba176a13f34de24d61d4106cf4adfd3aaaae309a7c8e180f8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "59c496fd043634e7f0dd35bfac9b28b957f41e0ce99a6f52ad88bca332928ce9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/SKILL.md",
+      "bytes": 10634,
+      "sha256": "239953db2ebd07a927a99d6417b6791d2c5450c1110a58e8965762f7093fe2f0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/SKILL.mdSKILL.md",
+      "bytes": 10634,
+      "sha256": "4240cfc25bd4e7e14c6ad83379f99a4223be56405946b24a334065cdafb91615"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "7171a4c7e9c1d323fb2c1f30937c85e81482260b43594197cf7b8693695f2143"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/SKILL.md",
+      "bytes": 11320,
+      "sha256": "50aec2f2590cb35c95425469359b2b9288cc4949199a7ed53a9c838d1f522bd8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/SKILL.mdSKILL.md",
+      "bytes": 11320,
+      "sha256": "1f227ab5282e470db4acc403a5f9b9ca6003282c66db40ad27130d13f62ed56a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "89c1f52dd1ee86b1b0feed7c11ef9da781f18a1f01a8441f322232c2f559a090"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/SKILL.md",
+      "bytes": 12144,
+      "sha256": "6d0255ce9ef8addf0ae8e6b797f77b3838cf1e930260f3de6941a74926a73139"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/SKILL.mdSKILL.md",
+      "bytes": 12144,
+      "sha256": "3d018eabcc21c04d58daadc5ab812e73680958debd5a6b2f8d35e685fe6c5fdb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "c39e583cc1f33675837ac0a3e387a98da452e7d7184d1d5b6a4fe90dec60227a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/SKILL.md",
+      "bytes": 11604,
+      "sha256": "2b5342710cb0aa3d53bc5ef9ed1797d032a17829f9c280b3b41c4bc616528bcb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/SKILL.mdSKILL.md",
+      "bytes": 11604,
+      "sha256": "7f2a93bf41980b21b2b58dc53858a16c6e2fa747f778bfdb3acb8b64acd16d60"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/GITHUB_URL.txt",
+      "bytes": 113,
+      "sha256": "19eaed71cea7b987340d11fd64b8442eb073e67ce9f53348a192f2372f591b79"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/SKILL.md",
+      "bytes": 10777,
+      "sha256": "063869815ce20e5f38847ac238b2ca40aa84b73b92f6b7000f137061ff2cb142"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/SKILL.mdSKILL.md",
+      "bytes": 10777,
+      "sha256": "28fe8045b49b7f20d57cf36a1a7bd6240634898ee4eeb43f17f38a91160ee2fa"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/GITHUB_URL.txt",
+      "bytes": 99,
+      "sha256": "ba5f0e80aeb30de3ed4634f55416cb263073e8a710cc08fd17cb856ce02b16e0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/SKILL.md",
+      "bytes": 11115,
+      "sha256": "0c412ca7bf9df95f750310124b9c1375298bba154297656a8bf4bdebf5ee5583"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/SKILL.mdSKILL.md",
+      "bytes": 11115,
+      "sha256": "0c412ca7bf9df95f750310124b9c1375298bba154297656a8bf4bdebf5ee5583"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/GITHUB_URL.txt",
+      "bytes": 93,
+      "sha256": "2c0f9eaefbd84ecdc7c2030ba5afc7aae7d2da327a64a107c00b8101c401bd39"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/SKILL.md",
+      "bytes": 10555,
+      "sha256": "b76b8cb88634e8a1d749213d19cd659d9b62562c8033c43c021ed9fd685853eb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/SKILL.mdSKILL.md",
+      "bytes": 10555,
+      "sha256": "b76b8cb88634e8a1d749213d19cd659d9b62562c8033c43c021ed9fd685853eb"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/GITHUB_URL.txt",
+      "bytes": 98,
+      "sha256": "fded5a529cd75326da8d5e49528d14c824c19a9fe583aa3aad0c7b5ae0dc3c37"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/SKILL.md",
+      "bytes": 10841,
+      "sha256": "9169e4a967aad350e2cdc9ce0f9edd669a8c0ee135287706a733407748d2e355"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/SKILL.mdSKILL.md",
+      "bytes": 10841,
+      "sha256": "fd57177a5560b5a20a0706afa6adf435a0e4a21dff1337b9ee0485715037c190"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/GITHUB_URL.txt",
+      "bytes": 98,
+      "sha256": "6571aff26dabad3c58eaee8450cd5f2c20cf420a235b16662876e6a28df838e9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/SKILL.md",
+      "bytes": 10773,
+      "sha256": "64d19d95108dc6d8560ff44e1fde0a1ed75d8b27581b833d12ba53023bbce83a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/SKILL.mdSKILL.md",
+      "bytes": 10773,
+      "sha256": "1aa1342a17da123b4895b016d01794848fb09e18e6e4f3ebef07c3333d0ed90a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/GITHUB_URL.txt",
+      "bytes": 98,
+      "sha256": "f0d08fa377eb45d1c3988d2ddbdec16fe16dfae17b99d10a905614e237b54579"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/SKILL.md",
+      "bytes": 11258,
+      "sha256": "151e87ee4bb3b3a20b46ef958608874adc50b57e0c766d2755324420f0a5b27a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/SKILL.mdSKILL.md",
+      "bytes": 11258,
+      "sha256": "ef7169f608816c7de9bf19eef349b99260ac42bd3efe2fe130a93d6919c6c94c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "4d795107b14b4fafac7c24920db668390c1a0cb762316030d3ddf5fd13181b27"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/SKILL.md",
+      "bytes": 11934,
+      "sha256": "405a08adddc51ffb4d6e71fc29f46e7b7e16a4846b7e80d3b21d43570b35344c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/SKILL.mdSKILL.md",
+      "bytes": 11934,
+      "sha256": "d8e1c39f3dc601454cd108b2c98a3120b29b191d2b56123ec0ba9651ef71aa45"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "5a48b09747374f5e13e7677c7bf1405b9ca3440bcafe107a3b6b1b5e00ff9133"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/SKILL.md",
+      "bytes": 1657,
+      "sha256": "23f1500c7d49ab36b5b5555c67b6a8a245622882499500852d7c5489249ca614"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/SKILL.mdSKILL.md",
+      "bytes": 1657,
+      "sha256": "6dafa07de5d9699b596e731a9f49fe413b55e6962c506f288a9d9411c15167b3"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "8d8a3c6f73480c3a5d620a6191af4b2b74010223ef4f6c7135d03d8cdd0d5ef9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/SKILL.md",
+      "bytes": 1666,
+      "sha256": "cb59f414a570c906cc4a9506b235155c186e6d9b305cc6f547d5d46cdfc31304"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/SKILL.mdSKILL.md",
+      "bytes": 1666,
+      "sha256": "b83296d7e05b086cf582465f6b5b36f984406522cd06c5d7c21b8bfe9b66eda6"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "ef1728b3ab1222e6f1e813ad7604e6cfbdbbb8703f9fc7a91ec40b8ebdc9354c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/SKILL.md",
+      "bytes": 1666,
+      "sha256": "95c9992a113560bbf3c5275892b754a4bd522249241e8b70ee900392019aa4d2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/SKILL.mdSKILL.md",
+      "bytes": 1666,
+      "sha256": "fd8b5913bc8a7dbd73e1055783b1cae93a7ac7179e5dea24566ba2e224b9266a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "58b881d1f4a6f094dd022b57e3b0b533d1af7ce6f7b9f7b2a1d6065dbb868f3b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/SKILL.md",
+      "bytes": 1666,
+      "sha256": "41ab2a301395453e27ef407d1937cb7f2de51ecd48e4b7eee43a0cba6bb77efc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/SKILL.mdSKILL.md",
+      "bytes": 1666,
+      "sha256": "4a614adc5545c2e101fc601c9f2de737a1e5225c95382cfdbc4ee38ea2e9e663"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "530e79ed51367f5fef46c499f4454cbc470086164837cc6412f76915318c6829"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/SKILL.md",
+      "bytes": 11794,
+      "sha256": "f0df23f4f68f49069c1350f02756068ffbc4934033334627735e942973ca058b"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/SKILL.mdSKILL.md",
+      "bytes": 11794,
+      "sha256": "a0fdb3e6cb9030466ff9a7c053cb7915bb7672095113a18e593485eaa9bb14cc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "48ba9d0df92caa1f4fff067a99f4b98771d1fa73023706d9c78da6b748db52e5"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/SKILL.md",
+      "bytes": 1660,
+      "sha256": "d11ead18a7741ea5f0ddcf0771f91bfee474264d36065683146d727b82c284ba"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/SKILL.mdSKILL.md",
+      "bytes": 1660,
+      "sha256": "41922d0b2e16203cb9f1f30811ac88bba86a67e65140a8e1fbe46290a2d94316"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "70d700664a746929801550222bac54e125e37641f82e4acf76563cfbc118f1a5"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/SKILL.md",
+      "bytes": 11858,
+      "sha256": "94076de34dc41345d5eef398428c600d576733c93cd76bde4bc3a313e3462ee1"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/SKILL.mdSKILL.md",
+      "bytes": 11858,
+      "sha256": "73123a60e6e1872c8e6ad8926851315804760d191f09cf740150465754c20a3c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "c3de9178c31d18cd4bd1b29d393709ce32f6d2f721e02253a737fc71971cc351"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/SKILL.md",
+      "bytes": 12034,
+      "sha256": "4cbb54954646fa19a53acffd49162a809dec549ba6251be1c8560b25f724e2d4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/SKILL.mdSKILL.md",
+      "bytes": 12034,
+      "sha256": "f1384b7ddb89ac71eefe6a278792e67d1209d7c5ec374d833e8fe6b7b5f1480c"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/GITHUB_URL.txt",
+      "bytes": 111,
+      "sha256": "3f3347b359f3f242dfb6c235dc5f417df3bc6d96798f912d5638a5f7785bdd3d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/SKILL.md",
+      "bytes": 13098,
+      "sha256": "70fc49404d85f4c1c9d00bfc4969078332f5a0fd88b6e7a234116c07f3265bb5"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/SKILL.mdSKILL.md",
+      "bytes": 13098,
+      "sha256": "25b69f19a7471d9057caecaae611b518af3f4985ce9ffe8f431dc0e3f0fd94f5"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/GITHUB_URL.txt",
+      "bytes": 100,
+      "sha256": "0fadace2ba3df1a8835b1e582e0dcec9146fffa07d6dae4e5dcd16e21cbf3d04"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/SKILL.md",
+      "bytes": 12125,
+      "sha256": "f771f21689815cc932588b200d1d1e75d2b1466c5928a212674bb8e48a5b9525"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/SKILL.mdSKILL.md",
+      "bytes": 12125,
+      "sha256": "f771f21689815cc932588b200d1d1e75d2b1466c5928a212674bb8e48a5b9525"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/README.md",
+      "bytes": 10245,
+      "sha256": "22d458ccea19ce73d181594eee974feaf06f49cca5120b64949df2f0950ccc33"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/bench/queries.json",
+      "bytes": 4351,
+      "sha256": "9dae9f8eb39f88e334e57d57e6281217eafba9622a7cfb35e97f2481cf8da332"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/answer.py",
+      "bytes": 27618,
+      "sha256": "f4c438839f328d94664abbefe11c0d9e7f54fca55a7cc2a2106a940d32d632aa"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/audit_enhance.py",
+      "bytes": 14304,
+      "sha256": "c78044c82dab26622dc4a3eb21c2e253ba64024a408ab68d8e05cb6c6c7baee7"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/baseline.py",
+      "bytes": 2466,
+      "sha256": "d6129d48a11e8cfaca2592660aeb2c8ca6911430e90844d8134ee042282323dc"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/benchmark.py",
+      "bytes": 5907,
+      "sha256": "5a5b446c39f8e5fe780bd3571f1a49fe4e24bdda600fe949ad55c4f153851c50"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/classify_enhance.py",
+      "bytes": 72263,
+      "sha256": "aa99fed76557ba379c8baacc7d59881fdc3c376fbb12851308675c13ab402594"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/datacode_enhance.py",
+      "bytes": 28304,
+      "sha256": "efdbf86675e702d2bf04bd9d47e0843cfc74a7e2dbbc6b42fe58dd8d45c8543d"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/enhance.py",
+      "bytes": 14914,
+      "sha256": "93ee9fe80250222ed19fd43889d4856bd7bb817f87de2453a3496fc226e122f4"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/enhance_v7.py",
+      "bytes": 7237,
+      "sha256": "3bfc02679d3f465b220511c133ccd1f5cc11708d8954d9e630dd878c1f77f5ba"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/experiment_enhance.py",
+      "bytes": 16478,
+      "sha256": "ddc7f19d01ba6c5f1dcd070b0838ad28adc4f2cbf0d7bf94287d08f35037692f"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/finalize.py",
+      "bytes": 62444,
+      "sha256": "93965ca256123970048ceb273e060b4b860bf85faf45f71379eac774265e6d7a"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/graphics_enhance.py",
+      "bytes": 9232,
+      "sha256": "1171091e63cb8efdfea66ee369c3d2025c606bbfe4178bf35f4c9ba36f547a18"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/lib.py",
+      "bytes": 6874,
+      "sha256": "0dc562659d4f6901330a0c37eccadf65f72b2de3b717c78084def2157567d000"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/reading_enhance.py",
+      "bytes": 9535,
+      "sha256": "3b5474fccb4f0a1122c796e6edb169b2077e09098e203f69ffc2b9520a9651c0"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/render_report.py",
+      "bytes": 10994,
+      "sha256": "76bc133a52a7b102f3957a50c60307dfe0ae8a1d1d4daf7f72e3fb6e26e47d23"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/review_enhance.py",
+      "bytes": 73754,
+      "sha256": "aed3d8f6896f73650f9682e63410b6f91b6e4c359dbc1c1a5b9d0d61ab39ecba"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/review_quality.py",
+      "bytes": 37154,
+      "sha256": "25dbc2eca58cd9f02d39ceb0447e52f8e38e712c13950789c880a329f9ac0d22"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/run_case.py",
+      "bytes": 19547,
+      "sha256": "7e381921a30239f99403023382e6be2df0d7984be2963952255df576031a43ac"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/scan_index.py",
+      "bytes": 35483,
+      "sha256": "43c4119be8c606e3514cb2ba1d11b6868eed467b92b5321ea6e0de5f34c4f371"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/search_enhance.py",
+      "bytes": 71913,
+      "sha256": "ada8bc86e47983bf35b6bafeb744e91ad20cfe5e8bb812f3591fe043cff981a9"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/search_quality.py",
+      "bytes": 41641,
+      "sha256": "9055098c2fd7125a3b9f0014f58fdbb9f3ffb6a4c552e5f469480261297def24"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/slides_enhance.py",
+      "bytes": 4832,
+      "sha256": "7c838da652729a3d0bdddcf3648964ddaff4c41a65ec15c1805eda6da22a52c8"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/version_metadata.py",
+      "bytes": 17674,
+      "sha256": "2a1fe07d1a99b13bde15aea77327e6e84eeec3223221fa8398a6a8aa8458d426"
+    },
+    {
+      "path": "legacy-bohrium-weekly/skills/common/engine/writing_enhance.py",
+      "bytes": 83197,
+      "sha256": "19d3dc93f09d180f9a45cf30c190a116bc875ea9080582ba71adb19fde502819"
+    },
+    {
+      "path": "legacy-bohrium-weekly/tools/build_submissions.py",
+      "bytes": 5007,
+      "sha256": "e1417cd3e75ac18820d8c4bcbeca1a743a65560de7aef12783a017a9047ff8ec"
+    },
+    {
+      "path": "legacy-bohrium-weekly/tools/gen_remaining_skills.py",
+      "bytes": 11195,
+      "sha256": "efa8ae6827fdaa4dc247a27adf74b983d061674118200fc9819b75ab4a71e785"
+    },
+    {
+      "path": "legacy-bohrium-weekly/tools/preflight_submissions.py",
+      "bytes": 5114,
+      "sha256": "499b3a9eafb8e28aed534167c6ecf68f4512946f535a65c2fd7a5c9a7e4c53a2"
+    },
+    {
+      "path": "legacy-bohrium-weekly/tools/preflight_writing.py",
+      "bytes": 6678,
+      "sha256": "2146343ea34a67069e15edc5b8cd99161e7987708f9aa7a68239784186a7ec12"
+    },
+    {
+      "path": "legacy-bohrium-weekly/tools/rubric_eval.py",
+      "bytes": 13803,
+      "sha256": "d373e3d1de3594c9909a5c54d8560cd12efeb55b47c0285cac97f537f6ff0856"
+    },
+    {
+      "path": "reports/FINAL_REPORT.md",
+      "bytes": 2123,
+      "sha256": "e3b7f5b4b7636b1768bcb11ba258bfeba89dfe2b293112fef508529e8a284bbd"
+    },
+    {
+      "path": "reports/UPGRADE_REPORT.md",
+      "bytes": 1452,
+      "sha256": "c3dd33c64dd57aa0ff039ddbbb7a159921de0a27ec9c6f72f0f10fd5ffaba2b2"
+    },
+    {
+      "path": "reports/december_attempt_counts.json",
+      "bytes": 7907,
+      "sha256": "2586c97f89718bc232c0734461f49e1a178d38fe19b8e335fdd9228ab3298049"
+    },
+    {
+      "path": "reports/delivery_manifest.json",
+      "bytes": 141303,
+      "sha256": "b2764ce9aafd479b54a1e1fe9fa00bb689191a66033146e79fdf78875d7d9d7d"
+    },
+    {
+      "path": "reports/regression_report.json",
+      "bytes": 5811,
+      "sha256": "628bd41e18ee13bf037f28390738acb06e09fce18bd32b8ebf3ed46d76fd4e12"
+    },
+    {
+      "path": "reports/writing_bench_report.json",
+      "bytes": 1220,
+      "sha256": "f157dabfe8d723fe9fe46510da9c2e2c62156ac7dd6cb382f9a480c14ac0b7ea"
+    },
+    {
+      "path": "skills/academic-ppt/SKILL.md",
+      "bytes": 1856,
+      "sha256": "e8d0cccb4f85fa51cccecb6401539921ed384fb8cbbe187a5d3b89be8bdd113e"
+    },
+    {
+      "path": "skills/academic-ppt/options.json",
+      "bytes": 39,
+      "sha256": "e16363c5ca70642f058eb77e84059bd361d663a8538690f70ce7c820bce45e05"
+    },
+    {
+      "path": "skills/academic-review/SKILL.md",
+      "bytes": 2052,
+      "sha256": "2a7c1dd564b06d3d2cc7b448fc928d040b35c165af7bd33d2679143c78cc9053"
+    },
+    {
+      "path": "skills/academic-review/options.json",
+      "bytes": 39,
+      "sha256": "410e32211954292bb29f73c4f9d3e39e962983e7cb7575813bc79b78f9692daa"
+    },
+    {
+      "path": "skills/academic-translation-validator/SKILL.md",
+      "bytes": 1969,
+      "sha256": "75e6d7e9155f3aa1f4ff059aa4ada62b7f5403b7de12645cd710b0232ba5b7ad"
+    },
+    {
+      "path": "skills/academic-translation-validator/options.json",
+      "bytes": 96,
+      "sha256": "4cc798adadef0d4e4bffff8fce3075a7e508508978c6aafcb5ae5f0299e0f6ff"
+    },
+    {
+      "path": "skills/academic-writing-cleanup/SKILL.md",
+      "bytes": 2056,
+      "sha256": "48975a5c031b5d64060aa3670cf35e70914f72c24413995212db2860e067e4ad"
+    },
+    {
+      "path": "skills/academic-writing-cleanup/options.json",
+      "bytes": 62,
+      "sha256": "d5e1f55aa030973cab12ee7a31509ab95663b115763304bdf7176443e5fa9dbc"
+    },
+    {
+      "path": "skills/bilingual-terminology-builder/SKILL.md",
+      "bytes": 1984,
+      "sha256": "da79909896828719f2a8f2cfb60a1648f419bc7375ed84e42e3fc8245d1c4a88"
+    },
+    {
+      "path": "skills/bilingual-terminology-builder/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "skills/defensive-expression-rewrite/SKILL.md",
+      "bytes": 2069,
+      "sha256": "ee7003ec8dbde9ddaa0e0a981a2141400942cbff978372b1b8cd145a6656173f"
+    },
+    {
+      "path": "skills/defensive-expression-rewrite/options.json",
+      "bytes": 60,
+      "sha256": "86db40dc71f1b8c28b7161066d537a626d511e7305c2d8d9f1fd5e5dcbf2e764"
+    },
+    {
+      "path": "skills/editing-scope-classifier/SKILL.md",
+      "bytes": 1872,
+      "sha256": "2516c4f8e6f2b1e20ffb8bce67d8f097fdab839b2bcd00d218e4b33c87596f7c"
+    },
+    {
+      "path": "skills/editing-scope-classifier/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "skills/experiment-design/SKILL.md",
+      "bytes": 2043,
+      "sha256": "c3f6ef25efd00c2402a4e02056e27d56634daf9e247b5be85bb3c3feeea7b782"
+    },
+    {
+      "path": "skills/experiment-design/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "skills/fidelity-rewrite/SKILL.md",
+      "bytes": 3225,
+      "sha256": "54d42531a8d048c4f7345fcc0f4b0355a3214cf4ed30f4d7ef5cbdfa84540c24"
+    },
+    {
+      "path": "skills/fidelity-rewrite/options.json",
+      "bytes": 91,
+      "sha256": "0faca388210794a0eeeb4f9a2c0317377da2a38a116423f2dba2445ce01a3355"
+    },
+    {
+      "path": "skills/literature-knowledge-graph/SKILL.md",
+      "bytes": 1868,
+      "sha256": "4c36efac6436a5e6a6c8ba099e6c6e671eaf4726f5a13acb87480a1dea21dcda"
+    },
+    {
+      "path": "skills/literature-knowledge-graph/options.json",
+      "bytes": 35,
+      "sha256": "3dd65e97e53f652202a5d9dd28212aedb169301cbaadf6f36810faddce3f0db5"
+    },
+    {
+      "path": "skills/literature-review/SKILL.md",
+      "bytes": 2107,
+      "sha256": "52c5c9a8bc527430aa6b277d220ab24be8325928e89cb9ba564399f82ce9c863"
+    },
+    {
+      "path": "skills/literature-review/options.json",
+      "bytes": 22,
+      "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
+    },
+    {
+      "path": "skills/literature-screening/SKILL.md",
+      "bytes": 2349,
+      "sha256": "03acb4219724d7668343583eb1d69c11164d5635955b0696137935bbab03a88e"
+    },
+    {
+      "path": "skills/literature-screening/options.json",
+      "bytes": 18,
+      "sha256": "840e671a2dc78094e82f11253657ab4a157004f88802ab45dd793a300983b138"
+    },
+    {
+      "path": "skills/multi-document-compare/SKILL.md",
+      "bytes": 1939,
+      "sha256": "bc50395d54f740fdbb40860e4c05c9cdcd8221b884f59bd3c2374c371775c50b"
+    },
+    {
+      "path": "skills/multi-document-compare/options.json",
+      "bytes": 22,
+      "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
+    },
+    {
+      "path": "skills/research-data-analysis/SKILL.md",
+      "bytes": 1959,
+      "sha256": "2eb2dd15c70bad23206b6b970df065b4dce5608af14b950c5d206ed165208303"
+    },
+    {
+      "path": "skills/research-data-analysis/options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "skills/research-data-cleaning/SKILL.md",
+      "bytes": 1885,
+      "sha256": "a145d66be2acae2e2276c345740050e9ec77484ca069330998779c9d8259c51d"
+    },
+    {
+      "path": "skills/research-data-cleaning/options.json",
+      "bytes": 60,
+      "sha256": "9505192540d0dc4590d4ccae0f6ff8e8f47ad0187b76706957ba84d993ea38ed"
+    },
+    {
+      "path": "skills/research-data-visualization/SKILL.md",
+      "bytes": 1904,
+      "sha256": "1593d5ada3ffce232f1b8375bd1fddfe8b63c8b73cbc0840f0a504c106e092bb"
+    },
+    {
+      "path": "skills/research-data-visualization/options.json",
+      "bytes": 54,
+      "sha256": "74185bbfa0970b28125730fc1605e135f027e352404d725edf6d83b59e224df3"
+    },
+    {
+      "path": "skills/research-document-analysis/SKILL.md",
+      "bytes": 1813,
+      "sha256": "c504cad533add3db7bc5488344143da64ef5addecb3fa7350d1dfc17a4b6c4b4"
+    },
+    {
+      "path": "skills/research-document-analysis/options.json",
+      "bytes": 34,
+      "sha256": "8dc0ef18b8b71c7277e3bfbb409b78b8979d7bfb7a9cff9c14f7a34dba8809e2"
+    },
+    {
+      "path": "skills/research-file-organize/SKILL.md",
+      "bytes": 2315,
+      "sha256": "62a5aa25606fdf9c0da86b5e25c66383b2b560957ab4395a4227971ba6ae3f97"
+    },
+    {
+      "path": "skills/research-file-organize/options.json",
+      "bytes": 21,
+      "sha256": "283d4d02929dd1dfbedd8fb5875a7a7eb740855c4a65ef48b06a10c1a29794c0"
+    },
+    {
+      "path": "skills/research-file-search/SKILL.md",
+      "bytes": 2575,
+      "sha256": "924d60df3126e6d066221ba5087ea353ce84eabc705e5ceac49b06325b17eb91"
+    },
+    {
+      "path": "skills/research-file-search/options.json",
+      "bytes": 48,
+      "sha256": "8cf1db43fce82bd8142b3a96331e5957f979a7c2ba7aa654ca12dc842cae2d65"
+    },
+    {
+      "path": "submission/ai-e194e609/GITHUB_URL.txt",
+      "bytes": 52,
+      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+    },
+    {
+      "path": "submission/ai-e194e609/SKILL.md",
+      "bytes": 3225,
+      "sha256": "54d42531a8d048c4f7345fcc0f4b0355a3214cf4ed30f4d7ef5cbdfa84540c24"
+    },
+    {
+      "path": "submission/ai-e194e609/trace.jsonl",
+      "bytes": 972,
+      "sha256": "4804b4e70fd6a7d60102340022355da65d7ea63fe76f863affbcb71636630e27"
+    },
+    {
+      "path": "tasks/agent-6aefb2fd/challenge.json",
+      "bytes": 13536,
+      "sha256": "25d3f237b7dae383fe0e4c166d5506cb0c7bf570e5f875412f4b2146e9de1b0a"
+    },
+    {
+      "path": "tasks/agent-6aefb2fd/config.json",
+      "bytes": 67,
+      "sha256": "fb5a031b0e0956f5a9fee4d7ad631285a36ef80eab8d7829102980963db4f162"
+    },
+    {
+      "path": "tasks/agent-6aefb2fd/task.md",
+      "bytes": 12148,
+      "sha256": "29c7ce3b8125cc6882afb252e7958495dcc75a184e0bb3fdbd67aba8b4045415"
+    },
+    {
+      "path": "tasks/agent-f8fb8bda/challenge.json",
+      "bytes": 13964,
+      "sha256": "cbfdc4b684dc7ea2cd718a1edad4c4109800e63afaef81fc8e93eb804db86cde"
+    },
+    {
+      "path": "tasks/agent-f8fb8bda/config.json",
+      "bytes": 67,
+      "sha256": "ca74e26adf9d8b91ce9c1794575490d35667c7aea4c64847885ebce44f1e293c"
+    },
+    {
+      "path": "tasks/agent-f8fb8bda/task.md",
+      "bytes": 12029,
+      "sha256": "1cd96907dd3f840fcea1db2b78ff4fd8dd02a8ab474c4800c93903895dfece66"
+    },
+    {
+      "path": "tasks/ai-53cb5f80/challenge.json",
+      "bytes": 19371,
+      "sha256": "4a2a90dcbc68c223d86b2e8e6d7a1e4f242c9194c034f932ded9dcf5ddb88432"
+    },
+    {
+      "path": "tasks/ai-53cb5f80/config.json",
+      "bytes": 64,
+      "sha256": "434fc17913f80b55796086b7e9c5eefc9251585965f3c566382dd6ed1266686c"
+    },
+    {
+      "path": "tasks/ai-53cb5f80/task.md",
+      "bytes": 17492,
+      "sha256": "113dd232c0d1dc4a3e1d93273c6995790ddef94ea4b0f4da111fa08d07410644"
+    },
+    {
+      "path": "tasks/ai-e194e609/challenge.json",
+      "bytes": 18812,
+      "sha256": "d8b86d56081b384b28b29bcb972bcb426e646820422a3790b7ad3aad0f51c990"
+    },
+    {
+      "path": "tasks/ai-e194e609/config.json",
+      "bytes": 64,
+      "sha256": "5ff0053b94dfe98f669bd37ed77b3659572b7f04b9be2a743f7b14a8f04b45c6"
+    },
+    {
+      "path": "tasks/ai-e194e609/task.md",
+      "bytes": 16939,
+      "sha256": "95ef04a15492f073c57be7d5f9187de04132703463e3775340794cae24bdf9a3"
+    },
+    {
+      "path": "tasks/challenge-2dd1f64c/challenge.json",
+      "bytes": 13551,
+      "sha256": "8e6749a922dc878b71af2b603032ce5002516f8d35b50dbf0270295722f39725"
+    },
+    {
+      "path": "tasks/challenge-2dd1f64c/config.json",
+      "bytes": 71,
+      "sha256": "816d0e73ccd5fc0bd8fb5db5d91ae29368e2e1c88991819a95399e575dfd4c16"
+    },
+    {
+      "path": "tasks/challenge-2dd1f64c/task.md",
+      "bytes": 11594,
+      "sha256": "11a732c054965cd2a32da0a9a5b8391adb5c7c3be24477f905bc27f317618250"
+    },
+    {
+      "path": "tasks/challenge-44dab433/challenge.json",
+      "bytes": 10160,
+      "sha256": "72ec8d6ba9db1eb000fa38e7e6e93e41844ba54089da803f4ba9c17f93f8c70a"
+    },
+    {
+      "path": "tasks/challenge-44dab433/config.json",
+      "bytes": 71,
+      "sha256": "48b43a394d699254058a8303e34a5d291ed0a5210557781b933ba5b126167e3d"
+    },
+    {
+      "path": "tasks/challenge-44dab433/task.md",
+      "bytes": 8282,
+      "sha256": "790d8a9d5621b874230e7e7ad1411b3662117d9b2b43c5cbd28f5b489ac033a2"
+    },
+    {
+      "path": "tasks/challenge-4ca18f1d/challenge.json",
+      "bytes": 12045,
+      "sha256": "fae39416233c0a8267e4ec6a80a1cc93bb36aae9788d99ff56530d6952d93cbd"
+    },
+    {
+      "path": "tasks/challenge-4ca18f1d/config.json",
+      "bytes": 71,
+      "sha256": "b65e51a5bb1d4859ee88db25ced2a223a8b4458154182eaabc20cdc8c0f2be05"
+    },
+    {
+      "path": "tasks/challenge-4ca18f1d/task.md",
+      "bytes": 10139,
+      "sha256": "b3dfc978dd12ab35397fd09871e0061cadef1307bf85f97773ef7dc8a5e24acc"
+    },
+    {
+      "path": "tasks/challenge-51977f9b/challenge.json",
+      "bytes": 14126,
+      "sha256": "7bfb8b35f679e320396a2d7db6ad1450fcdd25a9319a2b6627a0c3dfc5933ae4"
+    },
+    {
+      "path": "tasks/challenge-51977f9b/config.json",
+      "bytes": 71,
+      "sha256": "2b7982da6a670e35798a4ed5e234cb273921b1a314625a4140730502ddbdee80"
+    },
+    {
+      "path": "tasks/challenge-51977f9b/task.md",
+      "bytes": 12177,
+      "sha256": "53a13e893804dda0211f8ac16aa3e04b31468e9728e777479dfb44a108a4aa9a"
+    },
+    {
+      "path": "tasks/challenge-666fefb0/challenge.json",
+      "bytes": 13890,
+      "sha256": "154bfd19a9e788d5f7151ca4c3595d3750b6bf9dc30f4e2a905033c2be4cbb11"
+    },
+    {
+      "path": "tasks/challenge-666fefb0/config.json",
+      "bytes": 71,
+      "sha256": "8ff5bedeaf395dfb5bc55289bc46c82b1583c81a368c1971920d23a9c815ddcd"
+    },
+    {
+      "path": "tasks/challenge-666fefb0/task.md",
+      "bytes": 11937,
+      "sha256": "74a07444fcc2939b668b61cb0395c86a621d998e9e4f8890994b22051c745669"
+    },
+    {
+      "path": "tasks/challenge-7817b701/challenge.json",
+      "bytes": 18384,
+      "sha256": "c0fab98b7612be85b5e555d73d8b9c01b106c3027b682a846ca8f526ca2a6783"
+    },
+    {
+      "path": "tasks/challenge-7817b701/config.json",
+      "bytes": 71,
+      "sha256": "7a38cfb96a58c2eaa48ec0c2911a143cdc91d4fa84a7e83d5621c46fef4e0e47"
+    },
+    {
+      "path": "tasks/challenge-7817b701/task.md",
+      "bytes": 16506,
+      "sha256": "143103521d942108fcbdc3dea73dda5c4e68b166f47338dced0340db0c97cb58"
+    },
+    {
+      "path": "tasks/challenge-9562cc8d/challenge.json",
+      "bytes": 14288,
+      "sha256": "e3134c7ebac7eb545f1a98839b822ec484f58403a5467a33f48b28aaf9ff5110"
+    },
+    {
+      "path": "tasks/challenge-9562cc8d/config.json",
+      "bytes": 71,
+      "sha256": "92bcd3dd1a02da752f6cd72375ffc5687ae39fe6dd1553cfd679d0c98fae0665"
+    },
+    {
+      "path": "tasks/challenge-9562cc8d/task.md",
+      "bytes": 12890,
+      "sha256": "6a10058a7cdbe33e5514aeeed3fa647c76543a62fbdb94c58750e944d9f65a71"
+    },
+    {
+      "path": "tasks/challenge-9e7302fd/challenge.json",
+      "bytes": 14223,
+      "sha256": "6f99d8eaa26a389871e7e2fc55676299d77c36b1460967e040ab726a88964361"
+    },
+    {
+      "path": "tasks/challenge-9e7302fd/config.json",
+      "bytes": 71,
+      "sha256": "eec58308550c01d111e96a4a2c6c94fe4113498cf9053429c369f5e771a625ee"
+    },
+    {
+      "path": "tasks/challenge-9e7302fd/task.md",
+      "bytes": 12258,
+      "sha256": "38f6fc99cdd9d8eedfb494d152385b99619867a6b04d3e05554c4b0d65b60082"
+    },
+    {
+      "path": "tasks/challenge-a0e888fa/challenge.json",
+      "bytes": 14868,
+      "sha256": "bb405610f6daefc8d4d21ade74fd18ceaffddc569ac5cccaf16f5353b55cd773"
+    },
+    {
+      "path": "tasks/challenge-a0e888fa/config.json",
+      "bytes": 71,
+      "sha256": "e260f5ad8f183a62103e02db5122a57e3bdd3a00b0f985c70677d302ae6eabbb"
+    },
+    {
+      "path": "tasks/challenge-a0e888fa/task.md",
+      "bytes": 12914,
+      "sha256": "898e71753f47b8fc692733a590e0df2d69fb4eaad35844597077416e110219c0"
+    },
+    {
+      "path": "tasks/challenge-b54a152b/challenge.json",
+      "bytes": 7837,
+      "sha256": "7baf4c681e2da97dc980558501001403407ec9ef3f7aed53a56d511aee36afc9"
+    },
+    {
+      "path": "tasks/challenge-b54a152b/config.json",
+      "bytes": 71,
+      "sha256": "3cfcd012df3eee309e35060b3c260e42f31c6384493ee1493de4a2c175523767"
+    },
+    {
+      "path": "tasks/challenge-b54a152b/task.md",
+      "bytes": 6025,
+      "sha256": "a96740b727b30cf2e6b5fdec9e1426e20ae6583bc4bbb6b16060f1b23698628f"
+    },
+    {
+      "path": "tasks/challenge-c0e1e220/challenge.json",
+      "bytes": 14789,
+      "sha256": "c301435618452cb028d5e3ec06b056ad205b6c0f721299d4005d3a9bac163e07"
+    },
+    {
+      "path": "tasks/challenge-c0e1e220/config.json",
+      "bytes": 71,
+      "sha256": "1757c4c4c174f6e0e292d6d551d4cb811b7e8ef9308f4478951c8abdaf2d57a7"
+    },
+    {
+      "path": "tasks/challenge-c0e1e220/task.md",
+      "bytes": 13389,
+      "sha256": "ce6a3c0f177a9c88a2a3fec6ba57f296fef17b2e55d1c7621b17d8ce24f508c9"
+    },
+    {
+      "path": "tasks/challenge-cbe96f01/challenge.json",
+      "bytes": 14048,
+      "sha256": "f005f8aec5731668919d51fc916200d8b7f4e5b4adf81727d61da8f7f285d9fe"
+    },
+    {
+      "path": "tasks/challenge-cbe96f01/config.json",
+      "bytes": 71,
+      "sha256": "9410205945c8746a7ecd0c5a4ffa1cf1632180f3e3d2573212ca22484f708f14"
+    },
+    {
+      "path": "tasks/challenge-cbe96f01/task.md",
+      "bytes": 12088,
+      "sha256": "47230105b1c18f626ca4d9d0de906616311ccd030499e4e627aa1a1bc44a7a4b"
+    },
+    {
+      "path": "tests/test_analyze.py",
+      "bytes": 526,
+      "sha256": "a920e8a1711853b19f7259acb74b59098f758342d644cd6267e15d21e450cca1"
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "bytes": 1177,
+      "sha256": "4df6105e233e914e2f5b30a7b171c1dcb1dfd28afdd2d97d3ed0daa857fb5241"
+    },
+    {
+      "path": "tests/test_charts.py",
+      "bytes": 583,
+      "sha256": "a09cbb06778f9f1d8fdb3a8774eb652ce04f893d3d6130f34c01141357d49202"
+    },
+    {
+      "path": "tests/test_clean.py",
+      "bytes": 665,
+      "sha256": "fe594d8a3c9e4b183f010db09940fbba022ef67e8659991210e5e9ba81ba1d7a"
+    },
+    {
+      "path": "tests/test_compare.py",
+      "bytes": 677,
+      "sha256": "2bdaec0e6206eba8cae83679fde56beeb919442d6b77fff4dd6783bd442a9644"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 2611,
+      "sha256": "2879b2c2825e44c804550144279a30349ab7514bb5a3f64b633c7788f2efe62b"
+    },
+    {
+      "path": "tests/test_defensive.py",
+      "bytes": 832,
+      "sha256": "1170653af79563c5d86c2feaed2b4b8fd5cc87afeb44d9fbf0e24870e674a0dd"
+    },
+    {
+      "path": "tests/test_document_analysis.py",
+      "bytes": 620,
+      "sha256": "2ce26e991d8cbea2136c906b586659ec1b8460206cffd3ce5791008ac4ff2119"
+    },
+    {
+      "path": "tests/test_experiment.py",
+      "bytes": 636,
+      "sha256": "567b80eb43a703fb1a521aceb4bba49b7aad8edb64f2cbfa9bcd9f317994e78c"
+    },
+    {
+      "path": "tests/test_extract.py",
+      "bytes": 1931,
+      "sha256": "dd91d3f893ee06fb5ca71ef7f40b8c54997ad6c8a3b57889b57c317f099a818e"
+    },
+    {
+      "path": "tests/test_faults.py",
+      "bytes": 1684,
+      "sha256": "cf659894364b662fba52d339f674012b2861e32783fcda8fd1c075c824359764"
+    },
+    {
+      "path": "tests/test_fidelity_rewrite.py",
+      "bytes": 1225,
+      "sha256": "6314675a54c50c05a558e615aa30ee000c99c96b877a2f2f58494e08d6f9c6b6"
+    },
+    {
+      "path": "tests/test_index.py",
+      "bytes": 1555,
+      "sha256": "1b74d8578e092d7076973c9fa9613a1804650d03f1aae30639101b13bf47741a"
+    },
+    {
+      "path": "tests/test_knowledge_graph.py",
+      "bytes": 638,
+      "sha256": "5d01868af2bc4801879bb985e2bfeb3ede9f6426483408e85d33946edae493ec"
+    },
+    {
+      "path": "tests/test_litreview.py",
+      "bytes": 778,
+      "sha256": "0606a149542b1f6d139e70214f19e4a95c92cccb09b3e151c4cdf976c9bcb95f"
+    },
+    {
+      "path": "tests/test_organize.py",
+      "bytes": 1761,
+      "sha256": "83ca2610a8ec3795f28ed49e3e166d67039569ff7b45a2d6dbef535909742a51"
+    },
+    {
+      "path": "tests/test_organize_skill.py",
+      "bytes": 636,
+      "sha256": "38c687d471212fd912b1fcd386cbe084ad53467ad986bc8f07a026409ecc514e"
+    },
+    {
+      "path": "tests/test_ppt.py",
+      "bytes": 672,
+      "sha256": "9a62214eac0627be701b85d29d39a577db39f38cbbe119493ad0389610a83809"
+    },
+    {
+      "path": "tests/test_qa_gate.py",
+      "bytes": 1193,
+      "sha256": "c92e782b881f45896933f89e7b72c2bdafb3b2a542475e5114da5988e156649a"
+    },
+    {
+      "path": "tests/test_report.py",
+      "bytes": 723,
+      "sha256": "e904bae357b8ef22a569201fb1372c59c66e4db21d7d2640e128657731466160"
+    },
+    {
+      "path": "tests/test_review.py",
+      "bytes": 684,
+      "sha256": "a022f8e2417ab3db03acfc3d4dbcf954b1ba6e5559a79a742af31214f7bb6bdc"
+    },
+    {
+      "path": "tests/test_runner.py",
+      "bytes": 752,
+      "sha256": "0e10b3a480be88133fae82fe478e518aa583f76dfe452d5ab16299bbf688d13d"
+    },
+    {
+      "path": "tests/test_scope_classifier.py",
+      "bytes": 994,
+      "sha256": "8685aac7329a76890e968fc951d4a9bcbbf6c496c375219f50cf8a357bc5df0d"
+    },
+    {
+      "path": "tests/test_screening.py",
+      "bytes": 1121,
+      "sha256": "c18f55ee36fb2800cee0c97c87636095423355d2cdbf4d62fe573766186f1406"
+    },
+    {
+      "path": "tests/test_search_skill.py",
+      "bytes": 931,
+      "sha256": "0c9bd10d2ba39dc296ee316500c6f9efcdda0a7087c837b6f7dd1683109f04c9"
+    },
+    {
+      "path": "tests/test_terminology.py",
+      "bytes": 614,
+      "sha256": "5816713de49bc869905b8a32b8a2cfb2d2e55b41666c472e70cb49f3ae5aa490"
+    },
+    {
+      "path": "tests/test_translation.py",
+      "bytes": 690,
+      "sha256": "f8af5f6a4e5d878ccd41975f3d385cd361e127b5fe82d92610b4da351e36b5c3"
+    },
+    {
+      "path": "tests/test_validate_bundle.py",
+      "bytes": 1372,
+      "sha256": "6ad6272a561932c7c49875367c0d7fbd3e570d90334c80ccd1d32cece2954162"
+    },
+    {
+      "path": "tests/test_writing.py",
+      "bytes": 781,
+      "sha256": "70a213c59db9ff277634ab69546a453fcadecf3bc873ecffa0fc2fe849899cf8"
+    },
+    {
+      "path": "tests/test_writing_bench.py",
+      "bytes": 1291,
+      "sha256": "8f61c81d84af18e9805fc90c4294299c090c2ec55b66bf1779a115e61e11316a"
+    },
+    {
+      "path": "tests/test_writing_quality.py",
+      "bytes": 1184,
+      "sha256": "4c29cd0f2e6c9a6fb5e895886aaba50f59d2a6d4b3d29361853ee94691249e40"
+    },
+    {
+      "path": "tools/build_bundles.py",
+      "bytes": 3525,
+      "sha256": "c02b54ba0b3539d0adbe869392f2f49d19df2d612adddb6a5862155a071f99ed"
+    },
+    {
+      "path": "tools/regression.py",
+      "bytes": 7972,
+      "sha256": "c63737e5f3ce49274ca5cdb59e1552ffc29dd120cf90d9d12fa5e189d7ec41c4"
+    },
+    {
+      "path": "tools/smoke_bundles.py",
+      "bytes": 8512,
+      "sha256": "436f00560eccfecd7f21ca21dcaf3d3a480f441904d0c1a8fc5aed63b643e516"
+    }
+  ]
+}

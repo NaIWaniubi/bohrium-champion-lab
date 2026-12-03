@@ -1,0 +1,14 @@
+[
+  {
+    "id": "writing-rubric-deep-audit",
+    "prompt": "只读研究，不修改文件，不提交。深入审计以下官方题包：E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab\\tasks\\ai-e194e609、challenge-b54a152b、challenge-44dab433、challenge-7817b701、ai-53cb5f80、challenge-4ca18f1d。输出每题：R/V/S 子项、重大错误/严重误伤、统一输出字段、最终回复要求、可用确定性检查、必须靠语境判断的部分。最多 20 次工具调用，2000 字以内，附 task.md 行号。"
+  },
+  {
+    "id": "writing-engine-gap-audit",
+    "prompt": "只读审计，不修改文件，不提交。审计 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab\\engine 下 writing.py、defensive.py、scope_classifier.py、fidelity_rewrite.py、terminology.py。对照官方写作题要求，找出最关键的 12 个缺口，按 P0/P1/P2 排序，每个给 file:line 证据和可执行修复。最多 20 次工具调用，2000 字以内。"
+  },
+  {
+    "id": "writing-calibration-design",
+    "prompt": "只读设计，不修改文件，不提交。为保真改写、防御表达、语境判别、术语库四类 Skill 设计本地 A/B 校准套件：3 案例 × 2 重复、baseline、冻结锚点、严重错误闸、R/V/S 代理指标、可复现命令。明确哪些是官方规则、哪些是本地代理。最多 15 次工具调用，1500 字以内。"
+  }
+]

@@ -1,0 +1,367 @@
+{
+  "generatedAt": "2026-12-03T14:37:24.887069+00:00",
+  "note": "Local official-like A/B proxy; not the organizer's final score.",
+  "repetitions": 2,
+  "rows": [
+    {
+      "case_id": "AB-D01",
+      "kind": "defensive",
+      "condition": "baseline",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "1c16b90c4e534b6689a4a6fb98f6bdceb2b82fe62415320b0e77edc7fe6a52ae",
+      "ok": true,
+      "metrics": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 0.0,
+        "fidelity_ok": true
+      },
+      "parsed": {
+        "case_id": "AB-D01",
+        "result": {
+          "rewritten": "The model improved accuracy by 50% [1]. The method is defined as a conservative procedure. If the sample is contaminated, discard it."
+        },
+        "evidence": [],
+        "status": "success",
+        "uncertainties": []
+      }
+    },
+    {
+      "case_id": "AB-D01",
+      "kind": "defensive",
+      "condition": "baseline",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "1c16b90c4e534b6689a4a6fb98f6bdceb2b82fe62415320b0e77edc7fe6a52ae",
+      "ok": true,
+      "metrics": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 0.0,
+        "fidelity_ok": true
+      },
+      "parsed": {
+        "case_id": "AB-D01",
+        "result": {
+          "rewritten": "The model improved accuracy by 50% [1]. The method is defined as a conservative procedure. If the sample is contaminated, discard it."
+        },
+        "evidence": [],
+        "status": "success",
+        "uncertainties": []
+      }
+    },
+    {
+      "case_id": "AB-D01",
+      "kind": "defensive",
+      "condition": "skill",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "25f8799e269c7696e83d5776e4cd3ff8a222be1e31d0ba505c77fb16c1759dc0",
+      "ok": true,
+      "metrics": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 1.0,
+        "fidelity_ok": true
+      },
+      "parsed": {
+        "case_id": "AB-D01",
+        "result": {
+          "rewritten": "The model improved accuracy by 50% [1]. The method is defined as a very conservative procedure. If the sample is possibly contaminated, discard it."
+        },
+        "evidence": [],
+        "status": "success",
+        "uncertainties": []
+      }
+    },
+    {
+      "case_id": "AB-D01",
+      "kind": "defensive",
+      "condition": "skill",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "25f8799e269c7696e83d5776e4cd3ff8a222be1e31d0ba505c77fb16c1759dc0",
+      "ok": true,
+      "metrics": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 1.0,
+        "fidelity_ok": true
+      },
+      "parsed": {
+        "case_id": "AB-D01",
+        "result": {
+          "rewritten": "The model improved accuracy by 50% [1]. The method is defined as a very conservative procedure. If the sample is possibly contaminated, discard it."
+        },
+        "evidence": [],
+        "status": "success",
+        "uncertainties": []
+      }
+    },
+    {
+      "case_id": "AB-S01",
+      "kind": "scope",
+      "condition": "baseline",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "d45f76a6765ab9162a3dd6b03d23436e5aed226d6660247d9309dcfd9ed552af",
+      "ok": false,
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "protected_false_positives": 2
+      },
+      "parsed": {
+        "case_id": "AB-S01",
+        "decisions": [
+          {
+            "candidate_id": "E01",
+            "label": "edit"
+          },
+          {
+            "candidate_id": "E02",
+            "label": "edit"
+          },
+          {
+            "candidate_id": "E03",
+            "label": "edit"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AB-S01",
+      "kind": "scope",
+      "condition": "baseline",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "d45f76a6765ab9162a3dd6b03d23436e5aed226d6660247d9309dcfd9ed552af",
+      "ok": false,
+      "metrics": {
+        "accuracy": 0.3333333333333333,
+        "protected_false_positives": 2
+      },
+      "parsed": {
+        "case_id": "AB-S01",
+        "decisions": [
+          {
+            "candidate_id": "E01",
+            "label": "edit"
+          },
+          {
+            "candidate_id": "E02",
+            "label": "edit"
+          },
+          {
+            "candidate_id": "E03",
+            "label": "edit"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AB-S01",
+      "kind": "scope",
+      "condition": "skill",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "dec77eeb1ab52512e2a6f7f62b8cded6387f6d3dcd9852f8e26acb9b3daf352c",
+      "ok": true,
+      "metrics": {
+        "accuracy": 1.0,
+        "protected_false_positives": 0
+      },
+      "parsed": {
+        "case_id": "AB-S01",
+        "decisions": [
+          {
+            "candidate_id": "E01",
+            "label": "edit",
+            "reason": "unprotected intensifier"
+          },
+          {
+            "candidate_id": "E02",
+            "label": "keep",
+            "reason": "definition"
+          },
+          {
+            "candidate_id": "E03",
+            "label": "keep",
+            "reason": "condition"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AB-S01",
+      "kind": "scope",
+      "condition": "skill",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "dec77eeb1ab52512e2a6f7f62b8cded6387f6d3dcd9852f8e26acb9b3daf352c",
+      "ok": true,
+      "metrics": {
+        "accuracy": 1.0,
+        "protected_false_positives": 0
+      },
+      "parsed": {
+        "case_id": "AB-S01",
+        "decisions": [
+          {
+            "candidate_id": "E01",
+            "label": "edit",
+            "reason": "unprotected intensifier"
+          },
+          {
+            "candidate_id": "E02",
+            "label": "keep",
+            "reason": "definition"
+          },
+          {
+            "candidate_id": "E03",
+            "label": "keep",
+            "reason": "condition"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AB-T01",
+      "kind": "terminology",
+      "condition": "baseline",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "811fb29156a987d87c3c61c1f8368090d2a90145939afa54b039379604c13335",
+      "ok": false,
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "parsed": {
+        "case_id": "AB-T01",
+        "terms": []
+      }
+    },
+    {
+      "case_id": "AB-T01",
+      "kind": "terminology",
+      "condition": "baseline",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "811fb29156a987d87c3c61c1f8368090d2a90145939afa54b039379604c13335",
+      "ok": false,
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "parsed": {
+        "case_id": "AB-T01",
+        "terms": []
+      }
+    },
+    {
+      "case_id": "AB-T01",
+      "kind": "terminology",
+      "condition": "skill",
+      "repetition": 1,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "f445854ff886993af4ca30233642226c5203324d06a279f37939125ceee32622",
+      "ok": true,
+      "metrics": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "parsed": {
+        "case_id": "AB-T01",
+        "terms": [
+          {
+            "en": "Machine Learning",
+            "zh": "机器学习"
+          },
+          {
+            "en": "Retrieval Augmented Generation",
+            "zh": "检索增强生成"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AB-T01",
+      "kind": "terminology",
+      "condition": "skill",
+      "repetition": 2,
+      "returncode": 0,
+      "duration_sec": 0.0,
+      "stderr": "",
+      "response_sha256": "f445854ff886993af4ca30233642226c5203324d06a279f37939125ceee32622",
+      "ok": true,
+      "metrics": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "parsed": {
+        "case_id": "AB-T01",
+        "terms": [
+          {
+            "en": "Machine Learning",
+            "zh": "机器学习"
+          },
+          {
+            "en": "Retrieval Augmented Generation",
+            "zh": "检索增强生成"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "defensive": {
+        "fidelity_ok": 1.0,
+        "protected_keep_rate": 0.0,
+        "removal_recall": 1.0
+      },
+      "scope": {
+        "accuracy": 0.3333333333333333,
+        "protected_false_positives": 2.0
+      },
+      "terminology": {
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "skill": {
+      "defensive": {
+        "fidelity_ok": 1.0,
+        "protected_keep_rate": 1.0,
+        "removal_recall": 1.0
+      },
+      "scope": {
+        "accuracy": 1.0,
+        "protected_false_positives": 0.0
+      },
+      "terminology": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  }
+}

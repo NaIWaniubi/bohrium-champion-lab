@@ -1,0 +1,18 @@
+[
+  {
+    "id": "build-word-deep",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现 Word 深度解析模块。只允许新建/修改：engine/word_deep.py 和 tests/test_word_deep.py，禁止碰其他文件。要求：使用 python-docx 解析段落、run 级黄色高亮、修订标记、批注、文本框、表格、编号列表；输出 target id、原文、段落索引、run 索引、高亮、修订、批注、表格/文本框位置；提供 extract_deep_targets(docx_path) 和 CLI；测试用合成 DOCX 覆盖高亮、表格、文本框、修订。保持 stdlib+python-docx，写清异常。完成后运行该测试并汇报。"
+  },
+  {
+    "id": "build-contract-gate",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现输出契约门与最终回复组装器。只允许新建/修改：engine/contract_gate.py、engine/final_response.py、tests/test_contract_gate.py、tests/test_final_response.py，禁止碰其他文件。contract_gate 要支持按题型配置必填字段、嵌套字段、目标 ID 覆盖、success 无 uncertainty、证据 path/quote、受保护 span；final_response 要把完整主结果+核对表+核验句组装成最终回复，拒绝只给路径/done。测试覆盖保真改写、防御表达、语境判别、术语库四种契约。完成后运行测试并汇报。"
+  },
+  {
+    "id": "build-terminology-maintenance",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现术语库维护模式。只允许新建/修改：engine/terminology_maintenance.py 和 tests/test_terminology_maintenance.py，禁止碰其他文件。要求：输入旧表 CSV、变更请求 JSON、来源卡；输出新增/修改/保留/删除清单；状态体系 missing/unread/access_failed/concept_mismatch/confirmed；每项保留 source quote 和 revision reason；提供 CLI；测试覆盖四类状态和变更审计。完成后运行测试并汇报。"
+  },
+  {
+    "id": "build-observability",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现运行可观测性模块。只允许新建/修改：engine/observability.py 和 tests/test_observability.py，禁止碰其他文件。要求：RunContext 记录 case_id、adapter、开始/结束、耗时、请求数、token、成本、状态、错误类型、输入输出哈希；支持 JSONL 事件流和汇总 snapshot；与现有 Budget 类兼容；测试覆盖正常/超时/异常。完成后运行测试并汇报。"
+  }
+]

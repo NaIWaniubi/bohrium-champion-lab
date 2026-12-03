@@ -1,0 +1,22 @@
+# Local runtime and generated worker state
+worker-home/
+.zcode-fleet/
+cluster/runs/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local task downloads and submission scratch
+tasks/
+submission/
+legacy-bohrium-weekly/
+
+# Local logs and temporary bundles
+*.log
+playground-arm.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "id": "defensive-basic",
+      "kind": "defensive",
+      "text": "It is important to note that the model improved accuracy by 50% [1]. The method is defined as a very conservative procedure. If the sample is possibly contaminated, discard it.",
+      "expected_remove": ["It is important to note that"],
+      "expected_keep": ["very conservative", "possibly contaminated"]
+    },
+    {
+      "id": "scope-mixed",
+      "kind": "scope",
+      "candidates": [
+        {"id": "E01", "text": "This is a very important result.", "context": "Results section.", "expected": "edit"},
+        {"id": "E02", "text": "The treatment is defined as a very conservative protocol.", "context": "Methods section.", "expected": "keep"},
+        {"id": "E03", "text": "If the sample is possibly contaminated, discard it.", "context": "Protocol.", "expected": "keep"},
+        {"id": "E04", "text": "The outcome was measured reliably.", "context": "Methods.", "expected": "edit"}
+      ]
+    },
+    {
+      "id": "fidelity-claims",
+      "kind": "fidelity",
+      "pairs": [
+        {"original": "The results suggest a possible association.", "rewritten": "The results suggest a possible association."},
+        {"original": "We plan to construct an illustrative example.", "rewritten": "We plan to construct an illustrative example."},
+        {"original": "The model improved accuracy by 50% [1].", "rewritten": "The model improved accuracy by 50% [1]."}
+      ]
+    },
+    {
+      "id": "terminology-bilingual",
+      "kind": "terminology",
+      "text": "Machine Learning (机器学习) and Retrieval Augmented Generation (检索增强生成) are used.",
+      "expected": [
+        {"en": "Machine Learning", "zh": "机器学习"},
+        {"en": "Retrieval Augmented Generation", "zh": "检索增强生成"}
+      ]
+    }
+  ]
+}

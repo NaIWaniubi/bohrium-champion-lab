@@ -1,0 +1,84 @@
+{
+  "skill": "bilingual-terminology-builder",
+  "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/bilingual-terminology-builder",
+  "published": false,
+  "files": [
+    {
+      "path": "engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
+      "path": "engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "engine/runner.py",
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
+    },
+    {
+      "path": "engine/terminology.py",
+      "bytes": 4692,
+      "sha256": "b44ae5c369493417ffe9638f91dc90db3e1cde87dc7d96e22661cf474d79ac80"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 99,
+      "sha256": "ba07dc0b9d3e8c54c4178648195dfc03e70016d2d73afd315b760f97d91defc7"
+    },
+    {
+      "path": "options.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 1984,
+      "sha256": "da79909896828719f2a8f2cfb60a1648f419bc7375ed84e42e3fc8245d1c4a88"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "root": ".",
+    "files": 13,
+    "total_bytes": 51830,
+    "max_files": 50,
+    "max_file_bytes": 512000,
+    "max_total_bytes": 2097152,
+    "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/bilingual-terminology-builder",
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {
+    "id": "smoke-storage",
+    "prompt": "Return exactly READY. Do not call tools."
+  }
+]

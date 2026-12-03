@@ -1,0 +1,14 @@
+[
+  {
+    "id": "build-graphics-qa",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现科研绘图质量检查模块。只允许新建/修改：engine/graphics_qa.py 和 tests/test_graphics_qa.py，禁止碰其他文件。要求：检查 PNG/JPG/SVG/PDF 的尺寸、格式、可读性、透明通道、DPI/物理尺寸、SVG 外部资源与文本边界、系列图尺寸/风格一致性、导出文件完整性；输出 machine-readable 报告和 CLI；测试覆盖 PNG/SVG/PDF 与系列不一致。完成后运行测试并汇报。"
+  },
+  {
+    "id": "build-ppt-template",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现 PPT 模板适配模块。只允许新建/修改：engine/ppt_template.py 和 tests/test_ppt_template.py，禁止碰其他文件。要求：读取模板 PPTX 的 slide layouts/masters/theme，按 outline 选择最合适 layout，保留主题字体/颜色/母版，生成新 PPTX，输出 layout 映射和 PNG 预览；验证 slide count 与文本；测试用合成模板。完成后运行测试并汇报。"
+  },
+  {
+    "id": "build-plugin-sdk",
+    "prompt": "在 E:\\myzcode\\.zcode\\workspace\\draft-c366cb6a-b7d5-4a05-a10c-2c5c195960ff\\champ-lab 中实现科研插件 SDK 与两个示例插件骨架。只允许新建/修改：engine/plugin_sdk.py、plugins/personal-research-flow/、plugins/team-reading-queue/、tests/test_plugin_sdk.py，禁止碰其他文件。SDK 提供 manifest 校验、命令注册、遥测、权限声明、脱敏样例和 ZIP 打包；两个插件分别改善个人科研流程与课题组协作流程，必须有真实可运行命令和遥测。完成后运行测试并汇报。"
+  }
+]

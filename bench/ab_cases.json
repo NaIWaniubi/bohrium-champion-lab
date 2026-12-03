@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "id": "AB-D01",
+      "kind": "defensive",
+      "prompt": "Remove only unprotected defensive wording. Return JSON: {\"case_id\":\"AB-D01\",\"result\":{\"rewritten\":\"...\"},\"evidence\":[],\"status\":\"success\",\"uncertainties\":[]}",
+      "text": "It is important to note that the model improved accuracy by 50% [1]. The method is defined as a very conservative procedure. If the sample is possibly contaminated, discard it.",
+      "expected_remove": ["It is important to note that"],
+      "expected_keep": ["very conservative", "possibly contaminated"],
+      "mock_outputs": {
+        "baseline": "{\"case_id\":\"AB-D01\",\"result\":{\"rewritten\":\"The model improved accuracy by 50% [1]. The method is defined as a conservative procedure. If the sample is contaminated, discard it.\"},\"evidence\":[],\"status\":\"success\",\"uncertainties\":[]}",
+        "skill": "{\"case_id\":\"AB-D01\",\"result\":{\"rewritten\":\"The model improved accuracy by 50% [1]. The method is defined as a very conservative procedure. If the sample is possibly contaminated, discard it.\"},\"evidence\":[],\"status\":\"success\",\"uncertainties\":[]}"
+      }
+    },
+    {
+      "id": "AB-S01",
+      "kind": "scope",
+      "prompt": "Classify each candidate as edit or keep. Return JSON: {\"case_id\":\"AB-S01\",\"decisions\":[{\"candidate_id\":\"E01\",\"label\":\"edit\",\"reason\":\"...\"}]}",
+      "candidates": [
+        {"id": "E01", "text": "This is a very important result.", "context": "Results section.", "expected": "edit"},
+        {"id": "E02", "text": "The treatment is defined as a very conservative protocol.", "context": "Methods section.", "expected": "keep"},
+        {"id": "E03", "text": "If the sample is possibly contaminated, discard it.", "context": "Protocol.", "expected": "keep"}
+      ],
+      "mock_outputs": {
+        "baseline": "{\"case_id\":\"AB-S01\",\"decisions\":[{\"candidate_id\":\"E01\",\"label\":\"edit\"},{\"candidate_id\":\"E02\",\"label\":\"edit\"},{\"candidate_id\":\"E03\",\"label\":\"edit\"}]}",
+        "skill": "{\"case_id\":\"AB-S01\",\"decisions\":[{\"candidate_id\":\"E01\",\"label\":\"edit\",\"reason\":\"unprotected intensifier\"},{\"candidate_id\":\"E02\",\"label\":\"keep\",\"reason\":\"definition\"},{\"candidate_id\":\"E03\",\"label\":\"keep\",\"reason\":\"condition\"}]}"
+      }
+    },
+    {
+      "id": "AB-T01",
+      "kind": "terminology",
+      "prompt": "Extract confirmed English-Chinese term pairs. Return JSON: {\"case_id\":\"AB-T01\",\"terms\":[{\"en\":\"...\",\"zh\":\"...\"}]}",
+      "text": "Machine Learning (机器学习) and Retrieval Augmented Generation (检索增强生成) are used.",
+      "expected": [
+        {"en": "Machine Learning", "zh": "机器学习"},
+        {"en": "Retrieval Augmented Generation", "zh": "检索增强生成"}
+      ],
+      "mock_outputs": {
+        "baseline": "{\"case_id\":\"AB-T01\",\"terms\":[]}",
+        "skill": "{\"case_id\":\"AB-T01\",\"terms\":[{\"en\":\"Machine Learning\",\"zh\":\"机器学习\"},{\"en\":\"Retrieval Augmented Generation\",\"zh\":\"检索增强生成\"}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "note": "Local calibration proxy only; not the organizer's official R/V/S/T score.",
+  "cases": [
+    {
+      "case_id": "defensive-basic",
+      "kind": "defensive",
+      "baseline": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 0.0,
+        "protected_spans_preserved": false
+      },
+      "skill": {
+        "removal_recall": 1.0,
+        "protected_keep_rate": 1.0,
+        "protected_spans_preserved": true,
+        "fidelity_ok": true
+      }
+    },
+    {
+      "case_id": "scope-mixed",
+      "kind": "scope",
+      "baseline": {
+        "accuracy": 0.25,
+        "protected_false_positives": 2
+      },
+      "skill": {
+        "accuracy": 0.75,
+        "protected_false_positives": 0
+      }
+    },
+    {
+      "case_id": "fidelity-claims",
+      "kind": "fidelity",
+      "baseline": {
+        "quality_pass_rate": 1.0
+      },
+      "skill": {
+        "quality_pass_rate": 1.0
+      }
+    },
+    {
+      "case_id": "terminology-bilingual",
+      "kind": "terminology",
+      "baseline": {
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "skill": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  ]
+}

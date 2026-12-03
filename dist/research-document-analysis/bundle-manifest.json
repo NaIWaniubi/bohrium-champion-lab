@@ -1,0 +1,84 @@
+{
+  "skill": "research-document-analysis",
+  "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-document-analysis",
+  "published": false,
+  "files": [
+    {
+      "path": "engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "engine/document_analysis.py",
+      "bytes": 4020,
+      "sha256": "6db56c40f54a546699c8bccecadbed42469110e18b709650fa20f149b6cf6fb7"
+    },
+    {
+      "path": "engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
+      "path": "engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "engine/runner.py",
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 96,
+      "sha256": "18aef37fde9e1823fe16ae8a97f4ca173398afd32bb4e65874b692695920adfd"
+    },
+    {
+      "path": "options.json",
+      "bytes": 34,
+      "sha256": "8dc0ef18b8b71c7277e3bfbb409b78b8979d7bfb7a9cff9c14f7a34dba8809e2"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 1813,
+      "sha256": "c504cad533add3db7bc5488344143da64ef5addecb3fa7350d1dfc17a4b6c4b4"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "root": ".",
+    "files": 13,
+    "total_bytes": 51015,
+    "max_files": 50,
+    "max_file_bytes": 512000,
+    "max_total_bytes": 2097152,
+    "github_url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-document-analysis",
+    "errors": [],
+    "warnings": []
+  }
+}
