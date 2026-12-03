@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "links": [
+    {
+      "skill": "academic-ppt",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/academic-ppt",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "academic-review",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/academic-review",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "academic-translation-validator",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/academic-translation-validator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "academic-writing-cleanup",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/academic-writing-cleanup",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "bilingual-terminology-builder",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/bilingual-terminology-builder",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "defensive-expression-rewrite",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/defensive-expression-rewrite",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "editing-scope-classifier",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/editing-scope-classifier",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "experiment-design",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/experiment-design",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "fidelity-rewrite",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/fidelity-rewrite",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "graphics-qa",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/graphics-qa",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "literature-knowledge-graph",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/literature-knowledge-graph",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "literature-review",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/literature-review",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "literature-screening",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/literature-screening",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "multi-document-compare",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/multi-document-compare",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "ppt-template-adapter",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/ppt-template-adapter",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-data-analysis",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-data-analysis",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-data-cleaning",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-data-cleaning",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-data-visualization",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-data-visualization",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-document-analysis",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-document-analysis",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-file-organize",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-file-organize",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "skill": "research-file-search",
+      "url": "https://github.com/NaIWaniubi/bohrium-champion-lab/tree/main/skills/research-file-search",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

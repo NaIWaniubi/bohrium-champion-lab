@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-03T10:34:01.982806+00:00",
-  "submitted": true,
+  "generatedAt": "2026-12-03T16:01:16.317660+00:00",
+  "repository": "https://github.com/NaIWaniubi/bohrium-champion-lab",
+  "branch": "main",
+  "published": true,
+  "ci": "success",
   "submittedAttempts": [
     {
       "challengeId": "ai-e194e609",
@@ -8,19 +11,45 @@
       "status": "pending_review"
     }
   ],
-  "published": false,
-  "bundleCount": 19,
-  "fileCount": 738,
-  "totalBytes": 4511970,
-  "unitTests": "48 passed",
-  "bundleSmoke": "19/19 QA 6/6",
-  "regression": "19/19 repeat=True QA=True",
-  "writingCalibration": "defensive protected keep 0%->100%; scope accuracy 25%->75%; terminology precision/recall 0%->100%",
+  "bundleCount": 21,
+  "pluginCount": 2,
+  "fileCount": 831,
+  "totalBytes": 5060274,
+  "unitTests": "86 passed",
+  "bundleSmoke": "21/21 QA 6/6",
+  "regression": "21/21 repeat=True QA=True",
+  "cleanRoom": "21/21 passed",
+  "githubLinks": "21/21 HTTP 200",
   "files": [
     {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 534,
+      "sha256": "ec12bf9936e2a95baca7673e4e3622b728ae9196b1ab278f39e9f39c2b220a7e"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 326,
+      "sha256": "452c07ae63f777bedd85f6bbd8b549a9f0a46cb31a3d492c78f3614b8d178ff1"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 525,
+      "sha256": "8cfc2dbf2ede0b866e695f3985d207938e174f84daac4044ab2131d9e2e54a4f"
+    },
+    {
       "path": "README.md",
-      "bytes": 4170,
-      "sha256": "cb925f1953163d5514d2b239be1b21b15eb53fa0ca87e50b0bd908be279ddf87"
+      "bytes": 5283,
+      "sha256": "ff54192955dea7b299ea80a9b2d2aeb329eb4a4c5d1ff61ddd823ae5447941d3"
+    },
+    {
+      "path": "bench/ab_cases.json",
+      "bytes": 3136,
+      "sha256": "fb9590f649ff8165d1ab6de58e5e139a58b137ff2c36e9dfd4345d9baff6d485"
+    },
+    {
+      "path": "bench/review_configs.json",
+      "bytes": 379,
+      "sha256": "202530453ab42b775d18044553a59e8810be5ae8f5e1666181fd41683eb9730a"
     },
     {
       "path": "bench/writing_cases.json",
@@ -33,9 +62,14 @@
       "sha256": "63efe5378977047ff2cdd2a0a577e268aa577f5540e92be0c5e49b15487cc11f"
     },
     {
+      "path": "cluster/media-plugin-builder-jobs.json",
+      "bytes": 1774,
+      "sha256": "ce007ccde12fa611054da8c086739e1b6bf1a880219f0ff8f461fd7ad258561d"
+    },
+    {
       "path": "cluster/research-jobs-remaining.json",
-      "bytes": 2568,
-      "sha256": "db291354f7821d4e999a7d69ad603f5ae132a625fa9b85548237f62155c4e0ee"
+      "bytes": 2547,
+      "sha256": "84fafb0631799cb10788b9645030b6d2a9e3e8ffbcebf1750a31ce1be178dd68"
     },
     {
       "path": "cluster/research-jobs.json",
@@ -44,8 +78,8 @@
     },
     {
       "path": "cluster/results/01-december-rules.json",
-      "bytes": 17575,
-      "sha256": "d0d224b3d3a9024dd250676ba467023ea71c0bad87aa4b964b2f7014e6544af8"
+      "bytes": 17550,
+      "sha256": "3f480f839a216879f2946c6e8b314bf42b8a185ba3ec9e2e61f751253c26b7d4"
     },
     {
       "path": "cluster/run_agents.py",
@@ -68,9 +102,14 @@
       "sha256": "7160d258800b5f6de71861a81d4f761111d0c759f65ce94c58f77e7e82ee4b81"
     },
     {
+      "path": "cluster/upgrade-builder-jobs.json",
+      "bytes": 2649,
+      "sha256": "14d6ab5954c028255593ec547c63a54e5d84f5e02ae59c4482165ce61ec3e588"
+    },
+    {
       "path": "dist/academic-ppt/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 81,
+      "sha256": "a7033eef900f3318084e0d59ffd98dd515aaff90c23c77ed9e0d4234aafaf3af"
     },
     {
       "path": "dist/academic-ppt/SKILL.md",
@@ -79,8 +118,8 @@
     },
     {
       "path": "dist/academic-ppt/bundle-manifest.json",
-      "bytes": 2411,
-      "sha256": "42f1b911bdf6e73f636a0c7127a86b214dc2e1731520feab1c8a100d3c44623d"
+      "bytes": 2446,
+      "sha256": "e3be327b2dd5d078541f5dfd19f278260a8cece09ae668293a6da9c8248a08a6"
     },
     {
       "path": "dist/academic-ppt/engine/__init__.py",
@@ -113,6 +152,11 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/academic-ppt/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/academic-ppt/engine/ppt.py",
       "bytes": 6015,
       "sha256": "2abb5c2a3c50c76d1298756ea73c88d512b2ee7b8eaa9813593d87bc52defb2e"
@@ -124,8 +168,8 @@
     },
     {
       "path": "dist/academic-ppt/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/academic-ppt/options.json",
@@ -134,8 +178,8 @@
     },
     {
       "path": "dist/academic-review/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 84,
+      "sha256": "49efb1ebd33995709d616aa4fdda811dd077dc2453cd6c8f54b4da77b284bda9"
     },
     {
       "path": "dist/academic-review/SKILL.md",
@@ -144,8 +188,8 @@
     },
     {
       "path": "dist/academic-review/bundle-manifest.json",
-      "bytes": 2420,
-      "sha256": "d47e30c73fefe1d8d852098cb5e6550b85ed1f0e3a1a8f1543fb993a1e06e86e"
+      "bytes": 2458,
+      "sha256": "effbd2eef7bf2c5c657dfeff5a023e6710058a85238ae773b929fda891a9003b"
     },
     {
       "path": "dist/academic-review/engine/__init__.py",
@@ -178,6 +222,11 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/academic-review/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/academic-review/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
@@ -189,8 +238,8 @@
     },
     {
       "path": "dist/academic-review/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/academic-review/options.json",
@@ -199,8 +248,8 @@
     },
     {
       "path": "dist/academic-translation-validator/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 99,
+      "sha256": "4c87a3e911478b96314b341697a3162c69ba68cd50132235bf05886216406ba2"
     },
     {
       "path": "dist/academic-translation-validator/SKILL.md",
@@ -209,8 +258,8 @@
     },
     {
       "path": "dist/academic-translation-validator/bundle-manifest.json",
-      "bytes": 2612,
-      "sha256": "666ac1391883aae07f0971bfbb10dc742edefe6a7aa108fadbc7aed5aee6e3ae"
+      "bytes": 2661,
+      "sha256": "7750e30469d9bb72adbac3de4ef5f73d0ffc859416cabfe14dbb4e7b22a975c6"
     },
     {
       "path": "dist/academic-translation-validator/engine/__init__.py",
@@ -243,14 +292,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/academic-translation-validator/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/academic-translation-validator/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/academic-translation-validator/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/academic-translation-validator/engine/translation.py",
@@ -269,8 +323,8 @@
     },
     {
       "path": "dist/academic-writing-cleanup/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 93,
+      "sha256": "d9d8fbf727e6ad36445b8b93eca6d7f9274b9be5df0ba39395291eff2beef7bc"
     },
     {
       "path": "dist/academic-writing-cleanup/SKILL.md",
@@ -279,8 +333,8 @@
     },
     {
       "path": "dist/academic-writing-cleanup/bundle-manifest.json",
-      "bytes": 2439,
-      "sha256": "b76a9370484a866e6c23bfe6bfcd7525a7b0f15f9594f3488c0763d30e2ce38d"
+      "bytes": 2486,
+      "sha256": "27db08694f2a8be2ff6dc4e7c7f5db768291f3a63b09cae98dea3566e63c4895"
     },
     {
       "path": "dist/academic-writing-cleanup/engine/__init__.py",
@@ -313,14 +367,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/academic-writing-cleanup/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/academic-writing-cleanup/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/academic-writing-cleanup/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/academic-writing-cleanup/engine/writing.py",
@@ -334,8 +393,8 @@
     },
     {
       "path": "dist/bilingual-terminology-builder/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 98,
+      "sha256": "bc21206b4e3d8ae9c5d14a67a8c49d7e254edced991de9b826b7132b821d67fd"
     },
     {
       "path": "dist/bilingual-terminology-builder/SKILL.md",
@@ -344,8 +403,8 @@
     },
     {
       "path": "dist/bilingual-terminology-builder/bundle-manifest.json",
-      "bytes": 2452,
-      "sha256": "6711a0286098dd9f1a31d832b684abac28cdd326b67b33ae3445935d09e34908"
+      "bytes": 2504,
+      "sha256": "900db150dc05a501495071c6dcc6c1967451e80b685de76e3b6e0f172304f199"
     },
     {
       "path": "dist/bilingual-terminology-builder/engine/__init__.py",
@@ -378,14 +437,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/bilingual-terminology-builder/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/bilingual-terminology-builder/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/bilingual-terminology-builder/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/bilingual-terminology-builder/engine/terminology.py",
@@ -399,8 +463,8 @@
     },
     {
       "path": "dist/defensive-expression-rewrite/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 97,
+      "sha256": "661db506c859d40a7f773e7dd3dbd340a96a42e67acbae7eda226745320ebee2"
     },
     {
       "path": "dist/defensive-expression-rewrite/SKILL.md",
@@ -409,8 +473,8 @@
     },
     {
       "path": "dist/defensive-expression-rewrite/bundle-manifest.json",
-      "bytes": 2771,
-      "sha256": "4b1d2c3711645499093b65e439d840cc427ad107f2ecbed94b570075ae158beb"
+      "bytes": 2812,
+      "sha256": "76625f9c67da42c747f22bed8e4480cb8654d57db1a36be2cc170104894ed094"
     },
     {
       "path": "dist/defensive-expression-rewrite/engine/__init__.py",
@@ -448,14 +512,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/defensive-expression-rewrite/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/defensive-expression-rewrite/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/defensive-expression-rewrite/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/defensive-expression-rewrite/engine/writing.py",
@@ -474,8 +543,8 @@
     },
     {
       "path": "dist/editing-scope-classifier/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 93,
+      "sha256": "66e132e09a6b591f3a6107bc293974f8e417bbedb578342d754bbe9019c468eb"
     },
     {
       "path": "dist/editing-scope-classifier/SKILL.md",
@@ -484,8 +553,8 @@
     },
     {
       "path": "dist/editing-scope-classifier/bundle-manifest.json",
-      "bytes": 2447,
-      "sha256": "448a39726efd847ae61c0014f644466dc0a4915be40088fa874061eab857c346"
+      "bytes": 2494,
+      "sha256": "13573ecc96a1da940c3a0c9ea57986e4ef4f9711d229094491fad96da7729fb8"
     },
     {
       "path": "dist/editing-scope-classifier/engine/__init__.py",
@@ -518,14 +587,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/editing-scope-classifier/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/editing-scope-classifier/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/editing-scope-classifier/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/editing-scope-classifier/engine/scope_classifier.py",
@@ -539,8 +613,8 @@
     },
     {
       "path": "dist/experiment-design/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 86,
+      "sha256": "4ba55999139a1d0620756af6fc78e74d5b23d616825b8828eadd33fcfd39b1b2"
     },
     {
       "path": "dist/experiment-design/SKILL.md",
@@ -549,8 +623,8 @@
     },
     {
       "path": "dist/experiment-design/bundle-manifest.json",
-      "bytes": 2427,
-      "sha256": "8547100d1341f83e9c3fafcbad1f9e16bf5c4c6ac7c3790a83d161eb9c48b7f2"
+      "bytes": 2467,
+      "sha256": "449bd5326745ff5b48390362a9a514774c5ce5565f5054d17fc2daab6f27b746"
     },
     {
       "path": "dist/experiment-design/engine/__init__.py",
@@ -588,14 +662,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/experiment-design/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/experiment-design/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/experiment-design/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/experiment-design/options.json",
@@ -604,8 +683,8 @@
     },
     {
       "path": "dist/fidelity-rewrite/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 85,
+      "sha256": "b969360e23e85d4de358def5964d03599092c419a2d5adb4fe18b9c137a510d8"
     },
     {
       "path": "dist/fidelity-rewrite/SKILL.md",
@@ -614,8 +693,8 @@
     },
     {
       "path": "dist/fidelity-rewrite/bundle-manifest.json",
-      "bytes": 2754,
-      "sha256": "9a99d185acad6e578005374515cb593f039bd9e9482e49570493cfe9fecdafec"
+      "bytes": 2783,
+      "sha256": "6b3f7c2aaab77f44a716e19c65d58695e8b8465b7491b80d3a2e6b2ff7325edc"
     },
     {
       "path": "dist/fidelity-rewrite/engine/__init__.py",
@@ -653,14 +732,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/fidelity-rewrite/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/fidelity-rewrite/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/fidelity-rewrite/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/fidelity-rewrite/engine/writing.py",
@@ -678,9 +762,79 @@
       "sha256": "0faca388210794a0eeeb4f9a2c0317377da2a38a116423f2dba2445ce01a3355"
     },
     {
+      "path": "dist/graphics-qa/GITHUB_URL.txt",
+      "bytes": 80,
+      "sha256": "ede3afb6296c8fd6ab5a1834e90f60ab6495463700f926b60aa3f65f44b6af51"
+    },
+    {
+      "path": "dist/graphics-qa/SKILL.md",
+      "bytes": 1126,
+      "sha256": "ae028f19525f0bb7b0c5ef18dbe4b0db08be9fb60a012a9d26fc7e7f822f8bf3"
+    },
+    {
+      "path": "dist/graphics-qa/bundle-manifest.json",
+      "bytes": 2451,
+      "sha256": "f544f06ac77e411469f9d17cebc18faf9d6ae7ec62e5d0c903919c6274aae680"
+    },
+    {
+      "path": "dist/graphics-qa/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/graphics-qa/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/graphics-qa/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/graphics-qa/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/graphics-qa/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/graphics-qa/engine/graphics_qa.py",
+      "bytes": 4867,
+      "sha256": "c48714fdf27e69a48fd152ed8d0d916e3b6e08f32e90e0f521b09776f88a60f2"
+    },
+    {
+      "path": "dist/graphics-qa/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/graphics-qa/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
+      "path": "dist/graphics-qa/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/graphics-qa/engine/runner.py",
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
+    },
+    {
+      "path": "dist/graphics-qa/options.json",
+      "bytes": 39,
+      "sha256": "680c9719a5a8b386c667bc1d53c52199710f36736f3047a296954698ec58e34e"
+    },
+    {
       "path": "dist/literature-knowledge-graph/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 95,
+      "sha256": "eb927485738bf94a6c45407538bb6930d1f145a613a19255d0188675691ade31"
     },
     {
       "path": "dist/literature-knowledge-graph/SKILL.md",
@@ -689,8 +843,8 @@
     },
     {
       "path": "dist/literature-knowledge-graph/bundle-manifest.json",
-      "bytes": 2451,
-      "sha256": "cbf9b383038b08adb827c79b3f23164874d6c65bdff6e7094309644fa8d4dcf4"
+      "bytes": 2500,
+      "sha256": "5b6b688850a094117f82f2cb5d13e4dd7ecfecdf6743c1ab7b611c59f512418d"
     },
     {
       "path": "dist/literature-knowledge-graph/engine/__init__.py",
@@ -728,14 +882,19 @@
       "sha256": "ce70dc16aed03d431636f2122dce0784e6307c8c5eccdcef7ff1615cc8964bd0"
     },
     {
+      "path": "dist/literature-knowledge-graph/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/literature-knowledge-graph/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/literature-knowledge-graph/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/literature-knowledge-graph/options.json",
@@ -744,8 +903,8 @@
     },
     {
       "path": "dist/literature-review/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 86,
+      "sha256": "a3f6f91eca06fd34df11f74aa1fad68bdabef785274add09b4d452ca9c156a8e"
     },
     {
       "path": "dist/literature-review/SKILL.md",
@@ -754,8 +913,8 @@
     },
     {
       "path": "dist/literature-review/bundle-manifest.json",
-      "bytes": 2427,
-      "sha256": "6ee9f26245d2366df3e2f92b8e495abbad183fc5975edc3066c23a712d16d327"
+      "bytes": 2467,
+      "sha256": "be577681c7058d9102fa55e6f967aa76a750e28d94230e04620d8c27e69d169d"
     },
     {
       "path": "dist/literature-review/engine/__init__.py",
@@ -793,14 +952,19 @@
       "sha256": "a4a170467bfb6dcb2256a970206bedf6c6c8e1074c44f36c8d6be8c6c7861fd3"
     },
     {
+      "path": "dist/literature-review/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/literature-review/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/literature-review/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/literature-review/options.json",
@@ -809,8 +973,8 @@
     },
     {
       "path": "dist/literature-screening/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 89,
+      "sha256": "af2f7325ccfac35a881b540608813f10baed4f25e5bd27e03e056babb44ddae6"
     },
     {
       "path": "dist/literature-screening/SKILL.md",
@@ -819,8 +983,8 @@
     },
     {
       "path": "dist/literature-screening/bundle-manifest.json",
-      "bytes": 2433,
-      "sha256": "3b9b4c88b0bdebab4b407a0f6be50823c9ac291a37a72f0210b9d3f443aae398"
+      "bytes": 2476,
+      "sha256": "6a2729e8ac46d5f4d9cf96d5d3eed139fd4fc6e6b93075fc14e1343478e3b5d2"
     },
     {
       "path": "dist/literature-screening/engine/__init__.py",
@@ -853,14 +1017,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/literature-screening/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/literature-screening/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/literature-screening/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/literature-screening/engine/screening.py",
@@ -874,8 +1043,8 @@
     },
     {
       "path": "dist/multi-document-compare/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 91,
+      "sha256": "6dfeb7cd1d3f7c479efeb52602ff53f0e6a7fd00def32f4dce39d1422abddaef"
     },
     {
       "path": "dist/multi-document-compare/SKILL.md",
@@ -884,8 +1053,8 @@
     },
     {
       "path": "dist/multi-document-compare/bundle-manifest.json",
-      "bytes": 2435,
-      "sha256": "65872ab97dd4b7f80e54bdb30e047bfcd12d69be27a75a63907872aaca02719d"
+      "bytes": 2480,
+      "sha256": "c2aacbaa76e40b317569219c4d5c172fa5607339ac464db9b09f0e97df404539"
     },
     {
       "path": "dist/multi-document-compare/engine/__init__.py",
@@ -923,14 +1092,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/multi-document-compare/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/multi-document-compare/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/multi-document-compare/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/multi-document-compare/options.json",
@@ -938,9 +1112,89 @@
       "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
     },
     {
+      "path": "dist/plugins/personal-research-flow.zip",
+      "bytes": 2700,
+      "sha256": "031aac3f9130ea5bcc012247de6c78f11e02f17bc9a84d90ac03d04c6b1f5d96"
+    },
+    {
+      "path": "dist/plugins/team-reading-queue.zip",
+      "bytes": 2409,
+      "sha256": "35fa263b47773354848164841bdd5b604e2ae8d7e0bb4e046b716f2614227e50"
+    },
+    {
+      "path": "dist/ppt-template-adapter/GITHUB_URL.txt",
+      "bytes": 89,
+      "sha256": "606a72f56324d8e0105e2acf446a8cb295f6cc9566491ba02283513305a49d64"
+    },
+    {
+      "path": "dist/ppt-template-adapter/SKILL.md",
+      "bytes": 1181,
+      "sha256": "b827b150fb87a2248cfeb99d99917882f084c9df1242e68dacdb7a199c708c19"
+    },
+    {
+      "path": "dist/ppt-template-adapter/bundle-manifest.json",
+      "bytes": 2480,
+      "sha256": "57d95d6db6f208d9eac989be7ca6362c2fbf387739691eb96086344ba5ed4b94"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/__init__.py",
+      "bytes": 607,
+      "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/budget.py",
+      "bytes": 1895,
+      "sha256": "9c92a7b5e7af342d4c0a67495dcd2f530b67343c76fbcf8dea97953047b5ecf9"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/contracts.py",
+      "bytes": 2309,
+      "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/evidence.py",
+      "bytes": 3482,
+      "sha256": "434d4b5b9dac8ed4b690fb0f762ae8c9f8f45f34ea544fcaf90df95f47ff35d3"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/extract.py",
+      "bytes": 8041,
+      "sha256": "3c42e8082483ca87583344ce80026139de466243d254e69898ac7c5354e5609d"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/index.py",
+      "bytes": 5559,
+      "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/ppt_template.py",
+      "bytes": 34246,
+      "sha256": "90c0c953ce2841510262f6e606783d8cb53e2361fcaf4cbbc2407bb13452812c"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/report.py",
+      "bytes": 3341,
+      "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
+    },
+    {
+      "path": "dist/ppt-template-adapter/engine/runner.py",
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
+    },
+    {
+      "path": "dist/ppt-template-adapter/options.json",
+      "bytes": 77,
+      "sha256": "130795651f563946416ae8c64f3fe85ccef2609f6bd1ef8453731656cb644c6f"
+    },
+    {
       "path": "dist/research-data-analysis/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 91,
+      "sha256": "e6b2a7224bf579cba5c88937c92b7aa7d693408538ca0a8476c47888f5ba550d"
     },
     {
       "path": "dist/research-data-analysis/SKILL.md",
@@ -949,8 +1203,8 @@
     },
     {
       "path": "dist/research-data-analysis/bundle-manifest.json",
-      "bytes": 2434,
-      "sha256": "1cca49ca65088619c3bd6e9a88045ffb23210f2c0a1ff0bae59d2712ce2a82b6"
+      "bytes": 2479,
+      "sha256": "0d7207362237af3771e37e5389bb078411c6a062d3e756d1198a1c541f1cf110"
     },
     {
       "path": "dist/research-data-analysis/engine/__init__.py",
@@ -988,14 +1242,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-data-analysis/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-data-analysis/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/research-data-analysis/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-data-analysis/options.json",
@@ -1004,8 +1263,8 @@
     },
     {
       "path": "dist/research-data-cleaning/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 91,
+      "sha256": "57b63234f8493d834b7e0f9f9541f759d4b209326fd585a65da3aa88201dc486"
     },
     {
       "path": "dist/research-data-cleaning/SKILL.md",
@@ -1014,8 +1273,8 @@
     },
     {
       "path": "dist/research-data-cleaning/bundle-manifest.json",
-      "bytes": 2433,
-      "sha256": "56da98aa41bb06a9cdee54cc74654f0ed413144e954ec8a5e646d4b679396404"
+      "bytes": 2478,
+      "sha256": "7db39cffd89c9eb46d6e8b040524ed47acbad3478c0111b09fa07d8400cb9324"
     },
     {
       "path": "dist/research-data-cleaning/engine/__init__.py",
@@ -1053,14 +1312,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-data-cleaning/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-data-cleaning/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/research-data-cleaning/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-data-cleaning/options.json",
@@ -1069,8 +1333,8 @@
     },
     {
       "path": "dist/research-data-visualization/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 96,
+      "sha256": "b3c22aca906c5b5b0e8954d42c78b974418857da3c625fedae375de48c2d9fde"
     },
     {
       "path": "dist/research-data-visualization/SKILL.md",
@@ -1079,8 +1343,8 @@
     },
     {
       "path": "dist/research-data-visualization/bundle-manifest.json",
-      "bytes": 2444,
-      "sha256": "26ae337eeb9ac2b347082b992d91b3c5d8569b711c9d315a358b400d7769ae82"
+      "bytes": 2494,
+      "sha256": "b5be2f19dff3adc38963a8dc0bbe5b817998350d4ced9baffc48b71ae95e7e97"
     },
     {
       "path": "dist/research-data-visualization/engine/__init__.py",
@@ -1118,14 +1382,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-data-visualization/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-data-visualization/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/research-data-visualization/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-data-visualization/options.json",
@@ -1134,8 +1403,8 @@
     },
     {
       "path": "dist/research-document-analysis/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 95,
+      "sha256": "794122fb3642a389bdc8f48849ecc9c7a4bebaa47c4a6f87c43d1b8a20621f4f"
     },
     {
       "path": "dist/research-document-analysis/SKILL.md",
@@ -1144,8 +1413,8 @@
     },
     {
       "path": "dist/research-document-analysis/bundle-manifest.json",
-      "bytes": 2453,
-      "sha256": "59d1e630f53839801391cf913593bc8b0dbfd2b18b159106af32b69e69a30430"
+      "bytes": 2502,
+      "sha256": "df764728df0e5353bef51339fd60c1a6a03373fe94eb327e50713b514eb9d4b6"
     },
     {
       "path": "dist/research-document-analysis/engine/__init__.py",
@@ -1183,14 +1452,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-document-analysis/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-document-analysis/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/research-document-analysis/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-document-analysis/options.json",
@@ -1199,8 +1473,8 @@
     },
     {
       "path": "dist/research-file-organize/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 91,
+      "sha256": "cefbe959dce9ca78002911152b172f5a308b33f03d5bc3a48d9d0ef6b5370289"
     },
     {
       "path": "dist/research-file-organize/SKILL.md",
@@ -1209,8 +1483,8 @@
     },
     {
       "path": "dist/research-file-organize/bundle-manifest.json",
-      "bytes": 2600,
-      "sha256": "c29c3bb5fc5b66190c05a7312459f22f68c527c15ce68e17894c53410965c386"
+      "bytes": 2640,
+      "sha256": "25b53bdbb986ff312d13878205ff35aa665bca7dfb35de767d7856dd925067e1"
     },
     {
       "path": "dist/research-file-organize/engine/__init__.py",
@@ -1243,6 +1517,11 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-file-organize/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-file-organize/engine/organize.py",
       "bytes": 6801,
       "sha256": "5d46b4a8dd1d4e2e4b4ecf6ea0e1beae054904f523ab6ed1a428db5e96bc9234"
@@ -1259,8 +1538,8 @@
     },
     {
       "path": "dist/research-file-organize/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-file-organize/options.json",
@@ -1269,8 +1548,8 @@
     },
     {
       "path": "dist/research-file-search/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 89,
+      "sha256": "5f2f6c6b15c45eda9db0ecf68ca44340cadf3b461fff128968ecbaa2493803a7"
     },
     {
       "path": "dist/research-file-search/SKILL.md",
@@ -1279,8 +1558,8 @@
     },
     {
       "path": "dist/research-file-search/bundle-manifest.json",
-      "bytes": 2595,
-      "sha256": "0194740367b5f98ccc365f0abe642885960700b2b8d5e6ba1b934b7d0f3279f2"
+      "bytes": 2633,
+      "sha256": "c9e97c20d71d700b825a57ea51ed5d77a0d16cc37384cac30b95f52a087f6367"
     },
     {
       "path": "dist/research-file-search/engine/__init__.py",
@@ -1318,14 +1597,19 @@
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
     },
     {
+      "path": "dist/research-file-search/engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "dist/research-file-search/engine/report.py",
       "bytes": 3341,
       "sha256": "449d51e6ee603411b450340425d4ab0536e99efde6f95ae7b13181ad20b0b2e2"
     },
     {
       "path": "dist/research-file-search/engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "dist/research-file-search/engine/search_skill.py",
@@ -1341,6 +1625,11 @@
       "path": "engine/__init__.py",
       "bytes": 607,
       "sha256": "81687b3f18f09fd4716b206cc2fa0a95830ee6391241235d6c0d8d307a6963f6"
+    },
+    {
+      "path": "engine/ab_harness.py",
+      "bytes": 10839,
+      "sha256": "66e952e944e8c8ae0da1f0345821dbd31bb7dd9a071c52978281bec470d2ca63"
     },
     {
       "path": "engine/analyze.py",
@@ -1373,6 +1662,11 @@
       "sha256": "6ab1c6d604d490fc0ac58a19fdefb2ae243a19bef483c9afe32f2e9c5d212aea"
     },
     {
+      "path": "engine/contract_gate.py",
+      "bytes": 5553,
+      "sha256": "06c20dc10309ce3b3cdc38f27ab3c595d4049d6973aa16a3b5dd8e48d7234793"
+    },
+    {
       "path": "engine/contracts.py",
       "bytes": 2309,
       "sha256": "06aabaf1e59f90ed3b9477c695d4bb42e06f914fcbbed22f3988efd45b889e28"
@@ -1386,6 +1680,11 @@
       "path": "engine/document_analysis.py",
       "bytes": 4020,
       "sha256": "6db56c40f54a546699c8bccecadbed42469110e18b709650fa20f149b6cf6fb7"
+    },
+    {
+      "path": "engine/dual_review.py",
+      "bytes": 5554,
+      "sha256": "a9e01eb518a90e1cd2df5e0485bb53d133ef0dde3012d1317e0e6b6c3eb6f693"
     },
     {
       "path": "engine/evidence.py",
@@ -1408,6 +1707,16 @@
       "sha256": "11278117fd53fef12d41136ef637b93222aaaaec45a5e479eba064a412f89c3b"
     },
     {
+      "path": "engine/final_response.py",
+      "bytes": 5323,
+      "sha256": "5c49eeaf5a015156c68e3820e36e5c37cf072e08526997c413a2da3716fcb262"
+    },
+    {
+      "path": "engine/graphics_qa.py",
+      "bytes": 4867,
+      "sha256": "c48714fdf27e69a48fd152ed8d0d916e3b6e08f32e90e0f521b09776f88a60f2"
+    },
+    {
       "path": "engine/index.py",
       "bytes": 5559,
       "sha256": "66b63288fc1ccbbdc020c33f6b55face37ce06ce1d366d741af3f8bbd15efa5f"
@@ -1423,6 +1732,11 @@
       "sha256": "a4a170467bfb6dcb2256a970206bedf6c6c8e1074c44f36c8d6be8c6c7861fd3"
     },
     {
+      "path": "engine/observability.py",
+      "bytes": 4863,
+      "sha256": "68009763e25a018adabd85abef81adc8e6677b3355c2f81982b9a0dd61fc4580"
+    },
+    {
       "path": "engine/organize.py",
       "bytes": 6801,
       "sha256": "5d46b4a8dd1d4e2e4b4ecf6ea0e1beae054904f523ab6ed1a428db5e96bc9234"
@@ -1433,9 +1747,19 @@
       "sha256": "b6f8be9baa81ad39cd6142e4704b3b8d4e1513aa5e098cd8dca78fdfeb68c4ac"
     },
     {
+      "path": "engine/plugin_sdk.py",
+      "bytes": 37794,
+      "sha256": "269a530b78b88c89448e95a9ec21284a805b1986fa7c1e86195e0991efdefc32"
+    },
+    {
       "path": "engine/ppt.py",
       "bytes": 6015,
       "sha256": "2abb5c2a3c50c76d1298756ea73c88d512b2ee7b8eaa9813593d87bc52defb2e"
+    },
+    {
+      "path": "engine/ppt_template.py",
+      "bytes": 34246,
+      "sha256": "90c0c953ce2841510262f6e606783d8cb53e2361fcaf4cbbc2407bb13452812c"
     },
     {
       "path": "engine/qa_gate.py",
@@ -1454,8 +1778,8 @@
     },
     {
       "path": "engine/runner.py",
-      "bytes": 11793,
-      "sha256": "6e1a4e2880fe4abcbfb50bc0d7524f2c343e2ad5bfcf0ec8e0e4c75f46271d65"
+      "bytes": 14955,
+      "sha256": "875d8ea3d3dd5a9bff9fabbc97fecdaee5d314a79452d2b7c55a9acfa8778cad"
     },
     {
       "path": "engine/scope_classifier.py",
@@ -1478,6 +1802,11 @@
       "sha256": "b44ae5c369493417ffe9638f91dc90db3e1cde87dc7d96e22661cf474d79ac80"
     },
     {
+      "path": "engine/terminology_maintenance.py",
+      "bytes": 48490,
+      "sha256": "c8179ba998612f981b3e71da7bd404bb105b1d4dbf3d67a005a4bdfb791969ea"
+    },
+    {
       "path": "engine/translation.py",
       "bytes": 3945,
       "sha256": "ae5b0856884b6f7bd067ef692c82f3f2fe03fce991e1af8c21d55bbafd6f84e2"
@@ -1486,6 +1815,11 @@
       "path": "engine/validate_bundle.py",
       "bytes": 3716,
       "sha256": "00db6ed6d8438f03e8004655d06eab90ffadc1f2d403adfe96f325d6086434b2"
+    },
+    {
+      "path": "engine/word_deep.py",
+      "bytes": 28964,
+      "sha256": "69a45f3e965d7afd0c64f04f8dd91238f26c32ee4a7546b9102135ac8ba06b31"
     },
     {
       "path": "engine/writing.py",
@@ -1509,8 +1843,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/README.md",
-      "bytes": 11705,
-      "sha256": "82d030f8bc6fb809a6872512b32b7574560f62b2a6624da4bbc030cc6d62690f"
+      "bytes": 11596,
+      "sha256": "2c212ce0e4ec7658834017d16559edad5d349b26f96342d9558971c126bd8689"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
@@ -1524,23 +1858,23 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
-      "bytes": 736,
-      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+      "bytes": 719,
+      "sha256": "c50fedb491ae9b71c890f359ea17e842044e95ff907477ae9bb2892599a0b95a"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance/evidence/hits/02_aliases_gcn_2025_copy.pdf.txt",
-      "bytes": 736,
-      "sha256": "dcd0fb0760f22b85b42a2ef8d74f020c4d833e6127239dfb68d74ba7414c8fda"
+      "bytes": 719,
+      "sha256": "57c22e2d615a06e772cec42521bb0fea0192c0be72f5aa3963c97cde04388883"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance/result.json",
-      "bytes": 62513,
-      "sha256": "f85194644d263a2a3ea4266480669ac9c9b80f64150524c3256778a33abf27d7"
+      "bytes": 60067,
+      "sha256": "e4cbc52690767baf03ec263346154c52bd87b85a44b8776758f6402c5db66d68"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/ROLLBACK.md",
-      "bytes": 461,
-      "sha256": "63cfc4b8bbd9d4bc11ff8cbfaad7791e17997f5a20a48d4c25d217da0b9d96f1"
+      "bytes": 455,
+      "sha256": "1ba1b3b35046bd1060e89f96f9c0794229a47280a374de03df1ea9a380f9f000"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/after_tree.json",
@@ -1559,18 +1893,18 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/admin/2025-Administrative-version-notes.md",
-      "bytes": 370,
-      "sha256": "43c7bc2eb1dfa362dcb5a3bb2d345057fbc6bd6ecc439c6b496fd72afb323884"
+      "bytes": 363,
+      "sha256": "54829731b106cf32f912cadd3c9b859e0429bb0b17de63be5d1f54fdde7d511c"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/admin/2025-Administrative-version-notes.md.meta.json",
-      "bytes": 764,
-      "sha256": "bde184036a13c6fdc3433637a972bc7af9f6f43d5eedfce64054e468dd73aab4"
+      "bytes": 735,
+      "sha256": "f5ad5d89c557903232e7a50afee2ba885edf39589ffbae3e12b8af699370ed75"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/aliases.json",
-      "bytes": 360,
-      "sha256": "99dca9c1233d3ab475847efc4fde42f8845ee2a9cff5204f8062f4397280041b"
+      "bytes": 351,
+      "sha256": "190c95b3502e2409b240b066ff4220d470e441c7bf66233b0556f765e2daa4bf"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/broken/undated-corrupt.bin",
@@ -1579,8 +1913,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/broken/undated-corrupt.bin.meta.json",
-      "bytes": 723,
-      "sha256": "dd89e060cde720d5551ed3189306397713fe71d558fc3f7ddc229134cfa9cd73"
+      "bytes": 692,
+      "sha256": "08a181f29ed617f311b58e02d0ebc3b456b1c792ff4b97274d379b073b03bbb5"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/data/undated-target-mae_mlp-mae_gcn-units.xlsx",
@@ -1589,23 +1923,23 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/data/undated-target-mae_mlp-mae_gcn-units.xlsx.meta.json",
-      "bytes": 773,
-      "sha256": "ffa4d409a8ce861405d9b7cb1290a33d933df02bc18e8dcd067d794e162768c1"
+      "bytes": 743,
+      "sha256": "3df514da839c00ead4ea7901563966f99bb74af2cf2095fa688fe402955c5c29"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/manifest.json",
-      "bytes": 11247,
-      "sha256": "e7fae502ecb38d6b0a7f371b41b843783074f31a0b4ee4c47e441f6344558096"
+      "bytes": 10884,
+      "sha256": "068e01ee7cfa98e3d8c6e6a722cc9b942fc383024b54ef293aa5cd00926c5c78"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/notes/2024-Project-Alpha-meeting-2024-03.md",
-      "bytes": 277,
-      "sha256": "42876943129d30697bf31cbe4ceea2007418dececda66f1f53f8ae0d10add8e4"
+      "bytes": 272,
+      "sha256": "f7b725972c9fbce9c64eda9e07017a7cf36024cbe05cb50d01c19133f1605c59"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/notes/2024-Project-Alpha-meeting-2024-03.md.meta.json",
-      "bytes": 754,
-      "sha256": "fd8277c2df0daf91dca4591b634a5375ff49d01c91b9309219f26a35c64e8725"
+      "bytes": 724,
+      "sha256": "915594f4374b530fd0756442e51a935deb928465eb3ec93c9021cec68a564e26"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/2025-Graph-Neural-Networks-for-Molecular-Property-Prediction--5f08c552.pdf",
@@ -1614,8 +1948,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/2025-Graph-Neural-Networks-for-Molecular-Property-Prediction--5f08c552.pdf.meta.json",
-      "bytes": 839,
-      "sha256": "827b84c40e59ccee00af168a63e7db7a74a9a98465ffd7c0c6b8d15c30841d1c"
+      "bytes": 811,
+      "sha256": "18bcc7de558e520bd6793cad715900bc3ff8111b21e31eb4d89166a4fc9bda71"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pdf",
@@ -1624,8 +1958,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/papers/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pdf.meta.json",
-      "bytes": 839,
-      "sha256": "990c3d359dcd4198556ff5c263d60997857f68b48cc78c0219f0789a6880b3bb"
+      "bytes": 809,
+      "sha256": "e017ea9f676c4857be55b8202c681f650ad870b7c6b81c57f310e4125da4bb62"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/scans/undated-old_paper.png",
@@ -1634,8 +1968,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/scans/undated-old_paper.png.meta.json",
-      "bytes": 731,
-      "sha256": "eb62f7e67b7540011520ee23ac04b014ab96beaf849e05bb898af67914411926"
+      "bytes": 700,
+      "sha256": "486a7030f398ee442e0c8c273214c8d2b6ce2706a2fe989094c1b7f4112a45de"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/slides/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pptx",
@@ -1644,13 +1978,13 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/organized/slides/undated-Graph-Neural-Networks-for-Molecular-Property-Prediction.pptx.meta.json",
-      "bytes": 830,
-      "sha256": "443fe043077e6786a63a1f130fbc9be51335761be6039a6fc2bc67ad7f069179"
+      "bytes": 799,
+      "sha256": "e04044e5d972332f2af2de87581d04e5f8337075bccabe72bb5cbad4fdb6182a"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/result.json",
-      "bytes": 94269,
-      "sha256": "6799fe16eab54bdf21ae50917be849ed390a699ef46584e788e65e1892d81146"
+      "bytes": 91515,
+      "sha256": "ea06fab64710c0cc305700af5cf8e62fb7fc36906c2f02e16d943a55817a0e9e"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_classify/tree_diff.json",
@@ -1659,8 +1993,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/42876943129d_notes__meeting_2024.md.txt",
-      "bytes": 277,
-      "sha256": "42876943129d30697bf31cbe4ceea2007418dececda66f1f53f8ae0d10add8e4"
+      "bytes": 272,
+      "sha256": "f7b725972c9fbce9c64eda9e07017a7cf36024cbe05cb50d01c19133f1605c59"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
@@ -1684,38 +2018,38 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/01_slides_overview.pptx.txt",
-      "bytes": 294,
-      "sha256": "c7127bc4f92fa2877a9b5fed2f9e1ee00be189db9072a0c78d12ffda85e0eae8"
+      "bytes": 288,
+      "sha256": "f89f966726ad89bc88ab21b5ebddb1d20db515446b1333e4980920906bdd22fd"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/02_papers_gcn_2024_v1_draft.pdf.txt",
-      "bytes": 691,
-      "sha256": "210bdf60578a8044b006fbc8d3f805c195a496c5c3d1d0808e75312187634cd9"
+      "bytes": 676,
+      "sha256": "dba9c6dcf206bc97c02a91c1520bd722c3d58f9ddccb1cb056c25d0271d9d3df"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/03_aliases_gcn_2025_copy.pdf.txt",
-      "bytes": 736,
-      "sha256": "5c19921c03d8d8f58dee221dc7e2b485514a076dc2021ccb4f45039f2a9745a7"
+      "bytes": 719,
+      "sha256": "38a30c97019ecaa5fe7e52bf91c17cec9ba1f00a5fc00900c8a692a866774f51"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/04_papers_gcn_2025_final.pdf.txt",
-      "bytes": 736,
-      "sha256": "9b2e9bddcd28e15a940dd33987a555b3ad0dc290aa10c498ca20c3d56a1b6dbd"
+      "bytes": 719,
+      "sha256": "92aeb0162c626ba674e7fb8b61b9e9989ba3b09e718aca077a1b3d75300eaaa8"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/evidence/hits/05_notes_meeting_2024.md.txt",
-      "bytes": 438,
-      "sha256": "b485dee9707bb3c209aa53d8dddf5f655e86e69ee13ea215615eb51d449c3ff7"
+      "bytes": 429,
+      "sha256": "f9fa7f69c0cfb425f79f810521501ec6cd46cacb9bd992a82459a20ab957be67"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_review/result.json",
-      "bytes": 81215,
-      "sha256": "386c03a9fe91f7d5a3cc0476fd4a823bb6cb347a33889b83592b9f245a3c8399"
+      "bytes": 78960,
+      "sha256": "e9a3d261616e150df005c66d213b698215c5b0aec0e6ffa904774273953479c6"
     },
     {
       "path": "legacy-bohrium-weekly/_test_enhance_work/ledger.json",
-      "bytes": 2321,
-      "sha256": "d713aca744e576934aa96a5484f02a87acd7a69331ef1f419c49303e25320720"
+      "bytes": 2263,
+      "sha256": "d987b5fae56a5ae44cb3704187f1471ea91d34d4fd215941d44bab7818841097"
     },
     {
       "path": "legacy-bohrium-weekly/_test_search2/evidence/extracted_text/5f08c5529931_aliases__gcn_2025_copy.pdf.txt",
@@ -1729,18 +2063,18 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_search2/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
-      "bytes": 736,
-      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+      "bytes": 719,
+      "sha256": "c50fedb491ae9b71c890f359ea17e842044e95ff907477ae9bb2892599a0b95a"
     },
     {
       "path": "legacy-bohrium-weekly/_test_search2/evidence/hits/02_aliases_gcn_2025_copy.pdf.txt",
-      "bytes": 736,
-      "sha256": "dcd0fb0760f22b85b42a2ef8d74f020c4d833e6127239dfb68d74ba7414c8fda"
+      "bytes": 719,
+      "sha256": "57c22e2d615a06e772cec42521bb0fea0192c0be72f5aa3963c97cde04388883"
     },
     {
       "path": "legacy-bohrium-weekly/_test_search2/result.json",
-      "bytes": 69213,
-      "sha256": "ac3da6b2dc8071c9d9a3b4f92b7d053f4f54b8bf49d4376598ac64e784473852"
+      "bytes": 66407,
+      "sha256": "9a6956a954715cad6f6cc4accd3c9fb17942b9dfe58c55e96137a294f3d70a5b"
     },
     {
       "path": "legacy-bohrium-weekly/_test_search3/evidence/extracted_text/5f08c5529931_papers__gcn_2025_final.pdf.txt",
@@ -1749,1183 +2083,1183 @@
     },
     {
       "path": "legacy-bohrium-weekly/_test_search3/evidence/hits/01_papers_gcn_2025_final.pdf.txt",
-      "bytes": 736,
-      "sha256": "ef1746486141b9a8e950d0ff04db2a78dbd3f786322db3fd75ee011b248a78df"
+      "bytes": 719,
+      "sha256": "c50fedb491ae9b71c890f359ea17e842044e95ff907477ae9bb2892599a0b95a"
     },
     {
       "path": "legacy-bohrium-weekly/_test_search3/result.json",
-      "bytes": 66301,
-      "sha256": "de520f00f6bf4bb9973019a686f07268bdf7b0fd15a96141d4f1c32744a79293"
+      "bytes": 63478,
+      "sha256": "33fb9c3989b44870f0da8944334e22d9654107638a544f561714d7162a7f7643"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/GITHUB_URL.txt",
-      "bytes": 100,
-      "sha256": "ca408ff405e6f5e65d998996ec54caa15cda9b573925e6a9cf4620af043e23f2"
+      "bytes": 99,
+      "sha256": "5b35a2769e282fa79ea0cdba28f06a4291a4b24c4deb0f79af1f4460ca51199f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/SKILL.md",
-      "bytes": 10310,
-      "sha256": "cd31ca55c1713757a2b4bbd0f60188d97941211d13870de8f370d789f434e1b8"
+      "bytes": 10186,
+      "sha256": "f0b898e0e16ce7025e84c540f64ef4833274eb9c0246eb3d845df3c62b8d4754"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_6aefb2fd-skill/SKILL.mdSKILL.md",
-      "bytes": 10310,
-      "sha256": "0b07b884d8050dd48b02e59bba1622e889f465a30e48dc926723da226a0f3249"
+      "bytes": 10186,
+      "sha256": "747d58437ecf9010105616b8d7e29a501593d1c7274ca6de1aa6af22d09ae009"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/GITHUB_URL.txt",
-      "bytes": 100,
-      "sha256": "f4227db37c26361c57e1e6b6b56b3342527921b8874a569bc09fdc670f194a30"
+      "bytes": 99,
+      "sha256": "7fbaea8e091f849d98316372e0e7c9a0e1f4fdebe1fef90c69ba764dba94af42"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/SKILL.md",
-      "bytes": 10180,
-      "sha256": "c3e82e01116c67b53a175e1e6424b2b88de04389776377c991d71437681d4751"
+      "bytes": 10057,
+      "sha256": "40fc6963a9591131aae4d3c04ded37ba38042a2176009f0001a3df961f64cc25"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-agent_f8fb8bda-skill/SKILL.mdSKILL.md",
-      "bytes": 10180,
-      "sha256": "593dda478c391aa92f0284aa2860b7540c059ee9ffab66fc713b49bc631d1b34"
+      "bytes": 10057,
+      "sha256": "e885e3f8844e66f1f87226ecc623d6e6c072e55c307417dff04deefa86c4bbcb"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "254dec8b121cd07038cd1085de5db5721f224a3d501d66e15dd55b2769daa8eb"
+      "bytes": 103,
+      "sha256": "1539dec06a63a1f3e32ee981934e2143515cc24fb014f3f296dc47ec41cb650b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/SKILL.md",
-      "bytes": 11618,
-      "sha256": "b84ae134fc97af14da90b6c9aeb081b0b1055d72148f8ea684cc4aa21875bb02"
+      "bytes": 11485,
+      "sha256": "4d5ffe5e334ed8bbb0f626e1e5706439eb00bb6e02f23c76e1af76f1c0b7b274"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-benchmark_a1d81ca4-skill/SKILL.mdSKILL.md",
-      "bytes": 11618,
-      "sha256": "102edfa14ffbcc24612ae43f95a1842da478ca23a6464228434e955dfadc7c3f"
+      "bytes": 11485,
+      "sha256": "b43d4a21989e4369fb7188095c764b7af2bf5da7952acf418bfe968f56e67957"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "196ce414f71a281e4a902dec05829cde3e02abc749013bd41b63336ff727ee00"
+      "bytes": 103,
+      "sha256": "f6633ea06c8298e73c3d06ceca1b8bcd6c5db6bfa7f6355e62f56bfac3d55793"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/SKILL.md",
-      "bytes": 11227,
-      "sha256": "0f9b6c58266f7cc87bf8b314ab5808a69351ab606871d4412fc23f94f2a0cd80"
+      "bytes": 11095,
+      "sha256": "4b0d2cb5edd532771da68d5025987b32886005d52c8442e08a5723521a5de1e5"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_041f89c5-skill/SKILL.mdSKILL.md",
-      "bytes": 11227,
-      "sha256": "6dccfa4c288490ccd4c3f3b96af70719cde5b5d5ed8afeb31ee60fb8d7d381e3"
+      "bytes": 11095,
+      "sha256": "7861d5a99973324126fa8e3865ba881e67820f23f3bc6b08b839af36f404bf04"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "95f29e95bf46cca3369a44ad7d24db923452444c840673be632f9e226e5f799d"
+      "bytes": 103,
+      "sha256": "bb7af9263ffbb572e206fe2baf746b75452e9e7f7c7dc643bd3d45a1fad93949"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/SKILL.md",
-      "bytes": 10212,
-      "sha256": "6ef09eb5f3bb1c25a722e9aa12cf5ef2035091a464b8e84208390f2bb4e28d5e"
+      "bytes": 10089,
+      "sha256": "d2c4f7ec9be727ebccd165ce1736bbba5b78741b07deb1ae8bda6d39f6d4a8c2"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0467f5db-skill/SKILL.mdSKILL.md",
-      "bytes": 10212,
-      "sha256": "0a41ac7ecf1bf395b6cbf52d81065004ed3c03c97afa7f63aa3bf562095f67b2"
+      "bytes": 10089,
+      "sha256": "04a6f605bc543a436a229f4141bb821bc00ef176c0c0bd7289bec8c6a2aeb012"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "133cf0f1336a6f48cb531676d8e09f05df9bd80d9dcc9a0816943ec1404c3b4c"
+      "bytes": 103,
+      "sha256": "466f01359aa788c94ffeb97897e4c63e02e8c99915bd99c93470cf6f58e0742d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/SKILL.md",
-      "bytes": 11245,
-      "sha256": "a13cd09a924f84996930a16b261cbebcdb1c810a6e77e6ced89a6574fe38e8cd"
+      "bytes": 11113,
+      "sha256": "1b990626b01c475882ee92cb3fa4a2a425c04a0de26de134ef9684a4709dc3e4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_073af7d3-skill/SKILL.mdSKILL.md",
-      "bytes": 11245,
-      "sha256": "ad64af98fd8565d4cd4a496786e4afcf22e6ff75cdde9f3f993c356abb687537"
+      "bytes": 11113,
+      "sha256": "1a7aa5c43def9727675f16d0844d93184140a6a806e6f4f98d3c0233d38527d7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "431c56986e0dc9539c51c5e74f7ecee4c86bf2ecd2fba9d35c4f1ad4db3ea555"
+      "bytes": 103,
+      "sha256": "0559078a4b9dcf18a019ab007cebcba3089e553df91afc8a117bf63e10a0d8d1"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/SKILL.md",
-      "bytes": 11300,
-      "sha256": "69fa2db30640ec4cc994840ffd29f112ba04ec84b28e0cd7e178e523e576d60a"
+      "bytes": 11168,
+      "sha256": "d584149d907d7e2e5b7d19bc4333ce3c57a3bc734ec838203b2186ce0eb68639"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_0999879e-skill/SKILL.mdSKILL.md",
-      "bytes": 11300,
-      "sha256": "24cb948260ec1e383ece63f9809511c737b4542a89e082badd191d9cc132a204"
+      "bytes": 11168,
+      "sha256": "95a9205de40fb233a867adcbc6073356fd1ecd7f12308aa77382d341735941fe"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "5209814296d90c1ec10569caa169bd0c58aa097e33eacdb6a6e2698343f8f7f0"
+      "bytes": 103,
+      "sha256": "b6e6d1cc800a21596c1e396cb80ece46ccdb73e03a27ef0c5d6c6183e76784e3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/SKILL.md",
-      "bytes": 11168,
-      "sha256": "4609e3ba4d4099b866d602644149671d8e7aa150b901dfa15b13e551e2aad0d3"
+      "bytes": 11045,
+      "sha256": "ab9809c33d1738ad9259e72e614e4c1a02312ff59d969cfcdde6895079947a99"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_105b70ee-skill/SKILL.mdSKILL.md",
-      "bytes": 11168,
-      "sha256": "432f9423040c785abec1958822a9e0fe4d3877d712eb9f711a61cc7b0051e980"
+      "bytes": 11045,
+      "sha256": "c9b99263edef498bbeea8fed3a5c23ff74590d9ed9778583d8e7a8c7c12c7579"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "b17f9bdb722f35ee0024553602749437a2d8430294f2b840aee31799e3b9760e"
+      "bytes": 103,
+      "sha256": "ed908cb64a49495ec02fa2cfb7e3a0ca70aed337e0ab587a534e38c0adf8eb7f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/SKILL.md",
-      "bytes": 1662,
-      "sha256": "e908ee172ea73ba22a4a4fb447accf89fe114ba1166c5f4ab96c0c8782e5ea71"
+      "bytes": 1628,
+      "sha256": "efe4020a1c82cf72879d8a2a3b007fbbc7fc0ab050a4daf2c51ffa77319309e3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_142d91a2-skill/SKILL.mdSKILL.md",
-      "bytes": 1662,
-      "sha256": "748051a3287d125728ca808c84b7f16c7eaeebb38ca1a3341d91152efb6b6d27"
+      "bytes": 1628,
+      "sha256": "1175ebc454a4921c6b1381e729303a5973fd0bba766bb15b7350d76b7230c8be"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "d300df2d40caf0feba939917b04dd6e8a1729c068d296847c9eead69d07ec376"
+      "bytes": 103,
+      "sha256": "cd00baca253daf3fc44ea0934b45d0abfc27433a33467d10431c06b92c229a4a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/SKILL.md",
-      "bytes": 11000,
-      "sha256": "b4c33104933d2ac2e5d4140bd8f0398c09a02255ecf7334e9e1fed87335417d6"
+      "bytes": 10872,
+      "sha256": "3ca9b892c32cfd3fd0ba967040745821943011f5e447a72fb01f079c817fc04c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_15c85674-skill/SKILL.mdSKILL.md",
-      "bytes": 11000,
-      "sha256": "cf2635653b349a7e71dfbbf1a28ce7097886b8f8351903f97bcda08677d41d40"
+      "bytes": 10872,
+      "sha256": "18e68b6110ae21cfc563ce0b13d6cc98ee7d3239d714a79e9efbbac16326b36f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "8e1c442ae9d8c6fde8833f42ef480808ac78ef9319e103699e03ddfe3a299f2a"
+      "bytes": 103,
+      "sha256": "36e080aa722db549e7317c7bbff65ac866c246886a04626eb4b164b195010172"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/SKILL.md",
-      "bytes": 11288,
-      "sha256": "3f95fe2485aca99747440494905eb8761e9e46077b39111d7ce0c602a513beb1"
+      "bytes": 11156,
+      "sha256": "70d51c11c36f9b398a5989b103a3774712eda0b41bd707d48b1ae46f6ffa7821"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_16d4414d-skill/SKILL.mdSKILL.md",
-      "bytes": 11288,
-      "sha256": "7f872620f740a230132c471e0b31d90bcc7cf152ca7ed1cf6855f690022ec496"
+      "bytes": 11156,
+      "sha256": "3906fc16ed2e27d8e5c064f64faba2d9a80fff828f150fe0345e5e45b9c55df8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "2ad2c47600e22de53b03dbe67d243ce5d8e62f89e3e7c0d9041dcba6e8b01d05"
+      "bytes": 103,
+      "sha256": "2a78945c884116913d7f55ab8b5930784c30efbe5204ebcac024f89084ee5710"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/SKILL.md",
-      "bytes": 11312,
-      "sha256": "7a8fe04b359ed906c3b82b777fca8178a17d9ec716618599db6c4af8239e2dab"
+      "bytes": 11189,
+      "sha256": "2b5bb89357b070ddf75bea49303ac8ad1f42a617b2549f0525f0097ac6eb5a23"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1bd90d8a-skill/SKILL.mdSKILL.md",
-      "bytes": 11312,
-      "sha256": "f0a34c48d23e9a1883410f6e5e8401571f81f44e8c4e110a850a55d57a29ea47"
+      "bytes": 11189,
+      "sha256": "9b88e888ad31f8c23b7a60212fcb5d5d19932ff468c492c3ae444b875de6f93f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "4057962e54f3894dcd6c70cba71acd8d1625bf63283cbfb4fcfde1560e593e61"
+      "bytes": 103,
+      "sha256": "abce747b55d49faf475c9220b5e1a2a00dcfd6e287c8aeb615b0867011684df3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/SKILL.md",
-      "bytes": 11126,
-      "sha256": "9d67846cea07274de8471485cf097060d9f72b07c139cd6a4e7924de53f0b090"
+      "bytes": 10994,
+      "sha256": "f6cb77c60fde755b7704a5a50f7a0d8b329c0d2a46583c46e55ab31887f0b88c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_1e85736f-skill/SKILL.mdSKILL.md",
-      "bytes": 11126,
-      "sha256": "1b40dd1c04c00dff75827f82461909fccfc38e01369dbaef01b86b1ef38406e7"
+      "bytes": 10994,
+      "sha256": "583032459ae641b9c96a34b9259ae4c6b66c20001cc9fc0b64988b848e8c05ff"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "598869b349052a3f1686472c093e4e8f393145730634dddd6a4b5973f2da9148"
+      "bytes": 103,
+      "sha256": "67d55b0f3651b9b0bad5fa63f39dfb56020a7cfe8ff4fb56a86acc6180082067"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/SKILL.md",
-      "bytes": 10773,
-      "sha256": "f20f76ba4daa6e920fb41cf6eae29db742d31d3687f459897c454835738e6a5f"
+      "bytes": 10650,
+      "sha256": "c7d6b574098ec075e67682f7a291a431e0ca2c9542416b5847fb6bba917c893e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_20870c35-skill/SKILL.mdSKILL.md",
-      "bytes": 10773,
-      "sha256": "e68ec85da22b871ae72be52e8d80fa0a270a77f7480250fd42f7284b60cc7b47"
+      "bytes": 10650,
+      "sha256": "97d145cf51f7d17b25cd26abac99d1e9ff141d8b506085ccf2a7da47363747be"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "85b37c118b2303655a0dbf1f44b21f7930fb377aca11383379ad285cb4ffa617"
+      "bytes": 103,
+      "sha256": "eca89aee5d34830abb4e5f31bd3dce279a0d96d20c83cf50145a61caf7021f5b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/SKILL.md",
-      "bytes": 1648,
-      "sha256": "a1aa0920765b7c1de141fae6a94d05c880bb813ad0b916bc612116f55fda0035"
+      "bytes": 1614,
+      "sha256": "d4a29373812ccd8876a3dd68146ce01a6bedf2229145729b2967bdfb659570b3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2815a418-skill/SKILL.mdSKILL.md",
-      "bytes": 1648,
-      "sha256": "eab166a73e725b6dfa25dbf368b7dc84a0befe039c6a8ede6f4fedbaa3aa372a"
+      "bytes": 1614,
+      "sha256": "f3ff36cb9aa7b515959b6337199140c7097b9bef84cf2733498b94f2159c8edf"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "31194691c7ee3a2721672d91bd3b101f71b78fc2d38e3990029f3ba24fe0e31a"
+      "bytes": 103,
+      "sha256": "a62b0c4fa7f0a3407e0ddf818d734df5809bc39ba63472872b9afc7621365ef4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/SKILL.md",
-      "bytes": 11076,
-      "sha256": "32792e7ec29412e45f6f6e814606a3e94d44267c8cb041292a4b2803ca90686f"
+      "bytes": 10953,
+      "sha256": "9d4365993e0850ae50cedab3e0bc5e6d2b87cbced1515035e3f68c95d3532370"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2bfd9194-skill/SKILL.mdSKILL.md",
-      "bytes": 11076,
-      "sha256": "67ab0296937d043a2ec2369fc4217f17031fd0b7171ea9e0f4ec5089facbab21"
+      "bytes": 10953,
+      "sha256": "1fabc0e2119f1431d984dca11f5844663cd7ef0ebf934284e5067adba0f621ac"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "b2d9bc8081dddf03715f3e0d1ba08c383878bbbc09ff03f961ada24d433aad54"
+      "bytes": 103,
+      "sha256": "2ae7ebfdf0a5e3ff96301b1d2140703218c7fd34f18ff14dea4e5302102f5fa4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/SKILL.md",
-      "bytes": 11224,
-      "sha256": "a81d07515b8c3d4e6b590ffaa30551c3c3a30257fae4402457a86f0c6499b003"
+      "bytes": 11092,
+      "sha256": "f9a15f22bec8ac1783a03dc9f79f5b068534a39b1adafd1861e6a0d078634edc"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2dd1f64c-skill/SKILL.mdSKILL.md",
-      "bytes": 11224,
-      "sha256": "7d1118542c34b71a50722dc8e252b5d3a7ece123d5599aec4df1f4c5c8408877"
+      "bytes": 11092,
+      "sha256": "5334a0a5809f754885b1034f0f63281db18ca922c31a03b3f7f34f8c9d66511e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "e5dcb61d9601536bdb28e3d713778e0f6e081014a1cfdbfb7fd6dfabcdc25a22"
+      "bytes": 103,
+      "sha256": "8b500b92871a5f9f6a74eeb661868e8690aa4f8fab309dd54c958009da21290d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/SKILL.md",
-      "bytes": 11283,
-      "sha256": "03cd12536c67b4f670f94a8f410d164589ee6b7703cde9647bb3c1a47a6e28df"
+      "bytes": 11151,
+      "sha256": "3ca881fe7a998bb665b2178687a1c9774d41e9603b4a104dee5b6b7243fa1bdb"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_2e2c5820-skill/SKILL.mdSKILL.md",
-      "bytes": 11283,
-      "sha256": "43d313a44239b6161d2a44a105de67656c2633e7015855969218fae3ff45f42b"
+      "bytes": 11151,
+      "sha256": "4ee6de309bbd99241b1e363b29a79363e6daea6cfa9094882f69494ecee54aaf"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "de4f48f81f39fe26f106ccdf0fcd399fbbc3d55a90e9b35be8badb1e3d7c380b"
+      "bytes": 103,
+      "sha256": "2ab6630e06173f3fab5788cd8cad2cd14aaea164b9f659f832f57227c8713276"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/SKILL.md",
-      "bytes": 1650,
-      "sha256": "636b3d5d35dab5062504d47e0d37f6bda53ff5a23b9a9adc877f91cd07a42847"
+      "bytes": 1616,
+      "sha256": "72afcb36952d096f645418a90f216d3b1455ae78c9fa05d08a2471c056b5ea7a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_308a6fdc-skill/SKILL.mdSKILL.md",
-      "bytes": 1650,
-      "sha256": "9ecc1f31ecaf192d07f649745b91add933fa0bc51c8c8f69c748e0d20f0aa33e"
+      "bytes": 1616,
+      "sha256": "2957fa3c23a473f94e179a1df08e858d6f51a71ba16f45a713a649cb7a324dfa"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "b9072a08509e383ee8872fa075b71b30c7134f020e00e8f7a8e3f68418e4052e"
+      "bytes": 103,
+      "sha256": "c3b44bef8199f2a44ef6b18fdf05909780a47adbe6b50fcd17c438ccfc6a74e6"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/SKILL.md",
-      "bytes": 1651,
-      "sha256": "ab17fcae09429036b2856783abfcbc65fcb82658130dd4fb9b5304d753f534bf"
+      "bytes": 1617,
+      "sha256": "e867577a56b507069e56e4fe7e7e1f61fc2bbda4288e91d3f93d56a4a11ac11d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_32c0210d-skill/SKILL.mdSKILL.md",
-      "bytes": 1651,
-      "sha256": "d61066a3303459e71e3bd3b8f13be55308c0adbd17898db7ec10eba1e80e8f38"
+      "bytes": 1617,
+      "sha256": "56011cd5bf00303c9e3f3085a49939683707d662142538eac148085945de82d8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "0d0a92bc0eacba3b603b2f14e046bc15c96e98f84a92024459e360bfa90e1d86"
+      "bytes": 103,
+      "sha256": "34fb874ae962b61ee507ebda9c6a75d9712ffc8da21f0df4d7e99b8b2ddaf507"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/SKILL.md",
-      "bytes": 11206,
-      "sha256": "4e8b44321e898bffadf0000f28745b8295c3f796a316410d82350696db1a3f57"
+      "bytes": 11074,
+      "sha256": "a2daa34730aa05fb1015cb0bcc399656587570593dfa3ee379b37bdcf9dd8780"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_51977f9b-skill/SKILL.mdSKILL.md",
-      "bytes": 11206,
-      "sha256": "b6de7701e38ff99097c8902c49de9996f58be04c691b84de0c4f9147ca129008"
+      "bytes": 11074,
+      "sha256": "2ba7f1894148d764422e87bb7e0e55b442ec5037910ed6f2f611159f3b5f851f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "530dd40eaa0be40b9ad1ef8c8d6e41d168f08ca531f4cc20a24597878c8c4ab2"
+      "bytes": 103,
+      "sha256": "8c792a9bcd3fcd4f4130b5e8e56035eb03dd27c66244cd88dbf3a7e015fcbe77"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/SKILL.md",
-      "bytes": 10537,
-      "sha256": "f30a866f650fe08677fe4c24ef3770ec3c112fc26c2c4e839882067a6c6187a3"
+      "bytes": 10413,
+      "sha256": "747f1428595c2a8e07c20c96a6756c93f41a2ca735a49f2045058c50403e616b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5b90f5e9-skill/SKILL.mdSKILL.md",
-      "bytes": 10537,
-      "sha256": "2c1f18ecde770c4af21843def44fee04a28926bf23c5d43cab93e6bfa0be3663"
+      "bytes": 10413,
+      "sha256": "2b9ba8609ebc47ba361947df7daa675077958502340bdcfd47a9b6b3599adc81"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "4549fa0fd1dea42e42ecbb5dc14d50c9d3dcdacf7a205323e3ee00c365eaf4f0"
+      "bytes": 103,
+      "sha256": "03487c66a3c1f12b956d6c9948ab6dc6523b84648d80ec4da9ace84d9eecaebc"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/SKILL.md",
-      "bytes": 11170,
-      "sha256": "d9723d460479dbc907e922567b87ab7447b202a6c62631de8533edbabf83cbef"
+      "bytes": 11038,
+      "sha256": "0bf1e1667c83ca76c956e60da4a6cdf0ed214950a7cbba5d7e951d527f1bcb79"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c56458d-skill/SKILL.mdSKILL.md",
-      "bytes": 11170,
-      "sha256": "79b5349c3fd4a918e7ab842acc495571fb656d18b8315872a8d438632b0c3714"
+      "bytes": 11038,
+      "sha256": "7f0b6d734abdb32a62919ffd4af9174d214c252b8801620530b1f5f5a954c7bd"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "748f3f14e1837e7d2c959e0434baeb9838e0fc5af7c2407820e5650f27fe1a0d"
+      "bytes": 103,
+      "sha256": "8a1fbedc4052c8d7fcee095b34495aab2925bed7701fdcd5e68219e25ca47ecc"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/SKILL.md",
-      "bytes": 10249,
-      "sha256": "53c4614ba1ca26d4ddb1b03150c20a7d8c4e320f647bd16634d77d9ed5d0968b"
+      "bytes": 10126,
+      "sha256": "136459001ec1e4b980b1ffa39271b68437624208279275101bb05521c2d273a7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_5c918ff0-skill/SKILL.mdSKILL.md",
-      "bytes": 10249,
-      "sha256": "7c1ff198e28e6e5244cbb2adb469c4d36764e46c2bb1b91e98be2c279d37c3f5"
+      "bytes": 10126,
+      "sha256": "e02d5ddb711b3a760a93b48a42c0e53917d9f0d115fff6d1b16b135afd5e1080"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "3d16e084fa03730a239232e21c6d07ab0e7610539396f039069ccd876519b829"
+      "bytes": 103,
+      "sha256": "a6fe5d60d7487b59a048cfeb6389862dfd72fc2a75f9efea37b19182ba7a0faf"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/SKILL.md",
-      "bytes": 10312,
-      "sha256": "578461a2c37db26e6ab519a4cd9d61e65287b2d75a3f26a94d2d15fd02148d6a"
+      "bytes": 10189,
+      "sha256": "018396b64cf8cc2c3b11eb67bf012f53a7f79a3bfc2f5770824a675ee836e716"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_60a8202d-skill/SKILL.mdSKILL.md",
-      "bytes": 10312,
-      "sha256": "3b8db5f110e45e0790b0072f77a08a2a0ea864acf058be46064e50eb21aa8972"
+      "bytes": 10189,
+      "sha256": "b3a13cc8ecb66dc6ef598148fe87050f3650dda108b06912fe6f0d9b96b953fe"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "f28956f21e3ea74da5dcc3a8cd8b684b9d65b5ff98d712e776c2ab1756fe6558"
+      "bytes": 103,
+      "sha256": "21c581eb25bff03c8a60bd1768a0227e4dc7d23510e607dd041ec86d52047691"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/SKILL.md",
-      "bytes": 11269,
-      "sha256": "b65c44f524f948aaa9942fced5920337f3e99fec291ed76b0a41aa78beac28f4"
+      "bytes": 11137,
+      "sha256": "342652a59501a8630a7f8e5a657281b2cbd977574ac5b06031a9863b0215fad8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7be76e91-skill/SKILL.mdSKILL.md",
-      "bytes": 11269,
-      "sha256": "b96a31f9a9c6a94f4354be5c66db0967323ec27da096c13fc10ca10bbc0e345f"
+      "bytes": 11137,
+      "sha256": "975742b881f5e1249b8df41f0d27a441a28f887a46a1ef9089b6bf5803dc0647"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "24e71330dd121eb549b29089bb840f8dbd5fb940cbbc16dbd1ba3e50fcfc5d04"
+      "bytes": 103,
+      "sha256": "fa543403ea0a8a15c6393152967658a05df3f84b3d8c73fd8a639dadad5a53d4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/SKILL.md",
-      "bytes": 10520,
-      "sha256": "cd82948e1d0787dd1c93cfd332a98b38857195a5e5cd0064c36dcb6508a1c8ab"
+      "bytes": 10396,
+      "sha256": "95a656b67fb29fdf1755b7d9eb94dd8cf36fe7ae33d11f366fdfc1375617c47e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_7c37626c-skill/SKILL.mdSKILL.md",
-      "bytes": 10520,
-      "sha256": "ad5ffe7aeecedbedf724156528c4e4d026cb9086611ccf063c63bef37630a587"
+      "bytes": 10396,
+      "sha256": "c6ecb774a9c917e99ac34f54e17c456933f1ab9e560b932d0032a2ee7322828f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "9353116647f48e3a5abc10fb9521e92dfe9c2479c049d61b41778c9256ee82b3"
+      "bytes": 103,
+      "sha256": "1e2549da7a3383948a57b37fa886b28e079051c2ecd9d06de4b48964d96a9626"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/SKILL.md",
-      "bytes": 1648,
-      "sha256": "efe29859eff8321e512df14fc85fb38c006b051afb128baf151ebe9be5e984a2"
+      "bytes": 1614,
+      "sha256": "fbda8cf50a0eb9462da5e4ca970d2bc85e4e7a83f9681a9f5b11b06063c4a1ab"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8021aacb-skill/SKILL.mdSKILL.md",
-      "bytes": 1648,
-      "sha256": "eb394612b9e1b7f121c4facc2fe117035f8b3d1eafca3c79438a5daccb2e314c"
+      "bytes": 1614,
+      "sha256": "676f4d9017f6284c5709d521d5a8862ec60349d982c555ffbbba1e8b09b38be5"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "5e824896c920394dcc2456a3ddba49f043e49993952b9891bf47d302ae0853c4"
+      "bytes": 103,
+      "sha256": "1c48aa78e7b29c3f49c721faed2b2d43ccd81f02cde27bea2131a37796bae3f6"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/SKILL.md",
-      "bytes": 11139,
-      "sha256": "9dccdc14a381349b763105a83880e7cf8a3011e113965700e6cea6295afbd93b"
+      "bytes": 11007,
+      "sha256": "41625cc161e1ed7af15f7a2ee0b353f3ae4caa6d17b32f0528db145be1ebb21f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_802a7115-skill/SKILL.mdSKILL.md",
-      "bytes": 11139,
-      "sha256": "bbe469fdf6df41855ae2bb5e01bd3d47fa2b98f01569d3fdc1181c8d21a7c9dc"
+      "bytes": 11007,
+      "sha256": "c76586e1a60c4cf19de5de23419871858a87b7bf4383a91eb741f549d7b97600"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "846e130c5ffb063120c1cc68ffe08de5589c39eff97ea76ee3ebccdbc978ad4e"
+      "bytes": 103,
+      "sha256": "f299cf75409c11ae6a1318044b9ebb7ccfeb87cdcb8da52b3625656d1cff8f3e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/SKILL.md",
-      "bytes": 10613,
-      "sha256": "9ee362acff5f9745e6e3d07dd09fb4da0f63684d65ccac7fdca3ace05c5f97c4"
+      "bytes": 10490,
+      "sha256": "a47afe66d55e1ecf6a1234cb59b4cf54a4025176ebf24137cd5f9db0cf180c83"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_80dd5ddc-skill/SKILL.mdSKILL.md",
-      "bytes": 10613,
-      "sha256": "58863d93a944216d828e87018a657e70a96155822090790175d91f9416305f9c"
+      "bytes": 10490,
+      "sha256": "772ced38170163da80a67644a8a24b9f220478d0eb4d33d8d375247c9b5d8280"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "f4459d4022b5d96baa204f2b79fd45ff3f490e14bc4603f409aac056918a92de"
+      "bytes": 103,
+      "sha256": "f79301c356f64520cb4905bd49bebbbdb17e037a22954c247ad0c78e063c10f2"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/SKILL.md",
-      "bytes": 11242,
-      "sha256": "26afa3ef7f9731033400a7df870c4233833240ca9c05d204cd6d77e60e0d9180"
+      "bytes": 11110,
+      "sha256": "5be8bc8eb055e6ed534e2384c93b98854eee4df9536ec623eed1e96fed30dfe9"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_8354c69a-skill/SKILL.mdSKILL.md",
-      "bytes": 11242,
-      "sha256": "bb0d43bbe436c024559ee10fbd62384172ef952bb45637bce02f68a299ccac3d"
+      "bytes": 11110,
+      "sha256": "19b15dc066fe47fc88ba9b2c5ec07495a515e57a5d1dd41767e025f936f5cb5b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "7659c358b42dcf8bc495d61157f64e92c46cea820b5dae335ec187f02f43a8f1"
+      "bytes": 103,
+      "sha256": "2e64629a2d8f0bf6367430a467d9e6235dfe6e9ee01101d2c4be79cc67389fb8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/SKILL.md",
-      "bytes": 11434,
-      "sha256": "b22087c6469a3bc51d2a512c40447fb4368dac99dce4621ff579b247d3621478"
+      "bytes": 11311,
+      "sha256": "2c6ba8240ebf11e7e7fd646cbc06733501b7fe5a0f0c29a9a40d911cf315c7ac"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_83d4f050-skill/SKILL.mdSKILL.md",
-      "bytes": 11434,
-      "sha256": "25eac7f956b2d89e8c70262d76f53ceaa030d78c83e1ff33c392684cd1bcb076"
+      "bytes": 11311,
+      "sha256": "1ba62b39c3bc93745dc1c80f77f75c9f777dcf3e6a0fbad7c86f309223df3ae0"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "4619646a8af297f4cb1c466976a907fe9234e7aba708789c2e783265ba3d209f"
+      "bytes": 103,
+      "sha256": "2ef11b6ebeb968591e85f3ebde89879cc9032bc78496160a73d78fb93957f8fd"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/SKILL.md",
-      "bytes": 11025,
-      "sha256": "9393ed0612b83da95654b34baa0a8e4d0eb97e9a59591382b761625785118d03"
+      "bytes": 10902,
+      "sha256": "9345278386cb331c207144cc135ff4b4407475984f6b7f322bdf8391106f2d69"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9034312d-skill/SKILL.mdSKILL.md",
-      "bytes": 11025,
-      "sha256": "70f60fc886ee5225a8a01c81f18f15e1911d16e1513cfd4130874020a149d903"
+      "bytes": 10902,
+      "sha256": "fe4b40db7afe2d67d6c149511b82a99a3120d94b30450a73c2015420ec23dfa8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "806e5661a4125c2b8c9685878ac0a54de417cde3be3cadc0adc2979766224cf0"
+      "bytes": 103,
+      "sha256": "ac793cc648b5570774e9d9c6e08a1181f8ae5678abf6087c3c573aa810fa5fc4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/SKILL.md",
-      "bytes": 1644,
-      "sha256": "23278f57326a76ad336dbd7b701c05dd42a2e9bc09aad0680151efd37a8c5785"
+      "bytes": 1610,
+      "sha256": "abf2779f016fa1eeaf7bf37187a8110143a3332a6fa5f491143257c4c40d38ab"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9313ad0a-skill/SKILL.mdSKILL.md",
-      "bytes": 1644,
-      "sha256": "fa96c28c9cbf0a4aaa637fa3089f1652692c5bed4e3699974c2eb4edb89571c8"
+      "bytes": 1610,
+      "sha256": "84c4977c884cfbaf5a753fe2a48d1aa5dbd4c075a42c92694b9603e80f71a6c1"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "3849d6b88e23e397f04cd57b2540484637e6d6dfb0caa973f5eec3457dc616da"
+      "bytes": 103,
+      "sha256": "f986dab951691d211e840b8bbd974eee4e8193df86414382f30dd1c134d80423"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/SKILL.md",
-      "bytes": 10594,
-      "sha256": "a3bb17ff2df6f56936d36eee054a7ad51612d0a843e2cc8c071c2ebd68608d70"
+      "bytes": 10471,
+      "sha256": "56f9b6affccadfcad32ccd522d73eabf0265e13810ae009bd150d7ef58f0b01b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_95061011-skill/SKILL.mdSKILL.md",
-      "bytes": 10594,
-      "sha256": "5cdad6c11337c82e5592b02dabcbc64fd2d3aee18c019f61b2e081668fcaf738"
+      "bytes": 10471,
+      "sha256": "250634136e0e4c93677cd5c8bf3dd8f59aeaded9ea813debaa1d554cd1a44546"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "3e66d9a23a2c5f9dc3f97869539eb27d096d8ebb8103dbbb8c5c645e5945878d"
+      "bytes": 103,
+      "sha256": "aaeaa8b2ea9d8af8fea4f165b2d9085f33ffb0e5a0d59a35890cfdc902a27c29"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/SKILL.md",
-      "bytes": 11467,
-      "sha256": "a2b9075873a922be1ce0b63bd8576c30552e4f6f08a088d07c008904b89d36ef"
+      "bytes": 11344,
+      "sha256": "f32212efd1371903676ad260bf1626f0b982a104f743f116f1fe7c4b5dd7ae3f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9562cc8d-skill/SKILL.mdSKILL.md",
-      "bytes": 11467,
-      "sha256": "a1ae8917e944442142d5e65d0e7923b2ffcec37a737ea64b5fbe9b64066dffc8"
+      "bytes": 11344,
+      "sha256": "3d97675661ff9847b5c55be3ff54c91b54044a725d35fa643c2c55c20403e9a3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "15aa15a97dd72be4bd4ada66c36108ff672ac3d65e587275b1d2663349a11df3"
+      "bytes": 103,
+      "sha256": "ffe0b236e1a99bce3829bd963b722628810d72513197caf918cccade27862cd7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/SKILL.md",
-      "bytes": 1648,
-      "sha256": "f2a521f1b02af2547e9f48c09ef4618bb27de361110567ddc2750c816383957d"
+      "bytes": 1614,
+      "sha256": "97033621d1d692f98ff83db029cf93d9c12ee01e58dc12aef00c1f259858f800"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_96263d10-skill/SKILL.mdSKILL.md",
-      "bytes": 1648,
-      "sha256": "1acbc9b722178d83af3f5d61c1955f974f106b9025178d4f588d39cde5c03b94"
+      "bytes": 1614,
+      "sha256": "3d649f405fe2d9b2da5f92ebf348d344f5ef39bffdad87414b629404ce1f9ed6"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "ccef4599b8190e46dc113e321fb65abf5f408b68e9a4e02f2d4c5d84a67a41ed"
+      "bytes": 103,
+      "sha256": "61d9292a44c4ee722b7dfb36bf51447d46cae13c50560b9daaf2c46a5207ef9d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/SKILL.md",
-      "bytes": 11008,
-      "sha256": "110356f537961abf37e09f17c789914cac9e59baf9f75eb4b32852941f0d939e"
+      "bytes": 10885,
+      "sha256": "809cde58976452a133f241922824d5a1e4d1d382c3999734c39c48ef5fb1911b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_98e5a474-skill/SKILL.mdSKILL.md",
-      "bytes": 11008,
-      "sha256": "0487fc0667582250feeb125eb512f98d9c0abf18c7b36c7a126d91aabec3ecb0"
+      "bytes": 10885,
+      "sha256": "4d60a42e4e391929f378e354cabb32336e195aa4a9143ed265e43054367507fb"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "e5d5c4f153fcf1bef2739cbec44d36497ffdaadfca4e63e938be31e595b05256"
+      "bytes": 103,
+      "sha256": "4d8567015a4f255ec29feedde58ba322ceba95bd699fc0f4ae4ea6bdaed729e5"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/SKILL.md",
-      "bytes": 11263,
-      "sha256": "013038c41dbd43444d0a9f8a505bb51d967db8313bbd0cbff0e590eae57b9b7c"
+      "bytes": 11131,
+      "sha256": "a7a5211fe3969ad2d5633a956013804ac9e218f37b9cccf87a8e061bbdf4e734"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9e7302fd-skill/SKILL.mdSKILL.md",
-      "bytes": 11263,
-      "sha256": "9cf3e2ddcc25637929ed73dfada9b825acb148ac9ce18191a88a00e81d035c92"
+      "bytes": 11131,
+      "sha256": "d7484ffc2ad5309789c61e33741df10aa3e0886ac50063daad6d3c058ffa6e55"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "b62c4ae0f6e18fee8b8b8215355aa5513aee89316472be0cabcc4da11e70d2fb"
+      "bytes": 103,
+      "sha256": "a8f35c779408c60616109bfd2d812e92bfa5a2e00cee54d3b27abafe05d56022"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/SKILL.md",
-      "bytes": 10210,
-      "sha256": "e555076202a4288f374ce199afdc2e3aa8e02ac4d4520732ae90b342656dd363"
+      "bytes": 10087,
+      "sha256": "a4f3c11dec7d4c4ef247e217a69702cd74706cbfca076c531e10bd7a7d8a1ac2"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_9ec929fe-skill/SKILL.mdSKILL.md",
-      "bytes": 10210,
-      "sha256": "7ba9411a4c3343e7aa0797f5cb145b33bb309e618ae5fe93aaa147a153cddc88"
+      "bytes": 10087,
+      "sha256": "7a2e3970dcab8765e819639a468aff43b2bf9c21c5205748c9a2ed339c3097cf"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "71876347faedce547db352166278201feac510968d9edf4996bc84c3a70d0a91"
+      "bytes": 103,
+      "sha256": "a6147a856257b474ed5ee9ea34b8a3e3d29b767ab548e6bbe8632dead5376d61"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/SKILL.md",
-      "bytes": 13228,
-      "sha256": "d37cd5d8aa857885ab2888681b25fe496d2afa00e24d64de9288b0ee9e7dbdf0"
+      "bytes": 13091,
+      "sha256": "c6b2cee1a573365b9013c8a5de97d557a6b4c861bac563c3a2ac173a618d8f20"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a0e888fa-skill/SKILL.mdSKILL.md",
-      "bytes": 13228,
-      "sha256": "21b71c4f4f9b530c71e3bbaecbfc6eba31ba4f1aee240d4982ec51bf798576f8"
+      "bytes": 13091,
+      "sha256": "925dbe66e0c72995a5bd1a574c39ceba9f31afe968ffb7e33381b00bf4d36d2d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "126e869392f8642db01341435d4f5c60f6a07d3113ba609fc7e971136751edbe"
+      "bytes": 103,
+      "sha256": "abefd5fd436cb34c94d97c4d77bb1315a1c82192c9aedac8ee287799d4aa5def"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/SKILL.md",
-      "bytes": 10786,
-      "sha256": "0cb516421099ae62f6f471c67190eb08a4767b77c8a2cd9e900455a7d9ef21a1"
+      "bytes": 10664,
+      "sha256": "df2f480ca4ff8b7014c1ba198d590616f85b6805c388d1ff00f6500c15b4953d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a2909a72-skill/SKILL.mdSKILL.md",
-      "bytes": 10786,
-      "sha256": "0f9185681b4c7f2593dcfef6e8579b7f2607a0ebd9f6ad36b71051e852044bc3"
+      "bytes": 10664,
+      "sha256": "7ec20d36f4864c5db297b6f614d010099e309f417666a7236fe119fe250e7380"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "fb119457bbc99435f3380e5c7360e0011b89f4fe4a0a107bb737350d4e53cc2b"
+      "bytes": 103,
+      "sha256": "5692df9a109100c6940d668ea6df9a22bf28f4c845ba2f7129480cfe350e3920"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/SKILL.md",
-      "bytes": 1656,
-      "sha256": "5d7012bb85c9e5a7b5a2a21848c87e916796d6be689100d203a465192521bfa7"
+      "bytes": 1622,
+      "sha256": "be928df3b9cdf542318729d6416cc4c08df158c22e246f75f6bb348104f730cb"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_a7eb6816-skill/SKILL.mdSKILL.md",
-      "bytes": 1656,
-      "sha256": "6a63bd85c07881732ed4ca606427ee31b5f4b27c2a21c983a6389128eb357dc1"
+      "bytes": 1622,
+      "sha256": "92752189e79a4ee8ad550630d81b29e5b375e3a9d4783154515e97359465909c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "ed54633c2b48ffec42b21fcc7ac71e91cf1a34a4e5f99f44a06eb3ed4d51cc88"
+      "bytes": 103,
+      "sha256": "40dfc0ae41f89548005568da4fa639722883bcb814f59da487985740fcd6a600"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/SKILL.md",
-      "bytes": 11210,
-      "sha256": "de6e1aadc7bcdde2d44030e2eb433739add9b38d5aeff5bd4fb6b596635aac85"
+      "bytes": 11078,
+      "sha256": "c6f658a16fb00af711a6f8bb9b3504bd41351773b4e378d74d9a39bc20c748f7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ad3e9357-skill/SKILL.mdSKILL.md",
-      "bytes": 11210,
-      "sha256": "3228ca1a780fe48162cf3b811d8b5057b2d7fafb17cf01efad9421e7c10cdb51"
+      "bytes": 11078,
+      "sha256": "2d53b0eedc826c37fca37ea1742e9bcdf3dcd23568c405d3208bbb6b343e401d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "be131b8c91d9f16c9323a9a3b7b03d9d1b825bc4b69b5de807019d0608b561c2"
+      "bytes": 103,
+      "sha256": "66351943883fecf33cc6013707950849d3176e238ac52f5f9b05edc49325960b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/SKILL.md",
-      "bytes": 1656,
-      "sha256": "50531e06057ba637d1f70398b440d124784e7f553132d5ad73af7f29953a9754"
+      "bytes": 1622,
+      "sha256": "c8716aad25a31641e0a62937c538133ff02ac0fb771ba8defd11c6b19ce7ef67"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_b810ef56-skill/SKILL.mdSKILL.md",
-      "bytes": 1656,
-      "sha256": "26cc62d1270831286af57d785096d3fcfefd5c7395bdc5155b9a3a2683ac143a"
+      "bytes": 1622,
+      "sha256": "07526556938ac3443c9294a199e9f01f73c6d7cf13dd95601f3ac6d7a7f576c7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "bccf33ab8e030657f7cddcb20b8a32884400934d7d711951dece738a023c15f1"
+      "bytes": 103,
+      "sha256": "9761e1b2ac585af8ba539a6b70f5b602b2c6d9f368d4f8359be376f4afff8779"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/SKILL.md",
-      "bytes": 11218,
-      "sha256": "1e27c2ef74a56deaf41b49dc8ae30744e0a51aac0b7738535d4a5caa7692f616"
+      "bytes": 11086,
+      "sha256": "05ae9d5aa9b81deac41ec5341750143576198086b30873859a690fba4b3f284b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bace1c46-skill/SKILL.mdSKILL.md",
-      "bytes": 11218,
-      "sha256": "e03048485591c13fd59ae1b416006d77cf8d74b2f6a4956efd840b6a918daa99"
+      "bytes": 11086,
+      "sha256": "c71547a99c5c762e6171829aaba78c8ba828505dd9c5aba9af3583d5623bfb1b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "d3d5db15899282a275a900cdcdc799b28f374ff6b781832dd6761e84fbc58c28"
+      "bytes": 103,
+      "sha256": "d485ff232b957e38388d4ee446b3d69c379458f0f0b026759517ac3e363da6f4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/SKILL.md",
-      "bytes": 1659,
-      "sha256": "ce2ae27bf367fadac8c7c33e6ed4008b070c866950b39aef623bfdc0e10fc836"
+      "bytes": 1625,
+      "sha256": "f550b1a274b89b0d69508d8b897cdd1fad3a9a9b6332533ea60dbe9007a30d6f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_bb17a294-skill/SKILL.mdSKILL.md",
-      "bytes": 1659,
-      "sha256": "dd2d4ae2a697940048aede3d687556fcfa3425f474e6ffc84da72e2376d5dbd6"
+      "bytes": 1625,
+      "sha256": "7e234b768ef9f1c424b8c3212b0b54f6312d0602d06437e2db4f85522542fb1e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "80767a6e26ad0b5bc602b5615604436740aca15116c3be70aa0cb839418038ee"
+      "bytes": 103,
+      "sha256": "93e0cb12903a977ce6a81f60173998950e5eeb549e194e39db3468cd9df2018b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/SKILL.md",
-      "bytes": 11069,
-      "sha256": "b169a01c0636bc79db463e1be5031670ad5b242a5b0bfe939acc620c868d6d55"
+      "bytes": 10938,
+      "sha256": "89c4816a72a4840c78535057346890ba4ff64a7ffc62f6e34021b018ab98872e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c050aaed-skill/SKILL.mdSKILL.md",
-      "bytes": 11069,
-      "sha256": "f3a30b8aa7c4e2d62592f8c4fe0cc9ba8da4527b1cb6bdc83a51c5eee94ba6b2"
+      "bytes": 10938,
+      "sha256": "04beacd1e078dae2b127c216c0a5d04e6416efffcff5ce35e4ceda1f29b130b0"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "7490adb272d6f36eb156817b118c647b4fd20641205cd756d9202b660226a3a9"
+      "bytes": 103,
+      "sha256": "fadc4545dac3778ebf54faf175491ac49ecac0515efae079ddaf374d08cb5b6f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/SKILL.md",
-      "bytes": 11224,
-      "sha256": "72a53adf79eb3e9719cccd2ba34d7daf2dd44333ac0bd5714a289f65caa797dc"
+      "bytes": 11092,
+      "sha256": "fa54ae9a842066c1b5325a4b111c4b788815ead6b9086a0c9c981ba83154d850"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_c0e1e220-skill/SKILL.mdSKILL.md",
-      "bytes": 11224,
-      "sha256": "dd9be3eaa5461523bb4d28f95dc5f38020539c16ce191539bbe2e0da4fd1ed56"
+      "bytes": 11092,
+      "sha256": "c533b6fcf0ede6c8905280501af2edf2e747456ddf95267aa138057082894332"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "8486a9251d94e4cf845b47f97fc82ba8eb36f5db4ce9e8fcfde2f177ae90361a"
+      "bytes": 103,
+      "sha256": "74831d102eea9b6e3dd8d3c1a44be222223456d3fff1d605f04bf587369893ea"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/SKILL.md",
-      "bytes": 1659,
-      "sha256": "b86e6597e4de13f535c3f2e3007afb95637e040aab2c4a68d4d7b80ef9cee573"
+      "bytes": 1625,
+      "sha256": "95c78fbd7625c979bc796ceeb71248c1b9256d7a4520453edd5b7c2b87323392"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_caca73b2-skill/SKILL.mdSKILL.md",
-      "bytes": 1659,
-      "sha256": "ee85fc6fb2e897dfc22fbe33f81407ab6a1f0ebd237c1ee6018f1993617843c7"
+      "bytes": 1625,
+      "sha256": "77afb8f8e06e3f963ff5d92c11937c9c44af6a1a4ad3d43c8a4ac54e6bb8b1c7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "01f530ea5fee6cd150e29408bd307dd0f27db9557380c2687ae4995d70d06c18"
+      "bytes": 103,
+      "sha256": "13f82d2fc910be7f5b9d7ee5ae5c3eef32018b9c78cb29f443282af288e6cb61"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/SKILL.md",
-      "bytes": 11101,
-      "sha256": "8be4e32a0fab0b34f23bfac2bc214d248ec030e5750f8f48febe0155ad34aac9"
+      "bytes": 10969,
+      "sha256": "5ee502fb8bb369dc00fa1d4b34ab3438127fd913afe8214328b01c059cf49b4e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cbe96f01-skill/SKILL.mdSKILL.md",
-      "bytes": 11101,
-      "sha256": "9159aefce37f86337e178d1c8db875b65b2377828990ae4598fd24272656228a"
+      "bytes": 10969,
+      "sha256": "3c9fe13981ac03272ddac280a2f62400dd8552c06009cfd173a4e0fbba18a0b9"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "3d002df4e1cbb5edc8e62f5cd34285ada14a3ac06a2b326d7221810dd21afb63"
+      "bytes": 103,
+      "sha256": "99b3dd01527d2b516fde3ba8c0567f798a9dfde6dd3ada26d1b6f1cdbfc09dbd"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/SKILL.md",
-      "bytes": 11185,
-      "sha256": "b808ddde3d142fb7ef82200a87a7f218227faed622b485e93485a83e72e345ae"
+      "bytes": 11053,
+      "sha256": "5f0a046716f03586057164445fcebc8d893eb27bb5850566646acf614c515378"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_cf1995b5-skill/SKILL.mdSKILL.md",
-      "bytes": 11185,
-      "sha256": "679c625d7a2235ea5760bdafb850c01632bdd07c204341058710edcf6282b4d1"
+      "bytes": 11053,
+      "sha256": "1a8445b982c35255603c54f618a495819e62b780a736ebc61e1ef92863cb1212"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "7d35474ccefda366e82481c9a643d45bba013fe04468ac852bedd286042e9eb4"
+      "bytes": 103,
+      "sha256": "3cf784b08c0600fb52809a92e63173f81f8f86b79dee3e85df8a2edf58e0c68b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/SKILL.md",
-      "bytes": 1653,
-      "sha256": "56b5b79d8b2f18e9573e24f7c88b2136155610bb0f9e3559364e01240b9c60e4"
+      "bytes": 1619,
+      "sha256": "9999973c60668aae1f854e8eb8301f29dc592a08fe38296119e673369f82551d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_d403dce6-skill/SKILL.mdSKILL.md",
-      "bytes": 1653,
-      "sha256": "2d5ef60d8a2b1cc083b285eb9a37674610ba3754d002692c7e91e336e7b893dc"
+      "bytes": 1619,
+      "sha256": "7ea546f881ec31e9e708421e426726d92f18d945b14aeb9f6c2d87d772475ee3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "bf3b8114dfe8ba6293f706f401c208b15fe7401d727eb5aa0ffec036f94cfd79"
+      "bytes": 103,
+      "sha256": "cc8abfeedd6c14de0527f7289b8cf8d01c5a0e9acb2e7db205bc50903cc269ab"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/SKILL.md",
-      "bytes": 11692,
-      "sha256": "870d244b5c06ef2473df8fc0ef649cc93b872fe7f2fdcbb2499e597f67e1b7c6"
+      "bytes": 11562,
+      "sha256": "f0e902166d2e89fde85913dd810ad3f42c88bac4c34778450749ba6675248a13"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_da62e8d4-skill/SKILL.mdSKILL.md",
-      "bytes": 11692,
-      "sha256": "d33565802e4fc72e60ec7574daf294ffb017ae9ed4b4fb47820631c6d91a4175"
+      "bytes": 11562,
+      "sha256": "1d3b6be08d413f66daa8565826acf1cb55c647d293f2f6a3ed5f69669c43e687"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "4dadbce0b5db2960f64f4cd373e880cc22ebe396b6ee8b47c34f1ef2a8bf2e9a"
+      "bytes": 103,
+      "sha256": "fede5e9c559df6adac5a4445fa3c1b73a98dc5e32c6d39317151e9c01ee21a3d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/SKILL.md",
-      "bytes": 11255,
-      "sha256": "35661907cae1a33bc966f515c4cfa1abbc1221780a06623ba6fe2c55e5ead146"
+      "bytes": 11123,
+      "sha256": "4dabc2ad386eefbf5f6346a277a398b90d8f8434b683895b8f5a4fe0a845dde1"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_de9f0708-skill/SKILL.mdSKILL.md",
-      "bytes": 11255,
-      "sha256": "1be8c59c2a666942680c6e78c5b0c47d812c919d188cfdc1fd329b1702ff817e"
+      "bytes": 11123,
+      "sha256": "352b2e3771c43402444b12162b629b83b62f5122741fd89935890f7ce3f08fb0"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "a5fc0df96a0ff6ebb643c179e72e3f42094cd69c720cdb0c5ceab4a8aff00aaa"
+      "bytes": 103,
+      "sha256": "602abdb8e8956b43f1f2e20bb6a40b301281ef69862c33086e7fef432f64ced3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/SKILL.md",
-      "bytes": 10838,
-      "sha256": "8626c100efa4571573f1177780899defb5ebff1e7e83ad4ff28138d15909b5b6"
+      "bytes": 10715,
+      "sha256": "6f5d996b3203acb94a1fff389cdf47361b93c48a911c9781f38ed5a19ecbb355"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e5e3be30-skill/SKILL.mdSKILL.md",
-      "bytes": 10838,
-      "sha256": "cd9ba8ba6983f35ba176a13f34de24d61d4106cf4adfd3aaaae309a7c8e180f8"
+      "bytes": 10715,
+      "sha256": "781d010b8cd01b619b02cd913fc844002a02a0f631aa21dbfb6d3ab6b12885b7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "59c496fd043634e7f0dd35bfac9b28b957f41e0ce99a6f52ad88bca332928ce9"
+      "bytes": 103,
+      "sha256": "d2caa769a2ac66370857f0be7f86039d68ca04ca403dfb1f65ddc5a91d000746"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/SKILL.md",
-      "bytes": 10634,
-      "sha256": "239953db2ebd07a927a99d6417b6791d2c5450c1110a58e8965762f7093fe2f0"
+      "bytes": 10509,
+      "sha256": "0228c51de96db91daa7932154d8d2f34b1452fd7e70164ec9fe9d50cf6efa38c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_e7598a44-skill/SKILL.mdSKILL.md",
-      "bytes": 10634,
-      "sha256": "4240cfc25bd4e7e14c6ad83379f99a4223be56405946b24a334065cdafb91615"
+      "bytes": 10509,
+      "sha256": "5d357b051b998e1d07eab02130f6ad9459c38b7f205eda7dc5d07e53bbc3b85c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "7171a4c7e9c1d323fb2c1f30937c85e81482260b43594197cf7b8693695f2143"
+      "bytes": 103,
+      "sha256": "771cdeb5420f9971472d3d3f30d13f3b99d5e43cfaff38ab65b8704c9c7a1d35"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/SKILL.md",
-      "bytes": 11320,
-      "sha256": "50aec2f2590cb35c95425469359b2b9288cc4949199a7ed53a9c838d1f522bd8"
+      "bytes": 11188,
+      "sha256": "2b6db45d68fca66d157b12089783eb4cfb0630c554b7510f676c684a5c84403c"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_ec02b694-skill/SKILL.mdSKILL.md",
-      "bytes": 11320,
-      "sha256": "1f227ab5282e470db4acc403a5f9b9ca6003282c66db40ad27130d13f62ed56a"
+      "bytes": 11188,
+      "sha256": "0e3fb4490e45dabd5e187bfae1ec449b0441030cc24052a1ec233051cad01b13"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "89c1f52dd1ee86b1b0feed7c11ef9da781f18a1f01a8441f322232c2f559a090"
+      "bytes": 103,
+      "sha256": "dd983c7fd931ab79e78be0c82ef30e6e6d96ace8266a3d103687cde336fb700f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/SKILL.md",
-      "bytes": 12144,
-      "sha256": "6d0255ce9ef8addf0ae8e6b797f77b3838cf1e930260f3de6941a74926a73139"
+      "bytes": 12006,
+      "sha256": "9b35f49423dec40c2cafea4ff35e13941e326a76386af6b8079837adafd79ee4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f35e4ca5-skill/SKILL.mdSKILL.md",
-      "bytes": 12144,
-      "sha256": "3d018eabcc21c04d58daadc5ab812e73680958debd5a6b2f8d35e685fe6c5fdb"
+      "bytes": 12006,
+      "sha256": "77c1c38f89bb2f0b10cc8e821552a80c9b6534d6f46073c54dfec9e57075ab93"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/GITHUB_URL.txt",
-      "bytes": 104,
-      "sha256": "c39e583cc1f33675837ac0a3e387a98da452e7d7184d1d5b6a4fe90dec60227a"
+      "bytes": 103,
+      "sha256": "0c112299b6c9d6ff9f2ae4d9ecbaabefae302711cdb3170914edac6f6b08ce9b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/SKILL.md",
-      "bytes": 11604,
-      "sha256": "2b5342710cb0aa3d53bc5ef9ed1797d032a17829f9c280b3b41c4bc616528bcb"
+      "bytes": 11474,
+      "sha256": "b2712f3a023846e49cf14780ec75cafa93a15bb8b58369d9f36d2d384b6b2fe9"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-challenge_f4bca185-skill/SKILL.mdSKILL.md",
-      "bytes": 11604,
-      "sha256": "7f2a93bf41980b21b2b58dc53858a16c6e2fa747f778bfdb3acb8b64acd16d60"
+      "bytes": 11474,
+      "sha256": "762f26ea263c17a058ecf7d96ca00918ebfaa94acff369742f5dd725a4f20a03"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/GITHUB_URL.txt",
-      "bytes": 113,
-      "sha256": "19eaed71cea7b987340d11fd64b8442eb073e67ce9f53348a192f2372f591b79"
+      "bytes": 112,
+      "sha256": "8a05e78e28bfc5032a79af37a3ec1d025d94126d1b0801d52ba0555b2d2996a2"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/SKILL.md",
-      "bytes": 10777,
-      "sha256": "063869815ce20e5f38847ac238b2ca40aa84b73b92f6b7000f137061ff2cb142"
+      "bytes": 10654,
+      "sha256": "518aed59d846097f9fc225375ccd59a5a45719fd7aa76787b1beaabacc650c6e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-graphical_abstract_7030fff2-skill/SKILL.mdSKILL.md",
-      "bytes": 10777,
-      "sha256": "28fe8045b49b7f20d57cf36a1a7bd6240634898ee4eeb43f17f38a91160ee2fa"
+      "bytes": 10654,
+      "sha256": "b9bdce7724ccc9d92b795f571051bbb0186728aab4632bfd7fe0e379f4b387d4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/GITHUB_URL.txt",
-      "bytes": 99,
-      "sha256": "ba5f0e80aeb30de3ed4634f55416cb263073e8a710cc08fd17cb856ce02b16e0"
+      "bytes": 98,
+      "sha256": "dd74dc8e45a641a629f25b56e43a5288a23026af5b43a3124caa096638d94612"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/SKILL.md",
-      "bytes": 11115,
-      "sha256": "0c412ca7bf9df95f750310124b9c1375298bba154297656a8bf4bdebf5ee5583"
+      "bytes": 10981,
+      "sha256": "0fc5111c53e4169f3d538abec8b2947457059a60c691b241db4111953690014f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-literature-classify/SKILL.mdSKILL.md",
-      "bytes": 11115,
-      "sha256": "0c412ca7bf9df95f750310124b9c1375298bba154297656a8bf4bdebf5ee5583"
+      "bytes": 10981,
+      "sha256": "0fc5111c53e4169f3d538abec8b2947457059a60c691b241db4111953690014f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/GITHUB_URL.txt",
-      "bytes": 93,
-      "sha256": "2c0f9eaefbd84ecdc7c2030ba5afc7aae7d2da327a64a107c00b8101c401bd39"
+      "bytes": 92,
+      "sha256": "7d282392c1984625c1688c062ad4a354e470e131a1e3d18b347837d0a46e74d3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/SKILL.md",
-      "bytes": 10555,
-      "sha256": "b76b8cb88634e8a1d749213d19cd659d9b62562c8033c43c021ed9fd685853eb"
+      "bytes": 10422,
+      "sha256": "b43b35c9dc7da2fbecbf79789487949eed6e279b06bf7c07ea680dc311e6f6d4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-litreview-gen/SKILL.mdSKILL.md",
-      "bytes": 10555,
-      "sha256": "b76b8cb88634e8a1d749213d19cd659d9b62562c8033c43c021ed9fd685853eb"
+      "bytes": 10422,
+      "sha256": "b43b35c9dc7da2fbecbf79789487949eed6e279b06bf7c07ea680dc311e6f6d4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/GITHUB_URL.txt",
-      "bytes": 98,
-      "sha256": "fded5a529cd75326da8d5e49528d14c824c19a9fe583aa3aad0c7b5ae0dc3c37"
+      "bytes": 97,
+      "sha256": "b77d11e51ecbe45148e7d12f7ca57b6d5e15ba1746306d0fe04855bf025ab751"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/SKILL.md",
-      "bytes": 10841,
-      "sha256": "9169e4a967aad350e2cdc9ce0f9edd669a8c0ee135287706a733407748d2e355"
+      "bytes": 10718,
+      "sha256": "903572d20278a1ac31077495cd87a06df83da37aeb09c9fd47ef94c31e835c83"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_6ad93034-skill/SKILL.mdSKILL.md",
-      "bytes": 10841,
-      "sha256": "fd57177a5560b5a20a0706afa6adf435a0e4a21dff1337b9ee0485715037c190"
+      "bytes": 10718,
+      "sha256": "9504d0b5dac3195ddf101d57572faffa4a3e3fdd47922fa65876f30a95c47583"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/GITHUB_URL.txt",
-      "bytes": 98,
-      "sha256": "6571aff26dabad3c58eaee8450cd5f2c20cf420a235b16662876e6a28df838e9"
+      "bytes": 97,
+      "sha256": "a5db6ee88429d18febcd0c3d1647826f6d0dee74e7a1681a0cb0d6dfc84b57ef"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/SKILL.md",
-      "bytes": 10773,
-      "sha256": "64d19d95108dc6d8560ff44e1fde0a1ed75d8b27581b833d12ba53023bbce83a"
+      "bytes": 10650,
+      "sha256": "cf2770fec4b915f987f1b463b2523704bb59a43e98b0755f4d736410309765c8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_710fbc72-skill/SKILL.mdSKILL.md",
-      "bytes": 10773,
-      "sha256": "1aa1342a17da123b4895b016d01794848fb09e18e6e4f3ebef07c3333d0ed90a"
+      "bytes": 10650,
+      "sha256": "967fcd531a8aa566bbc97213cf6caaf4c506a9859cfabf29972f4d02b350c023"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/GITHUB_URL.txt",
-      "bytes": 98,
-      "sha256": "f0d08fa377eb45d1c3988d2ddbdec16fe16dfae17b99d10a905614e237b54579"
+      "bytes": 97,
+      "sha256": "92c9510eb2d54a95e60a5abf72ac0f12e50f4d268bf045e04981ea4eeb2fcb63"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/SKILL.md",
-      "bytes": 11258,
-      "sha256": "151e87ee4bb3b3a20b46ef958608874adc50b57e0c766d2755324420f0a5b27a"
+      "bytes": 11134,
+      "sha256": "58eddd7b5a0ce963f4dc5d33e21f313941821133d0eeb8ad957053a8d35337a4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-ppt_c7b80f0d-skill/SKILL.mdSKILL.md",
-      "bytes": 11258,
-      "sha256": "ef7169f608816c7de9bf19eef349b99260ac42bd3efe2fe130a93d6919c6c94c"
+      "bytes": 11134,
+      "sha256": "afb4a1bb788ef6b3f5c94129857d2c9a8b42ff6bca2b4442b0df3caee1b61e24"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "4d795107b14b4fafac7c24920db668390c1a0cb762316030d3ddf5fd13181b27"
+      "bytes": 110,
+      "sha256": "ef07124d2af80afecb490efbb68846aeff02640c9d494337a028415a810f371f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/SKILL.md",
-      "bytes": 11934,
-      "sha256": "405a08adddc51ffb4d6e71fc29f46e7b7e16a4846b7e80d3b21d43570b35344c"
+      "bytes": 11799,
+      "sha256": "b65c00d5f16eea5cd85b433237ac0cf04107dfa923100102c6425df47ed166d9"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_01_5a9928c1-skill/SKILL.mdSKILL.md",
-      "bytes": 11934,
-      "sha256": "d8e1c39f3dc601454cd108b2c98a3120b29b191d2b56123ec0ba9651ef71aa45"
+      "bytes": 11799,
+      "sha256": "0ef3e2db4a72057661f5f7845927ab31f86cdd5f5910ee1c703f4a735a058a52"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "5a48b09747374f5e13e7677c7bf1405b9ca3440bcafe107a3b6b1b5e00ff9133"
+      "bytes": 110,
+      "sha256": "71a2e6fffd1e5fbb8488d1e15f3edc5f9c181f40f2d49be0ee7b46910c460408"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/SKILL.md",
-      "bytes": 1657,
-      "sha256": "23f1500c7d49ab36b5b5555c67b6a8a245622882499500852d7c5489249ca614"
+      "bytes": 1623,
+      "sha256": "687a6b3c7ebdfd38db618fa18663ab205ba83fe8b6ac0943d8a42890e8574c4b"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_02_7051d92d-skill/SKILL.mdSKILL.md",
-      "bytes": 1657,
-      "sha256": "6dafa07de5d9699b596e731a9f49fe413b55e6962c506f288a9d9411c15167b3"
+      "bytes": 1623,
+      "sha256": "07e773a9e42e5b34ab23b7105643cdb48ea3af3852e29aefb27e8c4f13dc3bd4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "8d8a3c6f73480c3a5d620a6191af4b2b74010223ef4f6c7135d03d8cdd0d5ef9"
+      "bytes": 110,
+      "sha256": "d63f225dc029ce3cdc061260a4753fe21bdb5887a2ca235455e2d26748641fb4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/SKILL.md",
-      "bytes": 1666,
-      "sha256": "cb59f414a570c906cc4a9506b235155c186e6d9b305cc6f547d5d46cdfc31304"
+      "bytes": 1632,
+      "sha256": "aca347e8681344894ec26aa62c671d4be85e77f43384e82ca6d502abb09717fb"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_03_429cc14d-skill/SKILL.mdSKILL.md",
-      "bytes": 1666,
-      "sha256": "b83296d7e05b086cf582465f6b5b36f984406522cd06c5d7c21b8bfe9b66eda6"
+      "bytes": 1632,
+      "sha256": "e6070bd15eed6aae9d783d61b9e33a5d48048e1fa732cf7902d99089d34f8484"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "ef1728b3ab1222e6f1e813ad7604e6cfbdbbb8703f9fc7a91ec40b8ebdc9354c"
+      "bytes": 110,
+      "sha256": "b1c4aeeb88077638496291016b73d9a88b9dac349169740124fbb9a9fc13727a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/SKILL.md",
-      "bytes": 1666,
-      "sha256": "95c9992a113560bbf3c5275892b754a4bd522249241e8b70ee900392019aa4d2"
+      "bytes": 1632,
+      "sha256": "d4bf3ff22281eb7c5f34d5178f0bc8126d0be9dcabee3de6e802db8d4de352f2"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_04_4b82ad21-skill/SKILL.mdSKILL.md",
-      "bytes": 1666,
-      "sha256": "fd8b5913bc8a7dbd73e1055783b1cae93a7ac7179e5dea24566ba2e224b9266a"
+      "bytes": 1632,
+      "sha256": "f2a292d06965321e45904e8f37bb08df29df278f284c8aa4680d6b132814df39"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "58b881d1f4a6f094dd022b57e3b0b533d1af7ce6f7b9f7b2a1d6065dbb868f3b"
+      "bytes": 110,
+      "sha256": "b8fa0aaf856e3f94d927a3aa458eec72e7e5b9b7f9826f11ca5818fe43fe85e1"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/SKILL.md",
-      "bytes": 1666,
-      "sha256": "41ab2a301395453e27ef407d1937cb7f2de51ecd48e4b7eee43a0cba6bb77efc"
+      "bytes": 1632,
+      "sha256": "2da8954413f34acc8c92badb490be5467a1f24a6661c90b6cb8ce1623c78be2d"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_05_64faa4a2-skill/SKILL.mdSKILL.md",
-      "bytes": 1666,
-      "sha256": "4a614adc5545c2e101fc601c9f2de737a1e5225c95382cfdbc4ee38ea2e9e663"
+      "bytes": 1632,
+      "sha256": "b9b97d5f177c7e37f6cc3e65af07f3e0c04e3eb2a4a9559b3ec9b854b5192651"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "530e79ed51367f5fef46c499f4454cbc470086164837cc6412f76915318c6829"
+      "bytes": 110,
+      "sha256": "867f6f2e27900393e691a8216aad642ee67672f3824f8fe9f23d5d38e5425aca"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/SKILL.md",
-      "bytes": 11794,
-      "sha256": "f0df23f4f68f49069c1350f02756068ffbc4934033334627735e942973ca058b"
+      "bytes": 11659,
+      "sha256": "00cbd193df929b5fceebeef9a717a257964fe399ebbca871e430bf4a2540c410"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_06_6d8cf72b-skill/SKILL.mdSKILL.md",
-      "bytes": 11794,
-      "sha256": "a0fdb3e6cb9030466ff9a7c053cb7915bb7672095113a18e593485eaa9bb14cc"
+      "bytes": 11659,
+      "sha256": "8e77216f0e7d95c22956bd8a7c103d29eaa006b8acf790a05e156d8e02e4b544"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "48ba9d0df92caa1f4fff067a99f4b98771d1fa73023706d9c78da6b748db52e5"
+      "bytes": 110,
+      "sha256": "a6b4e9aca304cc49e18e3a125ce58b363e1439f0740b9676d819b973002d70a1"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/SKILL.md",
-      "bytes": 1660,
-      "sha256": "d11ead18a7741ea5f0ddcf0771f91bfee474264d36065683146d727b82c284ba"
+      "bytes": 1626,
+      "sha256": "10b47185dff2e160f37bd9a0ec51bf4eaa4076790fb27ab5510c9893fb063130"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_07_865de7e4-skill/SKILL.mdSKILL.md",
-      "bytes": 1660,
-      "sha256": "41922d0b2e16203cb9f1f30811ac88bba86a67e65140a8e1fbe46290a2d94316"
+      "bytes": 1626,
+      "sha256": "140f6ce96f961c9a1533ff371e507cdce01034e3e6159aebb5bfb13c6e788e7e"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "70d700664a746929801550222bac54e125e37641f82e4acf76563cfbc118f1a5"
+      "bytes": 110,
+      "sha256": "1800797e3305b7651a34cda22571584fc31a4058d984b05d0fd5245f62083c1a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/SKILL.md",
-      "bytes": 11858,
-      "sha256": "94076de34dc41345d5eef398428c600d576733c93cd76bde4bc3a313e3462ee1"
+      "bytes": 11723,
+      "sha256": "30238386107929e2d3fa4f34dd4991fa92d7cce4fcb5928fa402062f7de44db7"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_08_3027d350-skill/SKILL.mdSKILL.md",
-      "bytes": 11858,
-      "sha256": "73123a60e6e1872c8e6ad8926851315804760d191f09cf740150465754c20a3c"
+      "bytes": 11723,
+      "sha256": "777a26274db8e5e7736505c8d8db690a4104e2c14ff6c6744501f79e3d393aed"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "c3de9178c31d18cd4bd1b29d393709ce32f6d2f721e02253a737fc71971cc351"
+      "bytes": 110,
+      "sha256": "0f6ead476123853f09be33c2af70b571709bb22ffea2caa37f694796d41e395a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/SKILL.md",
-      "bytes": 12034,
-      "sha256": "4cbb54954646fa19a53acffd49162a809dec549ba6251be1c8560b25f724e2d4"
+      "bytes": 11899,
+      "sha256": "51227a5095c1ad079c4c6a370f9fb0b35b513de721f965eed767ec5e31d2bcd0"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_09_0e8befd4-skill/SKILL.mdSKILL.md",
-      "bytes": 12034,
-      "sha256": "f1384b7ddb89ac71eefe6a278792e67d1209d7c5ec374d833e8fe6b7b5f1480c"
+      "bytes": 11899,
+      "sha256": "ec9bdb484186e9df75c842fe79b142882113f4b01b93aaad6656d6d9c2ec31e3"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/GITHUB_URL.txt",
-      "bytes": 111,
-      "sha256": "3f3347b359f3f242dfb6c235dc5f417df3bc6d96798f912d5638a5f7785bdd3d"
+      "bytes": 110,
+      "sha256": "c2749ce4d9d2fce946d3338cdbedbe6a26608ea9fc1aa4d208fb7795ee17df2a"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/SKILL.md",
-      "bytes": 13098,
-      "sha256": "70fc49404d85f4c1c9d00bfc4969078332f5a0fd88b6e7a234116c07f3265bb5"
+      "bytes": 12956,
+      "sha256": "5ed6985c828bf3a38c0b10d5d03dd393bdd3a91e8eeba257627cef5e49f79df4"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-product_arena_10_760d1a0b-skill/SKILL.mdSKILL.md",
-      "bytes": 13098,
-      "sha256": "25b69f19a7471d9057caecaae611b518af3f4985ce9ffe8f431dc0e3f0fd94f5"
+      "bytes": 12956,
+      "sha256": "58209823584d59e41e1a3a12eeb46d51f9a41f4d518bed051859f4b48f4671c6"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/GITHUB_URL.txt",
-      "bytes": 100,
-      "sha256": "0fadace2ba3df1a8835b1e582e0dcec9146fffa07d6dae4e5dcd16e21cbf3d04"
+      "bytes": 99,
+      "sha256": "d589168a2438f8436a09bc309052a5bec99bc6b3fe3b6f9d0a1985fecdf0d8de"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/SKILL.md",
-      "bytes": 12125,
-      "sha256": "f771f21689815cc932588b200d1d1e75d2b1466c5928a212674bb8e48a5b9525"
+      "bytes": 11990,
+      "sha256": "e6c0c4900ac51b3f31bf805329a53cc21697a36a44d5f37fd4208873e8c99055"
     },
     {
       "path": "legacy-bohrium-weekly/skills/bohr-research-file-search/SKILL.mdSKILL.md",
-      "bytes": 12125,
-      "sha256": "f771f21689815cc932588b200d1d1e75d2b1466c5928a212674bb8e48a5b9525"
+      "bytes": 11990,
+      "sha256": "e6c0c4900ac51b3f31bf805329a53cc21697a36a44d5f37fd4208873e8c99055"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/README.md",
-      "bytes": 10245,
-      "sha256": "22d458ccea19ce73d181594eee974feaf06f49cca5120b64949df2f0950ccc33"
+      "bytes": 10155,
+      "sha256": "468bca9cf9bac6606ebd2f7a76d91c5e807f854e5a3e4699ea2352b8c046d9d0"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/bench/queries.json",
-      "bytes": 4351,
-      "sha256": "9dae9f8eb39f88e334e57d57e6281217eafba9622a7cfb35e97f2481cf8da332"
+      "bytes": 4163,
+      "sha256": "9b6f80f6ba69f2ac11c61cfcb71aa87113bcbcb53a6535341eee5c0e648244af"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/answer.py",
-      "bytes": 27618,
-      "sha256": "f4c438839f328d94664abbefe11c0d9e7f54fca55a7cc2a2106a940d32d632aa"
+      "bytes": 26972,
+      "sha256": "346268a09fc43b2a2c768ece5b95d84a0f3ff1d08f29cea3262c75cd5b948e44"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/audit_enhance.py",
@@ -2939,8 +3273,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/benchmark.py",
-      "bytes": 5907,
-      "sha256": "5a5b446c39f8e5fe780bd3571f1a49fe4e24bdda600fe949ad55c4f153851c50"
+      "bytes": 5760,
+      "sha256": "95fcb6a3955f2e6ea8eaeb64852c6eae20095267e493da6e284d7a1dd3bbcf1f"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/classify_enhance.py",
@@ -3004,8 +3338,8 @@
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/run_case.py",
-      "bytes": 19547,
-      "sha256": "7e381921a30239f99403023382e6be2df0d7984be2963952255df576031a43ac"
+      "bytes": 19143,
+      "sha256": "dd61cbe24935319ee88a126a620f8906d4564647dc12aab64798e2d55f5700e8"
     },
     {
       "path": "legacy-bohrium-weekly/skills/common/engine/scan_index.py",
@@ -3063,9 +3397,49 @@
       "sha256": "d373e3d1de3594c9909a5c54d8560cd12efeb55b47c0285cac97f537f6ff0856"
     },
     {
+      "path": "plugins/personal-research-flow/plugin.json",
+      "bytes": 1352,
+      "sha256": "8810bb016c38518e7e372dc52eb94fe782deb8b9708ff9ccdefe89f4e1bb372a"
+    },
+    {
+      "path": "plugins/personal-research-flow/plugin.py",
+      "bytes": 4027,
+      "sha256": "427b084aa9d7b82b67de9b2d6adc224b90b55f0ca3e6fcda5be831336369fe64"
+    },
+    {
+      "path": "plugins/personal-research-flow/samples/captures.jsonl",
+      "bytes": 275,
+      "sha256": "9e72dbac9fb9a30129c73d5ea57a0c0cf0817c4e3eb1e80cac7dcf53bc16976e"
+    },
+    {
+      "path": "plugins/personal-research-flow/samples/plan.json",
+      "bytes": 114,
+      "sha256": "dd4b62b8c426b49a1b31df4480bb49dd5192742c2fbb7e57e8c06df918df6ee8"
+    },
+    {
+      "path": "plugins/team-reading-queue/plugin.json",
+      "bytes": 2146,
+      "sha256": "05ead70e8952e431ac53a5e227d05d0c7cd9cad49e2fb5fb2c97e57c1fa0dd29"
+    },
+    {
+      "path": "plugins/team-reading-queue/plugin.py",
+      "bytes": 4852,
+      "sha256": "eee6bd7cd0295be2909cc1282921abcb194634cbd4622a7ca3521997562ddc2e"
+    },
+    {
+      "path": "plugins/team-reading-queue/samples/queue.jsonl",
+      "bytes": 136,
+      "sha256": "580c0da275df8d4056bfe77909c1d4bf1396db5a4131995cece3769597b16a86"
+    },
+    {
       "path": "reports/FINAL_REPORT.md",
-      "bytes": 2123,
-      "sha256": "e3b7f5b4b7636b1768bcb11ba258bfeba89dfe2b293112fef508529e8a284bbd"
+      "bytes": 2048,
+      "sha256": "4d519338a0066207d49b355ceab54a8b169ab25925b5f402f81d9ed5d2683266"
+    },
+    {
+      "path": "reports/TOP_TIER_DELIVERY.md",
+      "bytes": 1865,
+      "sha256": "2cea91b34433b074bfc1cffb22fa62a17858e8b19db2dc8b0a8470f8ea13f5f7"
     },
     {
       "path": "reports/UPGRADE_REPORT.md",
@@ -3073,24 +3447,39 @@
       "sha256": "c3dd33c64dd57aa0ff039ddbbb7a159921de0a27ec9c6f72f0f10fd5ffaba2b2"
     },
     {
+      "path": "reports/ab_harness_mock.json",
+      "bytes": 9352,
+      "sha256": "2d59e01ccdcffc6b829cce3cea67782cab04caa8fba8eadfd9827ce21766386a"
+    },
+    {
       "path": "reports/december_attempt_counts.json",
-      "bytes": 7907,
-      "sha256": "2586c97f89718bc232c0734461f49e1a178d38fe19b8e335fdd9228ab3298049"
+      "bytes": 7564,
+      "sha256": "89f90a1fe4f5c0e97b88c55308da64d263ea008da0cb2a0d638e2d9082411702"
     },
     {
       "path": "reports/delivery_manifest.json",
-      "bytes": 141303,
-      "sha256": "b2764ce9aafd479b54a1e1fe9fa00bb689191a66033146e79fdf78875d7d9d7d"
+      "bytes": 139279,
+      "sha256": "da4d88634cc4eaefe40278ef999ceb12a449d4b7945f9965306316371a171f82"
+    },
+    {
+      "path": "reports/github_link_check.json",
+      "bytes": 4320,
+      "sha256": "46e541fdaeacd47c24e7792aaea4692086d65a3489a2d291f300f9224f89536a"
     },
     {
       "path": "reports/regression_report.json",
-      "bytes": 5811,
-      "sha256": "628bd41e18ee13bf037f28390738acb06e09fce18bd32b8ebf3ed46d76fd4e12"
+      "bytes": 6271,
+      "sha256": "a1c5c658dec71f4f75799cf9735ce5a72d0dd13680dc8207d08b6f490fbf690d"
     },
     {
       "path": "reports/writing_bench_report.json",
-      "bytes": 1220,
-      "sha256": "f157dabfe8d723fe9fe46510da9c2e2c62156ac7dd6cb382f9a480c14ac0b7ea"
+      "bytes": 1166,
+      "sha256": "97c2314d3315471657370d148f28002b6b411472dac19da6025a3aecdcdf54e8"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 156,
+      "sha256": "bf6ec4bfee9c59842a18bef9921d96e66cef4daabe35767952fb6bef7d697b6c"
     },
     {
       "path": "skills/academic-ppt/SKILL.md",
@@ -3183,6 +3572,16 @@
       "sha256": "0faca388210794a0eeeb4f9a2c0317377da2a38a116423f2dba2445ce01a3355"
     },
     {
+      "path": "skills/graphics-qa/SKILL.md",
+      "bytes": 1126,
+      "sha256": "ae028f19525f0bb7b0c5ef18dbe4b0db08be9fb60a012a9d26fc7e7f822f8bf3"
+    },
+    {
+      "path": "skills/graphics-qa/options.json",
+      "bytes": 39,
+      "sha256": "680c9719a5a8b386c667bc1d53c52199710f36736f3047a296954698ec58e34e"
+    },
+    {
       "path": "skills/literature-knowledge-graph/SKILL.md",
       "bytes": 1868,
       "sha256": "4c36efac6436a5e6a6c8ba099e6c6e671eaf4726f5a13acb87480a1dea21dcda"
@@ -3221,6 +3620,16 @@
       "path": "skills/multi-document-compare/options.json",
       "bytes": 22,
       "sha256": "193654cd531f5b655f314145f3ae8ce1962e1e6e58b007ee9817342cbf5653bd"
+    },
+    {
+      "path": "skills/ppt-template-adapter/SKILL.md",
+      "bytes": 1181,
+      "sha256": "b827b150fb87a2248cfeb99d99917882f084c9df1242e68dacdb7a199c708c19"
+    },
+    {
+      "path": "skills/ppt-template-adapter/options.json",
+      "bytes": 77,
+      "sha256": "130795651f563946416ae8c64f3fe85ccef2609f6bd1ef8453731656cb644c6f"
     },
     {
       "path": "skills/research-data-analysis/SKILL.md",
@@ -3284,8 +3693,8 @@
     },
     {
       "path": "submission/ai-e194e609/GITHUB_URL.txt",
-      "bytes": 52,
-      "sha256": "ea73ec77285b6651cb90ea78da87401e1284bac6fb0495dca701a6a45d425127"
+      "bytes": 51,
+      "sha256": "160c8155630431197ac88b9f1dc5d0a4893d65d65b9dcd938f9fa5111bff9136"
     },
     {
       "path": "submission/ai-e194e609/SKILL.md",
@@ -3538,6 +3947,11 @@
       "sha256": "47230105b1c18f626ca4d9d0de906616311ccd030499e4e627aa1a1bc44a7a4b"
     },
     {
+      "path": "tests/test_ab_harness.py",
+      "bytes": 1135,
+      "sha256": "54b97c66e3ec794443f7f4b7676b613047fb9b77a6daa615110dbbe387b16f53"
+    },
+    {
       "path": "tests/test_analyze.py",
       "bytes": 526,
       "sha256": "a920e8a1711853b19f7259acb74b59098f758342d644cd6267e15d21e450cca1"
@@ -3563,6 +3977,11 @@
       "sha256": "2bdaec0e6206eba8cae83679fde56beeb919442d6b77fff4dd6783bd442a9644"
     },
     {
+      "path": "tests/test_contract_gate.py",
+      "bytes": 872,
+      "sha256": "9c8791a83e389de6a0c09534dbced6f289764a3f5f1e1f6d6d4c35020d0cd155"
+    },
+    {
       "path": "tests/test_core.py",
       "bytes": 2611,
       "sha256": "2879b2c2825e44c804550144279a30349ab7514bb5a3f64b633c7788f2efe62b"
@@ -3576,6 +3995,11 @@
       "path": "tests/test_document_analysis.py",
       "bytes": 620,
       "sha256": "2ce26e991d8cbea2136c906b586659ec1b8460206cffd3ce5791008ac4ff2119"
+    },
+    {
+      "path": "tests/test_dual_review.py",
+      "bytes": 662,
+      "sha256": "d4e24f63b3a066028073a446ab9fb50cf619f83bdca143a1d221e5e65171c69d"
     },
     {
       "path": "tests/test_experiment.py",
@@ -3598,6 +4022,16 @@
       "sha256": "6314675a54c50c05a558e615aa30ee000c99c96b877a2f2f58494e08d6f9c6b6"
     },
     {
+      "path": "tests/test_final_response.py",
+      "bytes": 714,
+      "sha256": "58188840bb209c3f5bc4df81aaecb4632b07e5b1babd3434c0c19c46bb8e9a98"
+    },
+    {
+      "path": "tests/test_graphics_qa.py",
+      "bytes": 1055,
+      "sha256": "39d9a12f31a84a1147c4015bd4637837900f5928f5c12f4cde1bd55fe2325c6d"
+    },
+    {
       "path": "tests/test_index.py",
       "bytes": 1555,
       "sha256": "1b74d8578e092d7076973c9fa9613a1804650d03f1aae30639101b13bf47741a"
@@ -3613,6 +4047,11 @@
       "sha256": "0606a149542b1f6d139e70214f19e4a95c92cccb09b3e151c4cdf976c9bcb95f"
     },
     {
+      "path": "tests/test_observability.py",
+      "bytes": 1379,
+      "sha256": "85dba1f18207768370b12aa9a565262757acfa94837eea483be311e84caa050d"
+    },
+    {
       "path": "tests/test_organize.py",
       "bytes": 1761,
       "sha256": "83ca2610a8ec3795f28ed49e3e166d67039569ff7b45a2d6dbef535909742a51"
@@ -3623,9 +4062,19 @@
       "sha256": "38c687d471212fd912b1fcd386cbe084ad53467ad986bc8f07a026409ecc514e"
     },
     {
+      "path": "tests/test_plugin_sdk.py",
+      "bytes": 11270,
+      "sha256": "a08cf9471e592bd29d10bdf3c11abf45a2e9768c56a173e8e1c187b256b31108"
+    },
+    {
       "path": "tests/test_ppt.py",
       "bytes": 672,
       "sha256": "9a62214eac0627be701b85d29d39a577db39f38cbbe119493ad0389610a83809"
+    },
+    {
+      "path": "tests/test_ppt_template.py",
+      "bytes": 9463,
+      "sha256": "52fded8e81b5b93e66dd393be0e0b13a95f5e4478b3043b5a6e68cf5a3f5b1c7"
     },
     {
       "path": "tests/test_qa_gate.py",
@@ -3668,6 +4117,11 @@
       "sha256": "5816713de49bc869905b8a32b8a2cfb2d2e55b41666c472e70cb49f3ae5aa490"
     },
     {
+      "path": "tests/test_terminology_maintenance.py",
+      "bytes": 16514,
+      "sha256": "5045d1a30b1c7988221860f9cfa5ab57ce5e0cec90d16faa934f6f69fd7e1ed2"
+    },
+    {
       "path": "tests/test_translation.py",
       "bytes": 690,
       "sha256": "f8af5f6a4e5d878ccd41975f3d385cd361e127b5fe82d92610b4da351e36b5c3"
@@ -3676,6 +4130,11 @@
       "path": "tests/test_validate_bundle.py",
       "bytes": 1372,
       "sha256": "6ad6272a561932c7c49875367c0d7fbd3e570d90334c80ccd1d32cece2954162"
+    },
+    {
+      "path": "tests/test_word_deep.py",
+      "bytes": 6665,
+      "sha256": "9e71e21d383844d0352efd31e994780a17fee224835140d290752498e3714276"
     },
     {
       "path": "tests/test_writing.py",
@@ -3694,18 +4153,28 @@
     },
     {
       "path": "tools/build_bundles.py",
-      "bytes": 3525,
-      "sha256": "c02b54ba0b3539d0adbe869392f2f49d19df2d612adddb6a5862155a071f99ed"
+      "bytes": 4036,
+      "sha256": "8e143272b5d2809dc731889e848a07b71778ad41f1eaff98c78c984245acdc88"
+    },
+    {
+      "path": "tools/clean_room_check.py",
+      "bytes": 1965,
+      "sha256": "1da8da1c21eef94d05256f5ffbcb0b9d38ab37540df5982ba7993ee76380f0a9"
     },
     {
       "path": "tools/regression.py",
-      "bytes": 7972,
-      "sha256": "c63737e5f3ce49274ca5cdb59e1552ffc29dd120cf90d9d12fa5e189d7ec41c4"
+      "bytes": 8707,
+      "sha256": "ad4a9228a86d3afde46e1e312543ceeb12c3825e1b8adbaaa848663d54117314"
     },
     {
       "path": "tools/smoke_bundles.py",
-      "bytes": 8512,
-      "sha256": "436f00560eccfecd7f21ca21dcaf3d3a480f441904d0c1a8fc5aed63b643e516"
+      "bytes": 9466,
+      "sha256": "be1db399d347b55513bce21aaf5ae5db80e750ff0e602f3b78f1319cb0918559"
+    },
+    {
+      "path": "tools/verify_github_links.py",
+      "bytes": 1701,
+      "sha256": "576cf77a48d02af75e54d161062848bd5bc3e3b443676160af8417796ce12bcb"
     }
   ]
 }
